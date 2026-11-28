@@ -17,6 +17,7 @@ import {
   FormControlLabel,
   Grid,
   IconButton,
+  Collapse,
 } from '@mui/material'
 import SearchIcon from '@mui/icons-material/Search'
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore'
@@ -24,6 +25,10 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack'
 import ScienceIcon from '@mui/icons-material/Science'
 import FavoriteBorderIcon from '@mui/icons-material/FavoriteBorder'
 import FilterListIcon from '@mui/icons-material/FilterList'
+import OpenInNewIcon from '@mui/icons-material/OpenInNew'
+
+// Categories with more products than this start with every brand collapsed.
+const COLLAPSE_BRANDS_ABOVE = 60
 
 function CategoryPage() {
   const { category } = useParams()
@@ -33,10 +38,13 @@ function CategoryPage() {
   const [products, setProducts] = useState([])
   const [brands, setBrands] = useState([])
   const [loading, setLoading] = useState(true)
-  const [expandedBrands, setExpandedBrands] = useState([])
+  // null = default state (expanded for small categories, collapsed for large ones)
+  const [expandedBrands, setExpandedBrands] = useState(null)
+  const [openIngredients, setOpenIngredients] = useState([])
 
   useEffect(() => {
     if (category) {
+      setExpandedBrands(null)
       fetchBrands(category)
       fetchProducts(category)
     }
@@ -52,9 +60,7 @@ function CategoryPage() {
     try {
       const response = await api.post('/product/getBrandByCategory', { category: cat })
       const fetchedBrands = response.data.data || []
-      setBrands(fetchedBrands)
-      // Expand all brands by default
-      setExpandedBrands(fetchedBrands.map(b => b.brandId))
+      setBrands([...fetchedBrands].sort((a, b) => a.name.localeCompare(b.name)))
     } catch (error) {
       console.error('Failed to fetch brands:', error)
     }
@@ -94,18 +100,37 @@ function CategoryPage() {
     )
   }
 
+  const expandedByDefault = products.length <= COLLAPSE_BRANDS_ABOVE
+
+  const isBrandExpanded = (brandId) => {
+    if (searchTerm) return true
+    if (expandedBrands === null) return expandedByDefault
+    return expandedBrands.includes(brandId)
+  }
+
   const handleAccordionChange = (brandId) => {
-    setExpandedBrands(prev =>
-      prev.includes(brandId)
-        ? prev.filter(id => id !== brandId)
-        : [...prev, brandId]
+    setExpandedBrands(prev => {
+      const current = prev ?? (expandedByDefault ? brands.map(b => b.brandId) : [])
+      return current.includes(brandId)
+        ? current.filter(id => id !== brandId)
+        : [...current, brandId]
+    })
+  }
+
+  const toggleIngredients = (productId) => {
+    setOpenIngredients(prev =>
+      prev.includes(productId)
+        ? prev.filter(id => id !== productId)
+        : [...prev, productId]
     )
   }
 
   const filteredProducts = products.filter((item) => {
-    const nameMatch = item.name?.toLowerCase().includes(searchTerm.toLowerCase())
-    const brandMatch = item.brand?.name?.toLowerCase().includes(searchTerm.toLowerCase())
-    return nameMatch || brandMatch
+    const term = searchTerm.toLowerCase()
+    const nameMatch = item.name?.toLowerCase().includes(term)
+    const brandMatch = item.brand?.name?.toLowerCase().includes(term)
+    const subCategoryMatch = item.subCategory?.toLowerCase().includes(term)
+    return nameMatch || brandMatch || subCategoryMatch
   }).sort((a, b) => (b.votes || 0) - (a.votes || 0))
 
   // Group products by brand
@@ -307,8 +332,9 @@ function CategoryPage() {
                   .map((brand) => (
                     <Accordion
                       key={brand.brandId}
-                      expanded={expandedBrands.includes(brand.brandId)}
+                      expanded={isBrandExpanded(brand.brandId)}
                       onChange={() => handleAccordionChange(brand.brandId)}
+                      slotProps={{ transition: { unmountOnExit: true } }}
                       elevation={0}
                       sx={{
                         mb: 2,
@@ -364,17 +390,100 @@ function CategoryPage() {
                                 }}
                               >
                                 <Box sx={{ flex: 1 }}>
-                                  <Typography
-                                    sx={{
-                                      color: '#1e293b',
-                                      fontWeight: 700,
-                                      fontSize: '0.95rem',
-                                      mb: 0.5,
-                                      lineHeight: 1.3,
-                                    }}
-                                  >
-                                    {product.name}
-                                  </Typography>
+                                  <Box sx={{ display: 'flex', gap: 1.5, alignItems: 'flex-start' }}>
+                                    {product.imageUrl && (
+                                      <Box
+                                        component="img"
+                                        src={product.imageUrl}
+                                        alt=""
+                                        loading="lazy"
+                                        referrerPolicy="no-referrer"
+                                        onError={(e) => { e.currentTarget.style.display = 'none' }}
+                                        sx={{
+                                          width: 56,
+                                          height: 56,
+                                          flexShrink: 0,
+                                          objectFit: 'contain',
+                                          bgcolor: 'white',
+                                          borderRadius: '8px',
+                                          border: '1px solid #e2e8f0',
+                                        }}
+                                      />
+                                    )}
+                                    <Box sx={{ minWidth: 0 }}>
+                                      <Typography
+                                        sx={{
+                                          color: '#1e293b',
+                                          fontWeight: 700,
+                                          fontSize: '0.95rem',
+                                          mb: 0.5,
+                                          lineHeight: 1.3,
+                                        }}
+                                      >
+                                        {product.name}
+                                      </Typography>
+                                      {product.subCategory && (
+                                        <Typography sx={{ color: '#64748b', fontSize: '0.75rem' }}>
+                                          {product.subCategory}
+                                        </Typography>
+                                      )}
+                                      {product.packSizes?.length > 0 && (
+                                        <Typography sx={{ color: '#94a3b8', fontSize: '0.75rem' }}>
+                                          {product.packSizes.join(' · ')}
+                                        </Typography>
+                                      )}
+                                    </Box>
+                                  </Box>
+
+                                  {product.claims?.length > 0 && (
+                                    <Box sx={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 0.5, mt: 1.5 }}>
+                                      <Typography sx={{ color: '#94a3b8', fontSize: '0.7rem', mr: 0.5 }}>
+                                        Brand claims:
+                                      </Typography>
+                                      {product.claims.slice(0, 4).map((claim) => (
+                                        <Chip
+                                          key={claim}
+                                          label={claim}
+                                          size="small"
+                                          sx={{ height: 20, fontSize: '0.65rem', bgcolor: '#f1f5f9', color: '#475569' }}
+                                        />
+                                      ))}
+                                    </Box>
+                                  )}
+
+                                  {(product.ingredients || product.sourceUrl) && (
+                                    <Box sx={{ display: 'flex', gap: 1, mt: 1 }}>
+                                      {product.ingredients && (
+                                        <Button
+                                          size="small"
+                                          onClick={() => toggleIngredients(product._id)}
+                                          sx={{ p: 0, minWidth: 0, textTransform: 'none', fontSize: '0.75rem', color: '#6366f1' }}
+                                        >
+                                          {openIngredients.includes(product._id) ? 'Hide ingredients' : 'Ingredients'}
+                                        </Button>
+                                      )}
+                                      {product.sourceUrl && (
+                                        <Button
+                                          size="small"
+                                          component="a"
+                                          href={product.sourceUrl}
+                                          target="_blank"
+                                          rel="noopener noreferrer"
+                                          endIcon={<OpenInNewIcon sx={{ fontSize: '0.8rem !important' }} />}
+                                          sx={{ p: 0, minWidth: 0, textTransform: 'none', fontSize: '0.75rem', color: '#64748b' }}
+                                        >
+                                          Source
+                                        </Button>
+                                      )}
+                                    </Box>
+                                  )}
+                                  {product.ingredients && (
+                                    <Collapse in={openIngredients.includes(product._id)}>
+                                      <Typography sx={{ color: '#475569', fontSize: '0.75rem', mt: 1, lineHeight: 1.5 }}>
+                                        {product.ingredients}
+                                      </Typography>
+                                    </Collapse>
+                                  )}
                                 </Box>
 
                                 <Box

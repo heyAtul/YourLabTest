@@ -129,6 +129,19 @@ export async function getCategories() {
     }
 }
 
+// Per-category product and vote totals, so the home page doesn't have to download every product.
+export async function getCategoryStats() {
+    const db = await mongoInatialize()
+    const stats = await db.collection("products").aggregate([
+        { $group: { _id: "$category", products: { $sum: 1 }, votes: { $sum: { $ifNull: ["$votes", 0] } } } },
+        { $project: { _id: 0, category: "$_id", products: 1, votes: 1 } },
+    ]).toArray()
+    return {
+        status: true,
+        data: stats
+    }
+}
+
 export async function voteProduct(productId) {
     const db = await mongoInatialize()
     const result = await db.collection("products").updateOne(

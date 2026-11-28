@@ -38,14 +38,9 @@ import FilterListIcon from '@mui/icons-material/FilterList'
 import ClearIcon from '@mui/icons-material/Clear'
 import EditIcon from '@mui/icons-material/Edit'
 import DeleteIcon from '@mui/icons-material/Delete'
+import { CATEGORIES } from './categories'
 
-const CATEGORIES = [
-  'Protein',
-  'Creatine',
-  'Pre-Workout',
-  'BCAA',
-  'Vitamins',
-]
+const ROWS_PER_PAGE = 100
 
 function Admin() {
   const navigate = useNavigate()
@@ -122,9 +117,15 @@ function Admin() {
     return nameMatch || brandMatch
   })
 
+  // Render the table in pages; the row limit resets whenever the filters change.
+  const filterKey = `${filterCategory}|${filterBrandId}|${searchTerm}`
+  const [rowLimit, setRowLimit] = useState({ key: filterKey, count: ROWS_PER_PAGE })
+  const visibleCount = rowLimit.key === filterKey ? rowLimit.count : ROWS_PER_PAGE
+  const visibleProducts = filteredProducts.slice(0, visibleCount)
+
   const handleSelectAll = (e) => {
     if (e.target.checked) {
-      setSelectedIds(filteredProducts.map((p) => p._id))
+      setSelectedIds(visibleProducts.map((p) => p._id))
     } else {
       setSelectedIds([])
     }
@@ -732,8 +733,8 @@ function Admin() {
                 <TableRow sx={{ bgcolor: '#f8fafc' }}>
                   <TableCell padding="checkbox">
                     <Checkbox
-                      checked={selectedIds.length === filteredProducts.length && filteredProducts.length > 0}
-                      indeterminate={selectedIds.length > 0 && selectedIds.length < filteredProducts.length}
+                      checked={selectedIds.length === visibleProducts.length && visibleProducts.length > 0}
+                      indeterminate={selectedIds.length > 0 && selectedIds.length < visibleProducts.length}
                       onChange={handleSelectAll}
                     />
                   </TableCell>
@@ -744,7 +745,7 @@ function Admin() {
                 </TableRow>
               </TableHead>
               <TableBody>
-                {filteredProducts.map((item) => (
+                {visibleProducts.map((item) => (
                   <TableRow key={item._id} sx={{ '&:hover': { bgcolor: '#f8fafc' } }}>
                     <TableCell padding="checkbox">
                       <Checkbox
@@ -786,6 +787,16 @@ function Admin() {
                 ))}
               </TableBody>
             </Table>
+            {filteredProducts.length > visibleCount && (
+              <Box sx={{ p: 2, textAlign: 'center', borderTop: '1px solid #e2e8f0' }}>
+                <Button
+                  onClick={() => setRowLimit({ key: filterKey, count: visibleCount + ROWS_PER_PAGE })}
+                  sx={{ textTransform: 'none', color: '#6366f1', fontWeight: 600 }}
+                >
+                  Show more ({filteredProducts.length - visibleCount} remaining)
+                </Button>
+              </Box>
+            )}
           </TableContainer>
         )}
 

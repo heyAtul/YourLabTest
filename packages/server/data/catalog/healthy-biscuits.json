@@ -1,0 +1,1757 @@
+[
+ {
+  "name": "Amul Digestive Cookies",
+  "brand": "Amul",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "sourceUrl": "https://amul.com/product/digestive"
+ },
+ {
+  "name": "Amul High Protein Cookies",
+  "brand": "Amul",
+  "category": "Healthy Biscuits",
+  "subCategory": "High Protein",
+  "sourceUrl": "https://amul.com/product/high-protein-cookies"
+ },
+ {
+  "name": "Amul Milletelo Cookies",
+  "brand": "Amul",
+  "category": "Healthy Biscuits",
+  "subCategory": "Millet Cookies",
+  "claims": [
+   "Packed with the goodness of Bajra, Jowar, Oats",
+   "Rich in protein"
+  ],
+  "sourceUrl": "https://amul.com/product/milletelo"
+ },
+ {
+  "name": "Amul Multigrain Butter Cookies",
+  "brand": "Amul",
+  "category": "Healthy Biscuits",
+  "subCategory": "Multigrain",
+  "sourceUrl": "https://amul.com/product/multigrain-butter-cookies"
+ },
+ {
+  "name": "Britannia NutriChoice 5 Grain",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Multigrain",
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/26_00590_013_Bri_Nut_Na_Mfg_Car_Car_200g_AW_1_FOP_97efe1903c.jpg"
+ },
+ {
+  "name": "Britannia NutriChoice 5 Grain Digestive",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Multigrain Digestive",
+  "ingredients": "Refined Wheat Flour (Maida) (45%), Sugar, Refined Palm Oil, Cereal Products (14%) (Ragi Flour, Rolled Oats, Corn Flakes & Rice Flour), Wheat Bran (6%), Milk Solids, Raising Agents [503(ii), 500(ii)], Iodised Salt, Emulsifiers [322(i), 472e & 471], Honey (0.4%) And Nature Identical & Artificial (Vanilla) Flavouring Substances. (Numbers In Brackets As Per International Numbering System)",
+  "claims": [
+   "Multigrain",
+   "High fibre",
+   "Made with oats, ragi, wheat, corn and rice",
+   "Goodness of honey"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutrichoice_5_grain_digestive_packshot_thumb_9577f1bb20.jpg"
+ },
+ {
+  "name": "Britannia NutriChoice Digestive Zero",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive (Zero Added Sugar)",
+  "ingredients": "Wheat Flour (Atta) (61%), Refined Palm Oil, Sweeteners [965(i) & (ii) And 955], Wheat Bran (5.4%), Raising Agents [503(ii) & 500(ii)], Maltodextrin, Milk Solids, Iodised Salt, Emulsifiers [322(i), 471 & 472e], Malt Extract, Nature Identical & Artificial (Milk) Flavouring Substances, Antioxidant (307c), Dough Conditioner (223) And Spice (Nutmeg). (Numbers In Brackets As Per International Numbering System)",
+  "claims": [
+   "High fibre",
+   "Made with wheat flour (atta) and bran"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutri_Choice_Zero_558f174502.png"
+ },
+ {
+  "name": "Britannia NutriChoice Essentials Oats Cookies",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies (Diabetic Friendly)",
+  "ingredients": "Refined Wheat Flour (Maida) (53%), Refined Palm Oil, Sweeteners [965(i) & 955], Inulin, Rolled Oats (6%), Milk Solids, Oats Fibre (3%), Almonds (3%), Maltodextrin, Raising Agents [503(ii), 500(ii) & 450(i)], Iodised Salt, Emulsifiers [322(i), 471 & 472e], Stabilizer (412), Nature Identical & Artificial (Vanilla) Flavouring Substances And Dough Conditioner (223). (Numbers In Brackets Are As Per International Numbering System)",
+  "claims": [
+   "Diabetic friendly",
+   "Zero added sugar",
+   "Low glycemic index",
+   "High dietary fibre",
+   "Complex carbohydrates"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutri_Choice_Oat_Cookie_Pack_d84788d041.png"
+ },
+ {
+  "name": "Britannia NutriChoice Essentials Ragi Cookies",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Ragi Cookies (Diabetic Friendly)",
+  "ingredients": "Ragi Flour (33 %), Refined Wheat Flour (Maida) (28%), Refined Palm Oil, Sweeteners [965(i) & 955], Inulin, Milk Solids, Maltodextrin, Apple Fibre (1.6%), Raising Agents [503(ii), 500(ii) & 450(i)], Iodised Salt, Cinnamon Powder (0.5%), Emulsifiers [322(i), 471 & 472e], Stabilizer (412), Nature Identical & Artificial (Vanilla) Flavouring Substances And Dough Conditioner (223). (Numbers In Brackets Are As Per International Numbering System)",
+  "claims": [
+   "Diabetic friendly",
+   "Zero added sugar",
+   "Low glycemic index",
+   "High dietary fibre",
+   "Complex carbohydrates"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutri_Choice_Ragi_Cookie_Pack_af2b850f17.png"
+ },
+ {
+  "name": "Britannia NutriChoice Hi-Fibre Digestive",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive (High Fibre)",
+  "claims": [
+   "High fibre",
+   "Made with wheat flour (atta) and bran"
+  ],
+  "sourceUrl": "https://www.jiomart.com/product/britannia-nutrichoice-hi-fibre-digestive-biscuits-917-g-mffmyg-7517310"
+ },
+ {
+  "name": "Britannia NutriChoice Millets",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Millet Cookies",
+  "ingredients": "MILLET FLOURS (58.6%) [JOWAR FLOUR (32.2%), FOXTAIL MILLET FLOUR & RAGI FLOUR], REFINED SUNFLOWER SEED OIL HIGH OLEIC ACID, SWEETENERS [965(i), 420(i) & 955], MILK PRODUCTS [WHEY POWDER & MILK SOLIDS], INULIN, RAISING AGENTS (503(ii), 500(ii) & 341(i)], FRUCTOOLIGOSACCHARIDES, STABILIZER [412], NATURAL (APPLE) & NATURE IDENTICAL (CINNAMON) FLAVOURING SUBSTANCES, IODISED SALT, EMULSIFIERS [322(i) & 471] AND CINNAMON POWDER (0.05%). (Numbers in brackets as per International Numbering System) CONTAINS MILK AND SOY.",
+  "claims": [
+   "Made with millet flour",
+   "No palm oil",
+   "No maida",
+   "No added sugars"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Untitled_design_57_e2ee71476b.png"
+ },
+ {
+  "name": "Britannia NutriChoice Nature Spice",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Sugar Free Cracker",
+  "ingredients": "Refined Wheat Flour (Maida) (88%), Refined Palm & Palmolein Oil, Raising Agents [503(ii), 500(ii) & 341(i)], Iodised Salt, Spices (Cumin & Ajwain) (1%), Vital Gluten, Yeast, Milk Solids, Emulsifier [322(i)], Dough Conditioner (223), Natural Flavouring Substances And Improvers [1101(i) & 1100(i)]. (Numbers In Brackets As Per International Numbering System)",
+  "claims": [
+   "Sugar free",
+   "No trans fat",
+   "With jeera and ajwain"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutrichoice_sugarfreecrackers_naturespice_Pack_bd3bddc204.png"
+ },
+ {
+  "name": "Britannia NutriChoice Oats & Millet Chocolate Cookie",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "ingredients": "Wheat Flour (Atta) (18%), Refined Palm Oil, Sugar, Rolled Oats (15%), Refined Wheat Flour (Maida), Chocolate Chips (8%) [Sugar, Cocoa Solids, Cocoa Butter, Dextrose, Emulsifier [322(i)] And Natural Flavouring Substances], Maltodextrin, Milk Solids, Raising Agents [503(ii), 500(ii) & 450(i)], Almond (1.6%), Oats Fibre (1.6%), Wheat Bran, Cocoa Solids, Liquid Glucose, Butter, Invert Sugar Syrup, Emulsifiers [322(i), 471 & 472e], Iodised Salt, Flavours [Natural, Nature Identical And Artificial (Milk & Chocolate) Flavouring Substances] And Colour (150d). (Numbers In Brackets As Per International Numbering System)",
+  "claims": [
+   "High fibre",
+   "Made with rolled oats, wheat bran, chocolate and almonds"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Untitled_design_58_b623688fb7.png"
+ },
+ {
+  "name": "Britannia NutriChoice Oats & Millet Milk Cookie",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "claims": [
+   "High fibre",
+   "Made with rolled oats, wheat bran and almonds"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/26_00590_014_Bri_Nut_Na_Mil_Wra_Wra_66_6g_AW_0_FOP_1_c53c0fcef0.jpg"
+ },
+ {
+  "name": "Britannia NutriChoice Oats & Millet Orange Cookie",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "ingredients": "Refined Wheat Flour (Maida) (37%), Sugar, Refined Palm Oil, Rolled Oats (14%), Almonds (3%), Raisins, Wheat Bran (2.7%), Liquid Glucose, Raising Agents [500(ii), 503(ii) & 450(i)], Maltodextrin, Oats Fibre (1.5%), Milk Solids, Invert Sugar Syrup, Orange Peel (0.5%), Emulsifiers [322(i), 471 & 472e], Iodised Salt, Orange Powder (0.1%), Nature Identical Flavouring Substance And Colour (150d). (Numbers In Brackets As Per International Numbering System)",
+  "claims": [
+   "Made with rolled oats, wheat bran and almonds"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Untitled_design_59_e10fa29240.png"
+ },
+ {
+  "name": "Britannia NutriChoice Oats Milk Almond Cookies",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "ingredients": "Refined Wheat Flour (Maida) (38%), Sugar, Refined Palm Oil, Rolled Oats (14.5%), Almonds (5%), Wheat Bran (2.7%), Liquid Glucose, Raising Agents [500(ii), 503(ii) & 450(i)], Maltodextrin, Oats Fibre (1.6%), Milk Solids (1%), Invert Sugar Syrup, Emulsifiers [322(i), 471 & 472e], Iodised Salt, Nature Identical And Artificial (Milk & Butter) Flavouring Substances And Colour (150d). (Numbers In Brackets As Per International Numbering System)",
+  "claims": [
+   "High fibre",
+   "Made with rolled oats, wheat bran, almonds and milk"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutri_Choice_Oats_Milk_Almond_Pack_0289e9db60.png"
+ },
+ {
+  "name": "Britannia NutriChoice Sugar Free Cracker",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Sugar Free Cracker",
+  "ingredients": "Refined Wheat Flour (Maida) (90%), Refined Palm & Palmolein Oil, Raising Agents [503(ii) & 500(ii)], Iodised Salt, Milk Solids, Yeast, Emulsifier [322(i)], Acidity Regulators (330 & 334), Natural And Nature Identical Flavouring Substances, Dough Conditioner (223) And Improvers [1101(i) & 1100(i)]. (Numbers In Brackets As Per International Numbering System)",
+  "claims": [
+   "Sugar free",
+   "No trans fat"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutri_Choice_Cream_Cracker_a47c6b38ad.png"
+ },
+ {
+  "name": "Britannia NutriChoice Thin Arrowroot",
+  "brand": "Britannia",
+  "category": "Healthy Biscuits",
+  "subCategory": "Arrowroot",
+  "ingredients": "Refined Wheat Flour (Maida) (70%), Sugar, Refined Palm Oil, Edible Starches (Maize-2.7% & Arrowroot-0.1%), Milk Solids, Raising Agents [503(ii) & 500(i), Invert Sugar Syrup, Iodised Salt, Emulsifiers (322 & 472e), Dough Conditioner (223) And Improver [1101(i)]. Contains Permitted Natural Food Colour (150d) And Added Flavours (Artificial Flavouring Substances-Biscuit And Butterscotch). (Numbers In Brackets As Per International Numbering System)",
+  "sourceUrl": "https://www.britannia.co.in/product/nutrichoice",
+  "imageUrl": "https://media.britannia.co.in/Nutri_Choice_Thin_Arrow_f53ed095fa.png"
+ },
+ {
+  "name": "Dhampur Green Gur Atta Cookies",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://dhampurgreen.com/products/gur-atta-cookies-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/0e063e2f-a1ce-49cd-a73e-a48e2fa0ebfe.png?v=1786947330"
+ },
+ {
+  "name": "Dhampur Green Gur Crackers Cookies",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://dhampurgreen.com/products/gur-crackers-cookies-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/GUR_CRACKERS-1.jpg?v=1786949935"
+ },
+ {
+  "name": "Dhampur Green Gur Oats Jaggery Cookies",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://dhampurgreen.com/products/oats-jaggery-cookies-200gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/Gur_Oats_Jaggery_Cookies_1.png?v=1787053007"
+ },
+ {
+  "name": "Dhampur Green Gur Ragi Rusk",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://dhampurgreen.com/products/gur-ragi-rusk-200gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/Gur-Ragi-Rusk-lifestyle-Image-2.webp?v=1772092307"
+ },
+ {
+  "name": "Dhampur Green Gur Ragi Rusk with Saunf Elaichi",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://dhampurgreen.com/products/gur-ragi-rusk-with-saunf-elaichi-200gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/Gur-ragi-saunf-elaichi-ruskLifestyle-image-2.webp?v=1772091979"
+ },
+ {
+  "name": "Dhampur Green Gur Saunf Rusk",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://dhampurgreen.com/products/gur-saunf-rusk-pack-of-2pc-400g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/gur_saunf_rusk.webp?v=1788512311"
+ },
+ {
+  "name": "Dhampur Green Gur Til Cookies",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://dhampurgreen.com/products/gur-till-cookies-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/Gur_Til_Cookie_1.png?v=1786948988"
+ },
+ {
+  "name": "Dhampur Green Sesame Cookies - Healthy Jaggery Snack",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "ingredients": "Chickpea flour, roasted sesame seeds, olive oil, and jaggery — no refined sugar, no palm oil, no artificial colors, no emulsifiers",
+  "sourceUrl": "https://dhampurgreen.com/products/sesame-cookies-healthy-jaggery-snack-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/Sesame_cookies_front.webp?v=1788498939"
+ },
+ {
+  "name": "Dhampur Green Shakkar Para Cookies - Healthy Jaggery Snack",
+  "brand": "Dhampur Green",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "ingredients": "No refined sugar, no palm oil, no artificial colors or emulsifiers",
+  "sourceUrl": "https://dhampurgreen.com/products/shakkar-para-cookies-healthy-jaggery-snack-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4520/0803/files/Shakkar_para_front.webp?v=1788498951"
+ },
+ {
+  "name": "Diabexy Chocolate Cookies",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Sugar free",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://diabexy.com/products/sugar-free-chocolate",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/diabexy_Chocolate_cookiesx.jpg?v=1753341314"
+ },
+ {
+  "name": "Diabexy Coconut Cookies",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Sugar free",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://diabexy.com/products/diabexy-coconut-cookies-110g-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/diabexy_Coconut_Cookies.jpg?v=1753341773"
+ },
+ {
+  "name": "Diabexy Jeera Cookies Salted",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Sugar free"
+  ],
+  "sourceUrl": "https://diabexy.com/products/sugar-free-jeera-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/DIABEXY_Jeera_Cookies_0ee9084b-d3a3-4281-8aee-912a23146ec6.jpg?v=1753341785"
+ },
+ {
+  "name": "Diabexy NutroActive Keto Almond Cookies",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-best-biscuits-weight-loss",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/keto_Almond_Cookies_5157ff5e-7b28-4dc5-8e53-c248f467e5ec.jpg?v=1753341462"
+ },
+ {
+  "name": "Diabexy NutroActive Keto Chocolate Cookies",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-keto-chocolate-cookies-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/KETO_Chocolate_Cookies_a7be9bda-1f8f-4afd-b991-0a09ef79a522.jpg?v=1767770825"
+ },
+ {
+  "name": "Diabexy NutroActive Keto Coconut Cookies",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Sugar free",
+   "Gluten free",
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-keto-coconut-biscuits",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/Keto_Coconut_Cookies_3edf3f3f-0497-4d74-8681-bc4c6c78cf2f.jpg?v=1753341498"
+ },
+ {
+  "name": "Diabexy NutroActive Keto Jeera Cookies Salted 0.5g Net Carb Zero Sugar",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Sugar free",
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-keto-jeera-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/Keto_Jeera_Cookies_ea6df9ea-77ea-4292-a0e6-bc97339cdf1c.jpg?v=1753341513"
+ },
+ {
+  "name": "Diabexy NutroActive Keto Rusk",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-keto-snack-healthy-breakfast-bar",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/nutroactive_breakfast_bar.jpg?v=1753341481"
+ },
+ {
+  "name": "Diabexy Sugar-Free Almond Cookies",
+  "brand": "Diabexy",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Sugar free"
+  ],
+  "sourceUrl": "https://diabexy.com/products/almond-sugar-free-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/Diabexy_Almond_Cookies.jpg?v=1753341265"
+ },
+ {
+  "name": "Early Foods Bajra, Barnyard Millet Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/bajra-barnyard-jaggery-cookies-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/153_72de1e23-8c6e-4175-a270-f4d768a7ccd4.png?v=1717238785"
+ },
+ {
+  "name": "Early Foods Foxtail Millet Walnut Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/walnut-foxtail-millet-jaggery-cookies-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/154_eacfe36f-7860-4d0b-933e-a111f7822123.png?v=1717238924"
+ },
+ {
+  "name": "Early Foods Ragi & Sesame Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-sesame-jaggery-cookies-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/152_e986384d-652d-4931-b730-2d91670b766c.png?v=1717239311"
+ },
+ {
+  "name": "Earthy Tales Almond Sesame Cookies (Gluten-Free)",
+  "brand": "Earthy Tales",
+  "category": "Healthy Biscuits",
+  "subCategory": "Cookies & Biscuits",
+  "packSizes": [
+   "125 g"
+  ],
+  "claims": [
+   "Gluten-Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/cookies/almond-sesame-gluten-free-cookies/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/be0fcc873539e96aaa133730e3b7befb.png"
+ },
+ {
+  "name": "Earthy Tales Cacao Nut Biscuits (Gluten Free)",
+  "brand": "Earthy Tales",
+  "category": "Healthy Biscuits",
+  "subCategory": "Cookies & Biscuits",
+  "packSizes": [
+   "125 g"
+  ],
+  "claims": [
+   "Gluten Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/cookies/cacao-nut-biscuits-gluten-free-/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/064c33b2cb02a8379f62d60f981584a6.png"
+ },
+ {
+  "name": "Earthy Tales Chocolate Chunk Cookies",
+  "brand": "Earthy Tales",
+  "category": "Healthy Biscuits",
+  "subCategory": "Cookies & Biscuits",
+  "sourceUrl": "https://www.earthytales.in/cookies/chocolate-chunk-cookies-pack-of-4-/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/7550c13983b60baad691b2920263dca4.png"
+ },
+ {
+  "name": "Farm Naturelle Digestive Fitness Juice (Ayurvedic Gut Health Support)",
+  "brand": "Farm Naturelle",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://farmnaturelle.com/products/digestive-fitness",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0781/6711/4011/files/1_217c942d-fe71-4aae-8b1a-39634eeadb8f.png?v=1736764755"
+ },
+ {
+  "name": "Farm Naturelle Piles Support Juice",
+  "brand": "Farm Naturelle",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://farmnaturelle.com/products/piles-vanish",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0781/6711/4011/files/1_dce904a4-a7e3-4499-94b1-9bc050c38f14.jpg?v=1736764747"
+ },
+ {
+  "name": "Gramiyum Chollam (Sorghum) Millet Cookies",
+  "brand": "Gramiyum",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "ingredients": "Chollam (Sorghum Millet), Butter, Jaggery Powder, and Salt",
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/chollam-millet-cookies-100g/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2023/06/Cholam-millet-cookies.jpg"
+ },
+ {
+  "name": "Gramiyum Kambu (Pearl) Millet Cookies",
+  "brand": "Gramiyum",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "ingredients": "Kambu (Pearl millet), Butter, Jaggery Powder, and Salt",
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/kambu-pearl-millet-cookies-100g/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2023/06/Kambu-millet-cookie.jpg"
+ },
+ {
+  "name": "Happilo Premium Natural California Inshell Walnuts",
+  "brand": "Happilo",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://happilo.com/products/happilo-100-natural-premium-california-inshell-walnut",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0569/6867/5527/files/01_e9dd6a06-7a22-4ba8-939d-f4f1013b8b77.jpg?v=1756882562"
+ },
+ {
+  "name": "Happilo Premium Natural Californian Inshell Walnut Kernels",
+  "brand": "Happilo",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "1000 g"
+  ],
+  "sourceUrl": "https://happilo.com/products/happilo-premium-100-natural-californian-inshell-walnut-kernels-1000g-value-pack",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0569/6867/5527/files/1_1_1_9f1a31c1-3fa3-4aca-8247-1f08fe76640f.jpg?v=1758613567"
+ },
+ {
+  "name": "Healthy Master Cookies - Multi Millet & Palm Sugar",
+  "brand": "Healthy Master",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "120 g"
+  ],
+  "claims": [
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/multi-millet-palm-sugar-cookies-and-biscuits",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/15-1000kb.jpg?v=1793184812"
+ },
+ {
+  "name": "Healthy Master Millet Cookies - Butter Delight",
+  "brand": "Healthy Master",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "120 g",
+   "240 g"
+  ],
+  "claims": [
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/millet-cookies-butter-delight",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/WhatsApp_Image_2026-10-28_at_3.35.01_PM.jpg?v=1793182018"
+ },
+ {
+  "name": "Healthy Master Multi Millet Ajwain Cookies And Biscuits",
+  "brand": "Healthy Master",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "120 g"
+  ],
+  "claims": [
+   "Vegan",
+   "Millet based"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/multi-millet-ajwain-cookies-and-biscuits",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/14-1000kb.jpg?v=1793184592"
+ },
+ {
+  "name": "Healthy Master Pearl Cookies And Biscuits",
+  "brand": "Healthy Master",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "120 g"
+  ],
+  "claims": [
+   "Vegan",
+   "Millet based"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/pearl-cookies-and-biscuits",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/16-1000kb.jpg?v=1793184976"
+ },
+ {
+  "name": "Healthy Master Quinoa Cookies and Biscuits",
+  "brand": "Healthy Master",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "120 g"
+  ],
+  "claims": [
+   "Vegan",
+   "Millet based"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/quinoa-cookies-and-biscuits",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/17-1000kb.jpg?v=1793185154"
+ },
+ {
+  "name": "Lo! Foods Gluten Free Cashew Millet Cookies with Jowar & Pistachio",
+  "brand": "Lo! Foods",
+  "category": "Healthy Biscuits",
+  "subCategory": "Millet Cookies",
+  "packSizes": [
+   "75 g",
+   "200 g"
+  ],
+  "claims": [
+   "No palm oil",
+   "Gluten Free",
+   "No maida"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/gluten-free-pista-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/pista_cookie_b77f9556-7f09-4e28-9f86-770f94970a30.png?v=1779359183"
+ },
+ {
+  "name": "Lo! Foods Protein Chef High Protein No Maida Rusk (Elaichi Toast)",
+  "brand": "Lo! Foods",
+  "category": "Healthy Biscuits",
+  "subCategory": "Rusk",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "No palm oil",
+   "High Protein",
+   "High in fibre",
+   "No Maida"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/zero-maida-high-protein-wheat-rusk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/1_97.png?v=1787730322"
+ },
+ {
+  "name": "Lo! Foods Protein Chef High Protein Oats Chocolate Chip Cookies",
+  "brand": "Lo! Foods",
+  "category": "Healthy Biscuits",
+  "subCategory": "High Protein Cookies",
+  "packSizes": [
+   "60 g"
+  ],
+  "claims": [
+   "Gluten Free",
+   "High Protein"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/high-protein-chocolate-chip-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/withproductshot.png?v=1758954965"
+ },
+ {
+  "name": "Lo! Foods Protein Chef Keto Almond Cookies",
+  "brand": "Lo! Foods",
+  "category": "Healthy Biscuits",
+  "subCategory": "Keto Cookies",
+  "packSizes": [
+   "100 g",
+   "200 g",
+   "400 g"
+  ],
+  "claims": [
+   "No added sugar",
+   "No Maida"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/keto-cookies-almond",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/keto_almond_cookie.png?v=1779359023"
+ },
+ {
+  "name": "Lo! Foods Ragi Oat Cookies (Sugar Free)",
+  "brand": "Lo! Foods",
+  "category": "Healthy Biscuits",
+  "subCategory": "Millet Cookies",
+  "packSizes": [
+   "80 g"
+  ],
+  "claims": [
+   "Sugar Free",
+   "No palm oil",
+   "Gluten Free",
+   "No maida"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/gluten-free-raagi-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/ragi_cookie.png?v=1779359578"
+ },
+ {
+  "name": "McVitie's Digestive",
+  "brand": "McVitie's",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive (whole wheat, high fibre)",
+  "packSizes": [
+   "250 g"
+  ],
+  "sourceUrl": "https://www.1mg.com/otc/mcvitie-s-digestive-biscuit-otc665198"
+ },
+ {
+  "name": "McVitie's Digestive 0% Added Sugar",
+  "brand": "McVitie's",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive (no added sugar)",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "0% added sugar"
+  ],
+  "sourceUrl": "https://www.1mg.com/otc/mcvitie-s-digestive-biscuit-0-added-sugar-otc665203"
+ },
+ {
+  "name": "McVitie's Digestive 7 Grains",
+  "brand": "McVitie's",
+  "category": "Healthy Biscuits",
+  "subCategory": "Multigrain Digestive",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://www.1mg.com/otc/mcvitie-s-digestive-7-grains-biscuit-otc665205"
+ },
+ {
+  "name": "McVitie's Hobnobs ChocoChip Oats Cookies",
+  "brand": "McVitie's",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "packSizes": [
+   "75 g"
+  ],
+  "sourceUrl": "https://www.jiomart.com/product/mcvities-hobnobs-chocochip-oats-cookies-75-g-mffmtf-7506713"
+ },
+ {
+  "name": "McVitie's Hobnobs Oats Cookies",
+  "brand": "McVitie's",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "packSizes": [
+   "75 g"
+  ],
+  "sourceUrl": "https://www.jiomart.com/product/mcvities-hobnobs-oats-cookies-75-g-mffn3e-7527836"
+ },
+ {
+  "name": "McVitie's Oat Cookie",
+  "brand": "McVitie's",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "packSizes": [
+   "120 g"
+  ],
+  "sourceUrl": "https://www.1mg.com/otc/mcvitie-s-oat-cookie-otc665192"
+ },
+ {
+  "name": "Millet Amma Choco Millet Cookies",
+  "brand": "Millet Amma",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "135 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/choco-millet-cookies-135-grams",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Choco-Millet-Cookies_1.webp?v=1778484577"
+ },
+ {
+  "name": "Millet Amma Nutty Millet Cookies",
+  "brand": "Millet Amma",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "135 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/nutty-millet-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Nutty-Millet-Cookies_1.webp?v=1778654961"
+ },
+ {
+  "name": "Millet Amma Ragi & Oats Cookies",
+  "brand": "Millet Amma",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "135 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://milletamma.com/products/ragi-and-oats-cookies-5-pcsdelivering-bangalore-only",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/1.Ragi_OatsCookies.png?v=1737523846"
+ },
+ {
+  "name": "Millet Amma Royal Mukhwas Classic",
+  "brand": "Millet Amma",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://milletamma.com/products/royal-mukhwas-classic-100gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/products/1400x1400_23_7debd4bc-cd1b-4282-ac2f-7a562bb740c1.jpg?v=1717387301"
+ },
+ {
+  "name": "Millet Amma Royal Mukhwas Sugarfree",
+  "brand": "Millet Amma",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "claims": [
+   "Sugar free",
+   "Gluten free"
+  ],
+  "sourceUrl": "https://milletamma.com/products/royal-mukhwas-sugarfree-100gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/products/1400x1400_e832a142-29a6-4e23-be19-01272ea52901.jpg?v=1717385125"
+ },
+ {
+  "name": "Nourish Organics Almond Buckwheat Cookies",
+  "brand": "Nourish Organics",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Vegan"
+  ],
+  "sourceUrl": "https://nourishorganics.in/products/almond-buckwheat-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0632/4912/1521/files/AB_pack_of_1_23cef0d1-2bbc-4f21-a671-6fbaec406a5d.png?v=1768483654"
+ },
+ {
+  "name": "Nourish Organics Chocolate Coconut Cookies",
+  "brand": "Nourish Organics",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://nourishorganics.in/products/chocolate-coconut-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0632/4912/1521/files/CHOCOLATE_COCONUT_Pack_of_1_5df4d753-62fd-4019-96b5-2f7ffdf97dff.png?v=1740132360"
+ },
+ {
+  "name": "Nourish Organics Fig Amaranth Cookies",
+  "brand": "Nourish Organics",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nourishorganics.in/products/fig-amaranth-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0632/4912/1521/files/FIG_AMARANTH_pack_of_1.png?v=1740128692"
+ },
+ {
+  "name": "Nourish Organics Oats Cranberry Cookies",
+  "brand": "Nourish Organics",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "Vegan"
+  ],
+  "sourceUrl": "https://nourishorganics.in/products/oats-cranberry-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0632/4912/1521/files/OC_pack_of_1.png?v=1740128778"
+ },
+ {
+  "name": "Nutty Yogi Adrak Digestive",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-adrak-digestive-90g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/AdrakDigestive_e1af63b4-4bc5-47e2-97ad-52b5f89071a5.png?v=1715425428"
+ },
+ {
+  "name": "Nutty Yogi Ajwain Digestive",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g",
+   "50 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-ajwain-digestive-90g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/AjwainDigestive_7b399874-6521-4d06-957a-56c0c8fbce20.png?v=1715425531"
+ },
+ {
+  "name": "Nutty Yogi Ayurvedic Digestive Salt",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://nuttyyogi.com/products/ayurvedic-digestive-salt",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/ayurvedicdigestivesalt_2.png?v=1680766566"
+ },
+ {
+  "name": "Nutty Yogi Digestive Barley Drink Mix",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No preservatives",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/digestive-barley-drink-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Digestive_barley.jpg?v=1606373678"
+ },
+ {
+  "name": "Nutty Yogi Digestive Methi",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/digestive-methi",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/DigestiveMethi.png?v=1715427032"
+ },
+ {
+  "name": "Nutty Yogi Digestive Pudina",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-digestive-pudina-90g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/DigestivePudina.png?v=1715426560"
+ },
+ {
+  "name": "Nutty Yogi Haritake - Harad Digestive",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-haritake-harad-digestive-90g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Haritake-HaradDigestive.png?v=1715426277"
+ },
+ {
+  "name": "Nutty Yogi Nimbu Churan Digestive",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nimbu-churan-digestive",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/NimbuChuran.png?v=1715426818"
+ },
+ {
+  "name": "Nutty Yogi Wheat Bran",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "800 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-wheat-bran-chokar-atta-healthy-and-high-fibre-fresh-from-organic-farm-add-to-atta-good-for-digestive-health-800-gm-pack-of-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/41pAqSu2tYL_34ec4eec-3171-4884-9805-89ad24f99caa.jpg?v=1681199765"
+ },
+ {
+  "name": "Nutty Yogi Wheat Bran Chokar Atta",
+  "brand": "Nutty Yogi",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "800 g"
+  ],
+  "claims": [
+   "High protein",
+   "High fibre",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-wheat-bran-chokar-atta-healthy-and-high-fibre-fresh-from-organic-farm-add-to-atta-good-for-digestive-health-800gm-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/41pAqSu2tYL_12a59afa-f2f0-4aab-abcb-dc75171f7354.jpg?v=1681198919"
+ },
+ {
+  "name": "Open Secret Choco Almond Nutty Cookies",
+  "brand": "Open Secret",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://opensecret.in/products/choco-almond-nutty-cookies-pack-of-30",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0629/7252/6778/products/WOCOM81_1.jpg?v=1676385854"
+ },
+ {
+  "name": "Open Secret Digestive Biscuit",
+  "brand": "Open Secret",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://opensecret.in/products/digestive-biscuit-900g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0629/7252/6778/files/2.900g.jpg?v=1789026317"
+ },
+ {
+  "name": "Open Secret High Protein Rusk - Elaichi",
+  "brand": "Open Secret",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "80 g"
+  ],
+  "claims": [
+   "High protein"
+  ],
+  "sourceUrl": "https://opensecret.in/products/open-secret-high-protein-rusk-elaichi-80g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0629/7252/6778/files/Rusklistingfop2.1.jpg?v=1784099250"
+ },
+ {
+  "name": "Open Secret Peanut Butter Nutty Cookies",
+  "brand": "Open Secret",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://opensecret.in/products/open-secret-peanut-butter-nutty-cookies-pack-of-30",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0629/7252/6778/products/Peanut-Butter-Nutty-Cookies_USPs_ff04a0d3-d5f2-4214-984a-a8859a80274f.jpg?v=1753782833"
+ },
+ {
+  "name": "Organic Gyaan Chocolate Cookies",
+  "brand": "Organic Gyaan",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "24 g"
+  ],
+  "ingredients": "Simple ingredients that have a purpose in every bite",
+  "claims": [
+   "Sugar free",
+   "Gluten free",
+   "Vegan"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/tea-trio-pure-herbal-infusions-healing-tea-relaxing-tea-sleeping-tea-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Cookie-Pre-Launch_d0d0eaa6-ea77-4854-ba1a-c1ba242beb80.jpg?v=1795845208"
+ },
+ {
+  "name": "Organic Mandya Almond Cookies (Eggless) (Badam Biscuits)",
+  "brand": "Organic Mandya",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/almond-cookie",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Image_1_15.png?v=1788168327"
+ },
+ {
+  "name": "Organic Mandya Chocolate Chip Cookies (Eggless) (Crunchy Choco Biscuits)",
+  "brand": "Organic Mandya",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/chocolate-cookie",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/1_16.png?v=1788425058"
+ },
+ {
+  "name": "Parle Nutricrunch Digestive",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "claims": [
+   "Digestive rich in fibre, minerals and vitamins"
+  ],
+  "sourceUrl": "https://www.parleproducts.com/parle-platina-range/parle-nutricrunch/9",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/91prodsmall_nutri-digestive.webp"
+ },
+ {
+  "name": "Parle Nutricrunch Digestive Marie",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "sourceUrl": "https://www.parleproducts.com/parle-platina-range/parle-nutricrunch/9"
+ },
+ {
+  "name": "Parle Nutricrunch Ginger Cookies",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive Cookies",
+  "sourceUrl": "https://www.parleproducts.com/parle-platina-range/parle-nutricrunch/9"
+ },
+ {
+  "name": "Parle Nutricrunch Honey & Oats",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Digestive Cookies",
+  "sourceUrl": "https://www.parleproducts.com/parle-platina-range/parle-nutricrunch/9",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/new%20project%20-%202026-11-02t113923.737.png"
+ },
+ {
+  "name": "Parle Nutricrunch Lite Crackers",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Crackers",
+  "sourceUrl": "https://www.parleproducts.com/parle-platina-range/parle-nutricrunch/9",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/88prodsmall_nutri-lite-cracker.webp"
+ },
+ {
+  "name": "Parle Nutricrunch Millet Cookies",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Millet Cookies",
+  "sourceUrl": "https://www.parleproducts.com/parle-platina-range/parle-nutricrunch/9",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/new%20project%20-%202026-11-02t114317.521.png"
+ },
+ {
+  "name": "Parle Nutricrunch Premium Digestive Banana, Cinnamon & Oats Cookies",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Digestive Cookies",
+  "claims": [
+   "ZERO% Maida",
+   "Rich in oats and cashew"
+  ],
+  "sourceUrl": "https://www.parleproducts.com/brands/nutricrunch-premium-digestive/50",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/208prodsmall_Nutricrunch-Banana.webp"
+ },
+ {
+  "name": "Parle Nutricrunch Premium Digestive Chocolate, Cashew & Oats Cookies",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Digestive Cookies",
+  "claims": [
+   "ZERO% Maida",
+   "Rich in oats and cashew"
+  ],
+  "sourceUrl": "https://www.parleproducts.com/brands/nutricrunch-premium-digestive/50",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/207prodsmall_Nutricrunch-Chocolate.webp"
+ },
+ {
+  "name": "Parle Nutricrunch Premium Digestive Cranberry, Cashew & Oats Cookies",
+  "brand": "Parle",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Digestive Cookies",
+  "claims": [
+   "ZERO% Maida",
+   "Rich in oats and cashew"
+  ],
+  "sourceUrl": "https://www.parleproducts.com/brands/nutricrunch-premium-digestive/50",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/206prodsmall_Nutricrunch-Cranberry.webp"
+ },
+ {
+  "name": "Patanjali 7 Grain Digestive Biscuit",
+  "brand": "Patanjali",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "packSizes": [
+   "200 g"
+  ],
+  "ingredients": "Wheat flour (Atta- 42.8%), Edible vegetable oil (Refined Palm oil), Sugar, Multi grain flour (18.7%) (Ragi, Wheat bran, Oats, Corn flakes, Rice, Jowar, Bengal gram), Invert sugar syrup, Raising agent (INS 500(ii), INS 503(ii), lodized salt, Malt extract, Nature identical & Artificial flavouring substances (Vanilla & Honey), Acidity regulator {INS 296, INS 334, INS 450(i)), Flour Treatment agent (INS 223)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/biscuits-and-cookies/7-grain-digestive-biscuit/4222",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1791259247sg1.webp"
+ },
+ {
+  "name": "Patanjali Aarogya Biscuits",
+  "brand": "Patanjali",
+  "category": "Healthy Biscuits",
+  "subCategory": "Multigrain",
+  "packSizes": [
+   "68 g"
+  ],
+  "ingredients": "Wheatflour (Atta) 52.76%, Edible vegetable oil (Palm Oil), Sugar, Invert sugar syrup, Mixed Flours (Barley 1.1%, Water Chestnut 0.55%, Black Gram 0.41%, Jowar 0.27%, Amaranth, Matiz 0.21%, Dextrose, Wheat Bran, Sweetened Condensed Milk, Skimmed milk powder, lodized salt, Raising agents (503(ii), 500(i), Honey, Nature identical & Artificial flavouring substances (Honey & Butter), Emulsifier (INS 322(i), INS 472e), Dehydrated Vegetable Powder (Tomato Powder 0.14%, Carrot Powder 0.07%), Butter, Dough conditioner (INS 223)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/biscuits-and-cookies/patanjali-aarogya-biscuits/6952",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1758871234aarogyabiscuit68g1.webp"
+ },
+ {
+  "name": "Patanjali Atta Biscuit",
+  "brand": "Patanjali",
+  "category": "Healthy Biscuits",
+  "subCategory": "Whole Wheat",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat Flour (Atta) 51.61%, Khand 24.19%, Interesterified vegetable Fat, Rice bran oil, Desi ghee 1.61%, sweetened Condensed milk, Custard powder, Suji, Raising agents {INS 500 (ii), INS 503 (ii)}, lodized Salt, Natural flavouring substances",
+  "claims": [
+   "Made with Whole Wheat (Atta)",
+   "Sweetened with Khand",
+   "No Palm Oil",
+   "Goodness of desi ghee"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/biscuits-and-cookies/patanjali-atta-biscuit/7237",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1789975686ab1.webp"
+ },
+ {
+  "name": "Patanjali Digestive Biscuits",
+  "brand": "Patanjali",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "packSizes": [
+   "100 g"
+  ],
+  "ingredients": "Wheat flour Vegetable Oil (Palm Oil), Sugar, Wheat Bran (3%), Invert Sugar Syrup, Raising Agent [INS 500 (ii), INS 503 (ii), INS 341(i)], lodized Salt, Malt Extract, Acidity Regulator [INS 296, INS 334], Nature Identical Flavouring Substances (Vanilla), Flour Treatment Agent (INS 223).",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/biscuits-and-cookies/patanjali-digestive-biscuits/4153",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1695881848MarieDigestive100g1.png"
+ },
+ {
+  "name": "Patanjali Digestive Cookies",
+  "brand": "Patanjali",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "packSizes": [
+   "250 g"
+  ],
+  "ingredients": "Wheat flour (Atta-44.3%), Edible Vegetable oil (Palm oil), Sugar, Fructo-oligosaccharides, Wheat Bran, Dextrose, Multi grains flour 2.42% (Barley, Water caltrop, Amaranth, Corn, Sorghum, Gram), Oats, Maltodextrin, lodized salt, Milk solids, Clarified Butter, Raising agent {INS 500 (ii), INS 503(ii)}, Nature identical & Artificial flavouring substances (Butter), Flour Treatment agent (INS 223), Acidity regulator (INS 296), Texturizer {INS 341(1)}",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/biscuits-and-cookies/patanjali-digestive-cookies/3701",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1734335104DigestiveBiscuit250g1.png"
+ },
+ {
+  "name": "Patanjali Ragi Cookies Digestive",
+  "brand": "Patanjali",
+  "category": "Healthy Biscuits",
+  "subCategory": "Ragi / Millet",
+  "packSizes": [
+   "200 g"
+  ],
+  "ingredients": "Wheat flour (Atta- 42.8%), Edible vegetable oil (Refined Palm oil), Ragi flour (15.65%), Sugar, Wheat bran, Invert sugar syrup, Raising agent (INS 500(ii), INS 503()), lodized salt, Malt extract, Artificial flavouring substances (vanilla & Mix Fruit), Acidity regulator [INS 296, INS 334, INS 450(i)), Natural colour (INS 150d), Flour Treatment agent (INS 223)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/biscuits-and-cookies/ragi-cookies-digestive/4221",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1733468415RagiCookies200g1.png"
+ },
+ {
+  "name": "RiteBite Max Protein Nuts & Seeds Cookie",
+  "brand": "RiteBite Max Protein",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://maxprotein.in/products/max-protein-nuts-seeds-cookie-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0512/8827/7146/products/Mood-Shot_a69984f7-2c38-4f17-b7d9-b42555f8ebda.png?v=1677668100"
+ },
+ {
+  "name": "RiteBite Max Protein Oats & Raisins Cookie",
+  "brand": "RiteBite Max Protein",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://maxprotein.in/products/max-protein-oats-raisins-cookie-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0512/8827/7146/products/Mood-Shot_14852be1-e6ed-499e-bf77-4fe0da0e6990.png?v=1677666504"
+ },
+ {
+  "name": "Slurrp Farm Banana Oat Cookies I Multigrain Biscuits",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/the-good-cookie-yummy-no-maida-no-refined-sugar-banana-oat-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/BananaOatCookieListing_D2C_1500x1500_1copy_f1d57100-c3cc-4350-9c42-15a3a4a4fd09.jpg?v=1783411177"
+ },
+ {
+  "name": "Slurrp Farm Banana Oat Multigrain Cookies (Super Saver Pack)",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/no-maida-no-refined-sugar-banana-oat-cookies-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/Untitled_design_-_2026-06-12T133711.064.png?v=1781258116"
+ },
+ {
+  "name": "Slurrp Farm Choco Ragi & Banana Oat Multigrain Cookies (Super Saver Pack)",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/banana-oat-and-choco-ragi-cookies-healthy-multigrain-cookies-combos",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/Untitleddesign-2026-06-17T110322.859_5924bada-b26c-417b-a471-54e1de5158f5.png?v=1781675904"
+ },
+ {
+  "name": "Slurrp Farm Choco Ragi Cookie",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://slurrpfarm.com/products/choco-ragi-cookie",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/Cookie_Choco-Ragi_D2C_1500x1500_12_b7bfe5b6-677c-4421-9347-b9e6ef33ff25.jpg?v=1753171642"
+ },
+ {
+  "name": "Slurrp Farm Choco Ragi Cookies (Super Saver Pack)",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/no-maida-no-refined-sugar-choco-ragi-cookie",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/Untitleddesign-2026-06-12T133717.091.png?v=1781258124"
+ },
+ {
+  "name": "Slurrp Farm Choco Ragi Cookies (Yummy Multigrain Biscuits)",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "Gluten free",
+   "No maida",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/the-good-cookie-tasty-no-maida-no-refined-sugar-choco-ragi-cookie",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/ChocoRagiListing_D2C_1500x1500_1copy_016beebb-f91f-410a-93df-0613742de9f6.jpg?v=1783410915"
+ },
+ {
+  "name": "Slurrp Farm Double Choco Multigrain Cookies (Super Saver Pack)",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/double-choco-multigrain-cookies-buy-3-get-1-free-super-saver-pack",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/cookie2Back_5_1.png?v=1792497191"
+ },
+ {
+  "name": "Slurrp Farm Double Choco Multigrain Cookies (Yummy Biscuits)",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/double-choco-chip-cookie-monocarton",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/DCC_Cookie_ListingPackAnimation.webp?v=1790061909"
+ },
+ {
+  "name": "Slurrp Farm Milky Choco Chip Cookies (Super Saver Pack)",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/milky-choco-chip-cookies-buy-3-get-1-free-super-saver-pack",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/Milkychoco-chipCookiespackof4_Buy3Get1__1500x1500_D2Ccopy.jpg?v=1784620456"
+ },
+ {
+  "name": "Slurrp Farm Milky Choco Chip Cookies I Yummy Multigrain Biscuits",
+  "brand": "Slurrp Farm",
+  "category": "Healthy Biscuits",
+  "claims": [
+   "No maida",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/milky-choco-chip-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/MilkyChoco-chipCookieListing_D2C_1500x1500_1copy.jpg?v=1783411103"
+ },
+ {
+  "name": "Snackible Almond Cookies (No Refined Sugar)",
+  "brand": "Snackible",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "70 g"
+  ],
+  "ingredients": "Edible Vegetable Butter, Oatmeal Powder, Jaggery, Whole Wheat Flour, Refined Flour, Almond Powder, Almond Extract, Vanilla Extract, Rock Salt",
+  "claims": [
+   "Vegan",
+   "No preservatives",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://snackible.com/products/almond-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0126/6732/2432/files/DSC07796_1.jpg?v=1752693835"
+ },
+ {
+  "name": "Snackible Coffee Cookies (No Refined Sugar)",
+  "brand": "Snackible",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "70 g"
+  ],
+  "ingredients": "Made with Oatmeal Powder, Vegan, No Refined Sugar, Source of Protein, Source of Fibre, No Preservatives, Low Sodium",
+  "claims": [
+   "Vegan",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://snackible.com/products/coffee-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0126/6732/2432/files/CopyofDSC01987_1_b6853aea-3655-4d2a-bf49-f635394a42c1.jpg?v=1780055111"
+ },
+ {
+  "name": "Snackible Dark Chocolate & Beetroot Cookies (No Refined Sugar)",
+  "brand": "Snackible",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "70 g"
+  ],
+  "ingredients": "Edible Vegetable Butter, Oatmeal Powder, Jaggery, Whole Wheat Flour, Refined Flour, Dark Chocolate, Beetroot Oleoresin, Beetroot Extract",
+  "claims": [
+   "Vegan",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://snackible.com/products/dark-chocolate-and-beetroot-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0126/6732/2432/files/CopyofDSC02057.jpg?v=1780055434"
+ },
+ {
+  "name": "Snackible Ginger Snap Cookies (No Refined Sugar)",
+  "brand": "Snackible",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "70 g"
+  ],
+  "ingredients": "Edible Vegetable Butter, Oatmeal Powder, Whole Wheat Flour, Refined Wheat Flour, Jaggery, Ginger Powder, Ginger Oleoresin, Vanilla Extract, Rock Salt",
+  "claims": [
+   "Vegan",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://snackible.com/products/ginger-snap-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0126/6732/2432/files/Gingercookies.jpg?v=1780055561"
+ },
+ {
+  "name": "Sorich Organics Caramelized Cracker",
+  "brand": "Sorich Organics",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g",
+   "200 g"
+  ],
+  "sourceUrl": "https://sorichorganics.com/products/caramelized-cracker",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0037/1304/0499/files/17_c0b6a294-965f-49f7-8e64-8dee4513cf09.jpg?v=1762844135"
+ },
+ {
+  "name": "Sorich Organics Lightly Seasoned 7-in-1 Seeds Crackers",
+  "brand": "Sorich Organics",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "65 g",
+   "200 g"
+  ],
+  "claims": [
+   "Organic",
+   "Raw"
+  ],
+  "sourceUrl": "https://sorichorganics.com/products/lightly-seasoned-7-in-1-seeds-crackers-75-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0037/1304/0499/files/2_a2e9f8d1-d826-440d-8ddb-bfdd87d108b6.jpg?v=1758007769"
+ },
+ {
+  "name": "Sorich Organics Pudina 7-in-1 Seeds Crackers",
+  "brand": "Sorich Organics",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "65 g",
+   "200 g"
+  ],
+  "claims": [
+   "Organic",
+   "Raw"
+  ],
+  "sourceUrl": "https://sorichorganics.com/products/pudina-7-in-1-seeds-crackers-75-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0037/1304/0499/files/2_780c63cc-3688-43f5-9800-89d2f832f86d.jpg?v=1758007762"
+ },
+ {
+  "name": "Sorich Organics Pudina Seeds Cracker",
+  "brand": "Sorich Organics",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "100 g",
+   "150 g"
+  ],
+  "sourceUrl": "https://sorichorganics.com/products/pudina-seeds-cracker-crispy-healthy-snack-with-pudina-masala-twist",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0037/1304/0499/files/10_35362a15-3b4b-48e4-8e02-af57c6063cf1.jpg?v=1762413963"
+ },
+ {
+  "name": "Sugar Free D'lite Cookies Choco Chips",
+  "brand": "Sugar Free D'lite",
+  "category": "Healthy Biscuits",
+  "subCategory": "No Added Sugar Cookies",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://www.1mg.com/otc/sugar-free-d-lite-cookies-choco-chips-no-added-sugar-otc1027946"
+ },
+ {
+  "name": "Sugar Free D'lite Cookies Mocha Hazelnut",
+  "brand": "Sugar Free D'lite",
+  "category": "Healthy Biscuits",
+  "subCategory": "No Added Sugar Cookies",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://www.1mg.com/otc/sugar-free-d-lite-cookies-mocha-hazelnut-no-added-sugar-otc1027950"
+ },
+ {
+  "name": "Sugar Free D'lite Cookies Yummy Berry",
+  "brand": "Sugar Free D'lite",
+  "category": "Healthy Biscuits",
+  "subCategory": "No Added Sugar Cookies",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://www.1mg.com/otc/sugar-free-d-lite-cookies-yummy-berry-no-added-sugar-otc1027948"
+ },
+ {
+  "name": "Sunfeast Farmlite 5 Grain Digestive",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "claims": [
+   "High fibre",
+   "Goodness of 5 grains (ragi, oats, jowar, corn, wheat)"
+  ],
+  "sourceUrl": "https://blinkit.com/prn/sunfeast-farmlite-5-grain-digestive-biscuit/prid/409326"
+ },
+ {
+  "name": "Sunfeast Farmlite 5 Seed Digestive",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "claims": [
+   "High fibre",
+   "Goodness of 5 power seeds & wheat fibre"
+  ],
+  "sourceUrl": "https://www.zepto.com/pn/sunfeast-farmlite-5-seed-digestive-biscuit-high-fibre-goodness-of-5-power-seeds-wheat-fibre/pvid/22a276d8-da9c-40b6-8ddf-633c2c66f6c5"
+ },
+ {
+  "name": "Sunfeast Farmlite Digestive (No Added Sugar)",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "claims": [
+   "No added sugar",
+   "No artificial sweetener",
+   "No maida"
+  ],
+  "sourceUrl": "https://www.jiomart.com/p/groceries/sunfeast-farmlite-digestive-biscuits-100-g-pouch/491278667"
+ },
+ {
+  "name": "Sunfeast Farmlite Digestive High Fibre",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Digestive",
+  "claims": [
+   "High fibre"
+  ],
+  "sourceUrl": "https://www.jiomart.com/p/groceries/sunfeast-farmlite-digestive-high-fibre-biscuits-250-g/596548935"
+ },
+ {
+  "name": "Sunfeast Farmlite Oats & Almonds Cookies",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "sourceUrl": "https://blinkit.com/prn/sunfeast-farmlite-oats-almonds-cookies/prid/34676"
+ },
+ {
+  "name": "Sunfeast Farmlite Oats & Raisins Cookies",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "sourceUrl": "https://www.swiggy.com/instamart/p/oats-raisin-cookies-by-sunfeast-farmlite-CMTDDSF8V3"
+ },
+ {
+  "name": "Sunfeast Farmlite Oats with Chocolate Cookies",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Oats Cookies",
+  "sourceUrl": "https://blinkit.com/prn/sunfeast-farmlite-oats-with-chocolate-cookies/prid/86626"
+ },
+ {
+  "name": "Sunfeast Farmlite Sugar Free Choco Nut Cookies",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Sugar-free Cookies",
+  "claims": [
+   "Sugar free",
+   "Source of protein",
+   "No trans fats"
+  ],
+  "sourceUrl": "https://itcportal.com/media-centre/itc-stories/itc-sunfeast-farmlite-sugar-free-cookies-new-launch.html"
+ },
+ {
+  "name": "Sunfeast Farmlite Sugar Free Hazelnut & Oats Cookies",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Sugar-free Cookies",
+  "claims": [
+   "Sugar free",
+   "Source of protein",
+   "No trans fats",
+   "Lactose free"
+  ],
+  "sourceUrl": "https://itcportal.com/media-centre/itc-stories/itc-sunfeast-farmlite-sugar-free-cookies-new-launch.html"
+ },
+ {
+  "name": "Sunfeast Farmlite Super Millets Ragi & Jowar Chocochip Cookies",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Millet Cookies",
+  "claims": [
+   "Millet-based"
+  ],
+  "sourceUrl": "https://blinkit.com/prn/sunfeast-farmlite-super-millets-chocochip-cookies/prid/519454"
+ },
+ {
+  "name": "Sunfeast Farmlite Super Millets Ragi & Jowar Cookies",
+  "brand": "Sunfeast",
+  "category": "Healthy Biscuits",
+  "subCategory": "Millet Cookies",
+  "claims": [
+   "Millet-based"
+  ],
+  "sourceUrl": "https://blinkit.com/prn/sunfeast-farmlite-super-millets-ragi-jowar-cookies/prid/519455"
+ },
+ {
+  "name": "SuperYou Cookies and Cream Mini",
+  "brand": "SuperYou",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://superyou.in/products/cookies-and-cream-pack-of-20",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0902/2590/1858/files/Cookies_CookiesandCreamComboPackof20.jpg?v=1767006344"
+ },
+ {
+  "name": "Tata Soulfull Millet Rusk 0% Added Sugar",
+  "brand": "Tata Soulfull",
+  "category": "Healthy Biscuits",
+  "subCategory": "Rusk",
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-soulfull-millet-rusk-zero-added-sugar",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/Rusk-0-Added-sugar_170g_FOP.png?v=1786441918"
+ },
+ {
+  "name": "Tata Soulfull Millet Rusk Crunchy Seed Mix",
+  "brand": "Tata Soulfull",
+  "category": "Healthy Biscuits",
+  "subCategory": "Rusk",
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-soulfull-millet-rusk-crunchy-seed-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/Millet_Rusk_Crunchy_Seed_Mix_Sachet-Pouch_180g.png?v=1786442099"
+ },
+ {
+  "name": "Tata Soulfull No Maida Rusk Butter",
+  "brand": "Tata Soulfull",
+  "category": "Healthy Biscuits",
+  "subCategory": "Rusk",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-soulfull-no-maida-rusk-butter-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/Soulfull-No-Maida-Rusk-Butter-200g_FOP.jpg?v=1788354085"
+ },
+ {
+  "name": "Tata Soulfull No Maida Rusk Elaichi",
+  "brand": "Tata Soulfull",
+  "category": "Healthy Biscuits",
+  "subCategory": "Rusk",
+  "packSizes": [
+   "250 g"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-soulfull-millet-rusk-crunchy-seed-mix-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/Soulfull-No-Maida-Rusk-Elaichi-200g_FOP_11zon.png?v=1786444948"
+ },
+ {
+  "name": "The Health Factory Zero Maida Digestive Biscuits- Cinnamon & Jaggery",
+  "brand": "The Health Factory",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://thehealthfactory.in/products/zero-maida-digestive-biscuits-cinnamon-jaggery",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4300/5393/files/1_782a3b82-70a4-4119-865e-acafcd7eae6d.webp?v=1785498697"
+ },
+ {
+  "name": "The Health Factory Zero Maida Digestive Biscuits- Multigrain & Seeds",
+  "brand": "The Health Factory",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://thehealthfactory.in/products/zero-maida-digestive-biscuits-multigrain-seeds",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4300/5393/files/1_40de33d4-893b-4dd3-b28a-b207058a78ac.webp?v=1785498738"
+ },
+ {
+  "name": "The Health Factory Zero Maida Digestive Classic",
+  "brand": "The Health Factory",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://thehealthfactory.in/products/zero-maida-digestive-classic",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4300/5393/files/1_2.webp?v=1787830977"
+ },
+ {
+  "name": "The Health Factory Zero Maida Digestive Honey & Oats",
+  "brand": "The Health Factory",
+  "category": "Healthy Biscuits",
+  "sourceUrl": "https://thehealthfactory.in/products/zero-maida-digestive-honey-oats",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4300/5393/files/1_1_e3f774bc-4df1-4029-b4f6-4f332723551d.webp?v=1787831027"
+ },
+ {
+  "name": "The Health Factory Zero Maida Rusk Cinnamon Bliss",
+  "brand": "The Health Factory",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "210 g"
+  ],
+  "sourceUrl": "https://thehealthfactory.in/products/zero-maida-rusk-cinnamon-bliss-3-packs-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4300/5393/files/1_29f04f81-fef3-4a2d-8b9f-8c69aa457888.webp?v=1784536123"
+ },
+ {
+  "name": "The Health Factory Zero Maida Rusk Classic Milk",
+  "brand": "The Health Factory",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "210 g"
+  ],
+  "sourceUrl": "https://thehealthfactory.in/products/zero-maida-rusk-classic-milk-3-packs-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4300/5393/files/1_5122dc16-e903-4976-8c2f-6e0b4faa908f.webp?v=1784536472"
+ },
+ {
+  "name": "The Health Factory Zero Maida Rusk Royal Elaichi",
+  "brand": "The Health Factory",
+  "category": "Healthy Biscuits",
+  "packSizes": [
+   "210 g"
+  ],
+  "sourceUrl": "https://thehealthfactory.in/products/zero-maida-rusk-royal-elaichi-3-packs-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0555/4300/5393/files/1_b8d486bc-1477-4f2f-a654-ec35bf9855e3.webp?v=1784536045"
+ },
+ {
+  "name": "Unibic Sugar Free Cashew Butter Cookies",
+  "brand": "Unibic",
+  "category": "Healthy Biscuits",
+  "subCategory": "Sugar Free Cookies",
+  "claims": [
+   "Sugar free"
+  ],
+  "sourceUrl": "https://www.jiomart.com/product/unibic-sugar-free-cashew-butter-cookies-675-g-mffmzy-7520635"
+ },
+ {
+  "name": "Unibic Sugar Free Multigrain Cookies",
+  "brand": "Unibic",
+  "category": "Healthy Biscuits",
+  "subCategory": "Sugar Free Multigrain Cookies",
+  "packSizes": [
+   "75 g"
+  ],
+  "claims": [
+   "No added sugar",
+   "Contains maltitol",
+   "45% cereals",
+   "4% nuts"
+  ],
+  "sourceUrl": "https://pharmeasy.in/health-care/products/unibic-cookies-multigrain-sugar-free-75-gm-3641569"
+ },
+ {
+  "name": "Unibic Sugar Free Oatmeal Cookies",
+  "brand": "Unibic",
+  "category": "Healthy Biscuits",
+  "subCategory": "Sugar Free Oats Cookies",
+  "packSizes": [
+   "75 g"
+  ],
+  "ingredients": "Wheat Flour, Sweetener (E965 - Maltitol, E955 - Sucralose), Butter, Edible Vegetable Oil (Palm), Rolled Oats (8%), Dextrin, Desiccated Coconut Powder, Leavening Agents (E503ii, E500ii), Emulsifier (E322 from Soya), Salt",
+  "claims": [
+   "Sugar free",
+   "Diabetic friendly",
+   "Enriched with natural oats"
+  ],
+  "sourceUrl": "https://pharmeasy.in/health-care/products/unibic-s-f-cookies-oatmeal---75gm-942208"
+ }
+]

@@ -1,0 +1,944 @@
+[
+ {
+  "name": "Apis Cornflakes",
+  "brand": "Apis",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Flakes, particularly whole grain varieties, are high in dietary fiber",
+   "Fiber aids digestion by promoting regular bowel movements and can help prevent constipation"
+  ],
+  "sourceUrl": "https://www.apisindia.com/en/our-brand"
+ },
+ {
+  "name": "Bagrry's Choco Fills+ Multigrain",
+  "brand": "Bagrry's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Cereal",
+  "packSizes": [
+   "250 g"
+  ],
+  "ingredients": "Whole Wheat Flour, Corn Flour, Rice Flour, Oat Flour, Ragi Flour, Choco Cream, Milk Powder, Cocoa Solids",
+  "claims": [
+   "5 Grain Goodness",
+   "No Maida",
+   "Super Chocolaty",
+   "Anytime Snack"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/choco-fills",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/ChocoFills250gBoxFront2.jpg?v=1706611923"
+ },
+ {
+  "name": "Bagrry's Choco+ Moons & Stars",
+  "brand": "Bagrry's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "1200 g",
+   "24 g"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/bagrry-s-choco-moons-stars",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/1_35e0c673-91f5-41cd-a17c-3f654cdf2f06.png?v=1768819224"
+ },
+ {
+  "name": "Bagrry's Choco+ with 3 Great Grains",
+  "brand": "Bagrry's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "22 g",
+   "375 g",
+   "1 kg"
+  ],
+  "ingredients": "Oats, Whole Wheat, Chocolate Powder, Rice Flour, Wheat bran",
+  "claims": [
+   "3 Grain Goodness",
+   "No Maida",
+   "Super Chocolaty",
+   "Anytime Snack"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/choco-with-3-great-grains",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/1_fc4e721e-36b3-4058-81a1-f1dee446b400.jpg?v=1781094508"
+ },
+ {
+  "name": "Bagrry's Corn Flakes Plus - Almond & Honey",
+  "brand": "Bagrry's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "750 g",
+   "300 g"
+  ],
+  "ingredients": "Golden Corn, Raw Honey, Wheat Fibre, Added almonds",
+  "claims": [
+   "Helps You Stay Fit",
+   "Source of Protein",
+   "2X Fibre vs Regular Corn flakes",
+   "Made with Golden Corn"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/cornflakes-almond-honey",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/1_5db3437e-9abc-4e11-bf27-26a320c6b8b9.jpg?v=1787203292"
+ },
+ {
+  "name": "Bagrry's Corn Flakes Plus Original & Healthier",
+  "brand": "Bagrry's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "1.2 kg",
+   "1 kg",
+   "800 g",
+   "475 g",
+   "300 g"
+  ],
+  "ingredients": "Golden Corn, Wheat Fibre",
+  "claims": [
+   "Helps You Stay Fit",
+   "Source of Protein",
+   "2X Fibre vs Regular Corn flakes",
+   "Made with Golden Corn"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/cornflakes-original-and-healthier",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/1_9_7033f41b-7f0e-49e9-9a76-51fff045763c.jpg?v=1731059842"
+ },
+ {
+  "name": "Bagrry's Total Bran Wheat Flakes - No Added Sugar",
+  "brand": "Bagrry's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Wheat Bran Flakes",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Whole Wheat Flakes",
+  "claims": [
+   "Whole-grain and high-fibre goodness, with no added sugar!",
+   "Helps manage weight",
+   "Source of Protein",
+   "Source of Fibre",
+   "Whole-grain Wheat",
+   "Diabetic Friendly"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/total-bran-wheatflakes-no-added-sugar",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/1_83a0e835-dd10-4673-bbb5-dc2579cfda9c.jpg?v=1746442141"
+ },
+ {
+  "name": "Bagrry's Wheat Bran",
+  "brand": "Bagrry's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Bran",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "ingredients": "Whole Wheat Bran",
+  "claims": [
+   "Source of Iron",
+   "Helps Manage weight",
+   "Good for Digestive Health",
+   "High in Fibre",
+   "High in Protein"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/wheat-bran",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/1_ecdbc7e7-7203-44a1-a14a-33df13b78384.jpg?v=1787122682"
+ },
+ {
+  "name": "Dabur Honey Cornflakes",
+  "brand": "Dabur",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "650 g"
+  ],
+  "sourceUrl": "https://www.daburshop.com/products/dabur-honey-cornflakes-650g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/FR247650T_1_18663d05-32c1-4df9-8f66-d89dbb151d4e.png?v=1748334060"
+ },
+ {
+  "name": "Healthy Master Choco Cream Fills",
+  "brand": "Healthy Master",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "200 g",
+   "400 g"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/choco-cream-fills",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/Choco_Cream_Fills.jpg?v=1793787675"
+ },
+ {
+  "name": "Healthy Master Co-Co Vanilla Cream Fills",
+  "brand": "Healthy Master",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "400 g",
+   "200 g"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/co-co-vanilla-cream-fills",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/Co-Co_Vanilla_Cream_Fills.jpg?v=1793787675"
+ },
+ {
+  "name": "Kellogg's All Bran Wheat Flakes",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Wheat Bran Flakes",
+  "packSizes": [
+   "440 g"
+  ],
+  "claims": [
+   "Made with whole grain",
+   "7 essential vitamins and iron",
+   "High in protein & fibre"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B00TIMNVMU",
+  "imageUrl": "https://m.media-amazon.com/images/I/711mD7y5U7L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Chocos",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "52 g",
+   "125 g",
+   "385 g"
+  ],
+  "claims": [
+   "Protein & fibre of 1 roti in each bowl",
+   "High in calcium & protein",
+   "10 essential vitamins & minerals",
+   "Made with whole grain"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B09VGF2HM8",
+  "imageUrl": "https://m.media-amazon.com/images/I/81qiG+35lpL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Chocos Crunchy Bites",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "375 g"
+  ],
+  "claims": [
+   "Source of calcium",
+   "High in protein",
+   "10 essential vitamins & minerals",
+   "Source of fibre"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B08N1PGLQ7",
+  "imageUrl": "https://m.media-amazon.com/images/I/81ilph8tn0L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Chocos Fills Caramel",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Cereal",
+  "packSizes": [
+   "150 g"
+  ],
+  "ingredients": "MULTIGRAIN FLOUR MIX (57.5%) {WHEAT FLOUR (ATTA) (51.3%), RICE FLOUR (3.1%), CORN MEAL (3.1%)}, CARAMEL CRÈME FILLING [SUGAR, VEGETABLE OIL (PALM OLEIN), MILK SOLIDS, CARAMELIZED SUGAR, ANHYDROUS MILK FAT, EMULSIFIER (INS 322(i)), IODIZED SALT, FLAVOURS {ARTIFICIAL (CARAMEL) & NATURE IDENTICAL (VANILLIN)}, COLOUR (INS 160a(iii))], SUGAR, COCOA SOLIDS (2.2%), IODIZED SALT, ANTIOXIDANT (INS 307b), VITAMINS. ALLERGEN DECLARATION: CONTAINS WHEAT, SOY & MILK. MAY CONTAIN NUTS, OATS & BARLEY.",
+  "claims": [
+   "0% maida",
+   "Multigrain: wheat, rice & corn",
+   "Contains protein & vitamins"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0F3NV86MC",
+  "imageUrl": "https://m.media-amazon.com/images/I/51Lbrs-GotL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Chocos Fills Double Chocolaty",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Cereal",
+  "packSizes": [
+   "150 g",
+   "175 g",
+   "250 g",
+   "300 g"
+  ],
+  "claims": [
+   "Multigrain",
+   "High in protein",
+   "0% maida",
+   "High in B vitamins"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B075YXFCKZ",
+  "imageUrl": "https://m.media-amazon.com/images/I/71IljRyh4QL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Chocos Moons & Stars",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "350 g",
+   "375 g"
+  ],
+  "ingredients": "Multigrain flour mix (65%) {wheat flour (atta) (45%), corn meal (10%), ragi flour (5.0%), sorghum (jowar) flour (5.0%)}, sugar, cocoa solids (4.9%), minerals, cereal extract, iodized salt, colour (INS 150d), flavours {nature identical & artificial (cream)}, vitamins, antioxidant (INS 307b).",
+  "claims": [
+   "With whole grain",
+   "Source of fibre",
+   "High in calcium & protein",
+   "10 essential vitamins & minerals"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B07L94T8P7",
+  "imageUrl": "https://m.media-amazon.com/images/I/81ZxhQcqA8L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Corn Flakes Original",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "28 g",
+   "100 g",
+   "475 g",
+   "900 g"
+  ],
+  "ingredients": "Corn Grits,Sugar,Cereal Extract,Iodized Salt,Vitamins,Antioxidant(INS 307b),Minerals",
+  "claims": [
+   "Power of 5: Energy, Protein, Iron, Calcium, Vitamins B1, B2, B3 & C",
+   "Naturally cholesterol free"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B00TIMOXFO",
+  "imageUrl": "https://m.media-amazon.com/images/I/71LwIz1RPUL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Corn Flakes Real Almond Honey",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "300 g",
+   "650 g",
+   "1 kg"
+  ],
+  "claims": [
+   "High in Iron, Vitamin B1, B2, B3, B6 & C",
+   "Naturally cholesterol free"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0156LWWJE",
+  "imageUrl": "https://m.media-amazon.com/images/I/61ULZlaDaIL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Corn Flakes Real Honey",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "300 g",
+   "630 g"
+  ],
+  "claims": [
+   "High in Iron, Vitamin B1, B2, B3, B6 & C",
+   "Naturally cholesterol free"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0156LX9K0",
+  "imageUrl": "https://m.media-amazon.com/images/I/61JKcmRuuGL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Corn Flakes Real Strawberry Puree",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "300 g",
+   "575 g"
+  ],
+  "claims": [
+   "High in Iron, Vitamin B1, B2, B3, B6 & C",
+   "Naturally cholesterol free"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0156LXGD0",
+  "imageUrl": "https://m.media-amazon.com/images/I/81zClvWmxHL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Froot Loops",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids Cereal",
+  "packSizes": [
+   "285 g"
+  ],
+  "ingredients": "Multigrain Flour Mix (71.8%) {Corn Flour (40.2%, Wheat Flour (Atta) (18.4%), Whole Oats Flour (8.6%), Refined Wheat Flour (Maida) (4.6%)}, Sugar, Iodized Salt, Minerals, Colours {(INS162), (INS160c(i), (INS100(i))}, Vegetable Extract (Black Carrot Extract), Flavour (Nature Identical), Vitamins, Antioxidant (INS 307b)",
+  "claims": [
+   "Power of 5: Energy, Protein, Iron, Calcium, Vitamins B1, B2, B3 & C",
+   "Crunchy multigrain"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B096JZNHKW",
+  "imageUrl": "https://m.media-amazon.com/images/I/81MrQKwenmL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Multigrain Chocos",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "127 g",
+   "250 g",
+   "385 g",
+   "675 g"
+  ],
+  "ingredients": "Multigrain Flour Mix (64.8%) (wheat Flour (atta) (55.8%),Sorghum (jowar) Flour (3%),Rice Flour (3%),Corn Meal (3%)},Sugar,Cocoa Solids (5.3%), Minerals,Cereal Extract,Iodized Salt,Colours (ins 150a, Ins 150d),Edible Vegetable Oil (palmolein),Flavours {nature Identical & Artificial (cream)},Vitamins, Antioxidant (ins 307b).",
+  "claims": [
+   "No maida",
+   "Power of 5 nutrients: protein, fibre, iron, calcium, vitamins"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B08N1QZG6M",
+  "imageUrl": "https://m.media-amazon.com/images/I/819UueOb1+L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Multigrain Chocos Duet",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "375 g"
+  ],
+  "ingredients": "MULTIGRAIN FLOUR MIX (64.8%) {WHEAT FLOUR (ATTA) (55.8%), SORGHUM (JOWAR) FLOUR (3%), RICE FLOUR (3%), CORN MEAL (3%)}, SUGAR, COCOA SOLIDS (5.3%), MINERALS, CEREAL EXTRACT, IODIZED SALT, COLOURS (INS 150a, INS 150d), EDIBLE VEGETABLE OIL (PALMOLEIN), FLAVOURS {NATURE IDENTICAL & ARTIFICIAL (CREAM)}, VITAMINS, ANTIOXIDANT (INS 307b). ALLERGEN DECLARATION: CONTAINS WHEAT & BARLEY. MAY CONTAIN SOY, MILK, OATS & NUTS.",
+  "claims": [
+   "Source of calcium",
+   "High in protein",
+   "10 essential vitamins & minerals",
+   "Source of fibre"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B08N1PKTBG",
+  "imageUrl": "https://m.media-amazon.com/images/I/81XLxdnU7aL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Multigrain Plus Corn Flakes",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "450 g"
+  ],
+  "ingredients": "MULTIGRAIN MIX (82.6%) (CORN GRITS & CORN MEAL (26.2%), WHEAT & WHEAT FLOUR (ATTA) (21.8%), RICE & RICE FLOUR (15%), RAGI FLOUR (13.1%), ROLLED BARLEY (6.5%)}, SUGAR, CEREAL EXTRACT, OLIGOFRUCTOSE, WHEAT BRAN, IODIZED SALT, COCOA SOLIDS, VITAMINS, FLAVOURS {NATURE IDENTICAL & ARTIFICIAL (COCONUT)}, ANTIOXIDANT (INS 307b), COLOUR (INS 150d) AND MINERAL. ALLERGEN DECLARATION: CONTAINS WHEAT & BARLEY. MAY CONTAIN SOY, MILK, OATS, NUTS & SULPHITES.",
+  "claims": [
+   "Power of 5 grains",
+   "6 vitamins",
+   "High iron",
+   "High fibre",
+   "Only 2% fat"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0FC2W7BG4",
+  "imageUrl": "https://m.media-amazon.com/images/I/71Zo8S89HhL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Protein Chocos",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "ingredients": "MULTIGRAIN FLOUR MIX (63.6%) {WHEAT FLOUR (ATTA) (40%), OATS FLOUR (13.4%), CORN MEAL (7.1%), RICE FLOUR (3.1%)}, SUGAR, WHEAT GLUTEN, COCOA SOLIDS (5.4%), CEREAL EXTRACT, MINERALS, EDIBLE VEGETABLE OIL (SUNFLOWER OIL), IODIZED SALT, FLAVOURS (NATURE IDENTICAL), VITAMINS, ANTIOXIDANT (INS 307b), SWEETENER (INS 960).",
+  "sourceUrl": "https://www.amazon.in/dp/B0H2MJHJJN",
+  "imageUrl": "https://m.media-amazon.com/images/I/71kw9NHoUGL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kellogg's Special K Original",
+  "brand": "Kellogg's",
+  "category": "Breakfast Cereals",
+  "subCategory": "Wheat Flakes",
+  "packSizes": [
+   "435 g",
+   "900 g"
+  ],
+  "claims": [
+   "Only 2% fat",
+   "Sub 300 calorie breakfast",
+   "Whole wheat flakes",
+   "Source of protein & fibre"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B00M8DP4M6",
+  "imageUrl": "https://m.media-amazon.com/images/I/711jvvwO6eL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kwality Choco Fills",
+  "brand": "Kwality",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Cereal",
+  "claims": [
+   "Zero maida"
+  ],
+  "sourceUrl": "https://theprint.in/ani-press-releases/kwality-launches-its-zero-maida-breakfast-cereals-at-rs-49-in-6-exciting-variants/1271110"
+ },
+ {
+  "name": "Kwality Choco Flakes",
+  "brand": "Kwality",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "1.2 kg"
+  ],
+  "claims": [
+   "Made with whole wheat",
+   "Zero maida",
+   "No preservatives",
+   "Packed with fiber, protein"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0H5RCYLH5",
+  "imageUrl": "https://m.media-amazon.com/images/I/81AdB9twLpL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kwality Corn Flakes",
+  "brand": "Kwality",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "800 g"
+  ],
+  "ingredients": "Corn Sugar (5.8%), Iodised Salt, Emulsifier (INS322), Malt Extract, Acidity Regulator (INS 500ii) & Antioxidant (INS 320)",
+  "claims": [
+   "Made with golden corns",
+   "99% fat free",
+   "Natural source of vitamin & iron",
+   "High in protein & fiber"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B07G75YX15",
+  "imageUrl": "https://m.media-amazon.com/images/I/81KlSd4rt-L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kwality Corn Flakes with Almond & Honey",
+  "brand": "Kwality",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Made with golden corns",
+   "99% fat-free",
+   "High in protein",
+   "Zero cholesterol"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0BW6JV4XF",
+  "imageUrl": "https://m.media-amazon.com/images/I/81fURnN0dTL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Kwality Fruit Rings",
+  "brand": "Kwality",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids Cereal",
+  "claims": [
+   "Zero maida"
+  ],
+  "sourceUrl": "https://theprint.in/ani-press-releases/kwality-launches-its-zero-maida-breakfast-cereals-at-rs-49-in-6-exciting-variants/1271110"
+ },
+ {
+  "name": "Lawrence Mills Choco Crunch",
+  "brand": "Lawrence Mills",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "375 g"
+  ],
+  "ingredients": "Whole Wheat, Maida, Cocoa Solids",
+  "sourceUrl": "https://bagrrys.com/products/lawrence-mills-choco-crunch",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/Lawrence-Mills-Choco-Crunch-Pouch-375-gm-Front_1.jpg?v=1733729109"
+ },
+ {
+  "name": "Manna Go Grains Crunchies Blueberry",
+  "brand": "Manna",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Multigrain Cereal",
+  "packSizes": [
+   "300g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/blueberry-multigrain-cereal-for-kids-real-blueberry-nuts"
+ },
+ {
+  "name": "Manna Go Grains Crunchies Chocofills",
+  "brand": "Manna",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Multigrain Cereal",
+  "packSizes": [
+   "450g"
+  ],
+  "claims": [
+   "Millets, quinoa, amaranth"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-multigrain-choco-fills-breakfast-cereal-for-kids-250g-millets-quinoa-amaranth-go-grains-crunchies"
+ },
+ {
+  "name": "Manna Go Grains Crunchies Choconut",
+  "brand": "Manna",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Multigrain Cereal",
+  "packSizes": [
+   "450g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/chocolate-multigrain-cereal-for-kid-real-chocolate-nuts"
+ },
+ {
+  "name": "Manna Go Grains Crunchies Fruit Rounds",
+  "brand": "Manna",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Multigrain Cereal",
+  "packSizes": [
+   "250g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-go-grains-crunchies-fruit-loops-multigrain-breakfast-cereal-for-kids-250g"
+ },
+ {
+  "name": "Manna Go Grains Crunchies Oats and Nuts",
+  "brand": "Manna",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Multigrain Cereal",
+  "packSizes": [
+   "300g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/oats-nuts-multigrain-cereal-for-kids-real-nuts-caramel-flavour"
+ },
+ {
+  "name": "Manna Go Grains Crunchies Rose Almond",
+  "brand": "Manna",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Multigrain Cereal",
+  "packSizes": [
+   "300g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/real-fruits-multigrain-cereal-for-kids-real-nuts-i-rose-almond-flavor"
+ },
+ {
+  "name": "Nestlé Gold Crunchy Corn & Oat Flakes",
+  "brand": "Nestlé",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn & Oat Flakes",
+  "packSizes": [
+   "475 g",
+   "850 g"
+  ],
+  "ingredients": "Degermed maize (Corn) grits (64.7%), Whole maize (Corn) flour (17%), Whole Oat Flour (10.3%), Sugar, Minerals, Malt Extract, Glucose Syrup, lodised Salt, Acidity regulator [339(iii)], Emulsifier (471), Vitamins, Antioxidant (307b).Allergen Note: Contains Oats, Barley and Sulphite May contains Wheat, Milk, Soy, Nut, Mustard, Celery, Sesame and Lupin.NESTLÉ GOLD Crunchy Corn & Oat Flakes is made from whole grains of corn and oats. A Whole grain cereal contains all its original layers: bran, germ and endosperm.",
+  "claims": [
+   "With immuno-nutrients",
+   "Made with whole grains",
+   "Goodness of B vitamins and calcium"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B09C3Y286K",
+  "imageUrl": "https://m.media-amazon.com/images/I/81s9xhjI22L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé KOKO KRUNCH Millet-Jowar",
+  "brand": "Nestlé",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "claims": [
+   "Contains jowar (millet) along with rice and wheat"
+  ],
+  "sourceUrl": "https://www.mediainfoline.com/foodies/nestle-launches-koko-krunch-millet-jowar-and-munch-breakfast-cereals"
+ },
+ {
+  "name": "Nestlé Munch Choco Fills",
+  "brand": "Nestlé",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Cereal",
+  "packSizes": [
+   "100 g",
+   "250 g"
+  ],
+  "ingredients": "Multigrain flour mix (Whole wheat flour (Atta) (36.1%), Rice flour(6.5%), Degermed Maize (Corn) grits (6.5%)), Choco filling (Sugar, Sunflower oil, Milk solids, Cocoa solids, Malto-dextrin, Emulsifier (Soya lecithin), Nature-Identical flavouring substance), Sugar, Cocoa solids, Minerals, lodised salt, Nature-Identical flavouring substance, Antioxidant (307b) and Vitamins. Allergen Note: Contains Wheat, Milk, Soy, Sulphite May contain Oats, Barley, Nut.",
+  "sourceUrl": "https://www.amazon.in/dp/B0DSC8S7MQ",
+  "imageUrl": "https://m.media-amazon.com/images/I/71MJCPPrhDL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé Munch Choco Loops",
+  "brand": "Nestlé",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids Cereal",
+  "packSizes": [
+   "250 g"
+  ],
+  "ingredients": "Whole wheat flour (Atta)(48.8%), Sugar, Rice Flour (9.6%), Degermed maize (Corn) grits (5.7%), Cocoa Solids (5.5%), Glucose syrup, Minerals, Palm oil, NatureIdentical Flavouring Substances, Iodized Salt, Vitamins and Antioxidant(307b). Contains Wheat and Sulphite. May contains Milk, Oat, Soy, Barley, Nut, Mustard, Celery, Sesame and Lupin. Contains Wheat and Sulphite. May contains Milk, Oat, Soya, Barley, Nut, Mustard, Celery, Sesame and Lupin.",
+  "sourceUrl": "https://www.amazon.in/dp/B0C3DBPGW6",
+  "imageUrl": "https://m.media-amazon.com/images/I/71hIOW9TRxL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nutrela Maxx Millet Ragi Choco Cereal",
+  "brand": "Nutrela",
+  "category": "Breakfast Cereals",
+  "subCategory": "Millet Choco Cereal",
+  "sourceUrl": "https://www.patanjalifoods.com/nutrela-maxx-millet/"
+ },
+ {
+  "name": "Nutty Yogi Breakfast Flakes - (Ragi, Bajra, Jowar)",
+  "brand": "Nutty Yogi",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-breakfast-flakes-jowar-bajra-ragi-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/1_bcb399ad-8bb3-475e-a7ff-f23ab382271e.png?v=1709704482"
+ },
+ {
+  "name": "Nutty Yogi High Energy Breakfast Mix",
+  "brand": "Nutty Yogi",
+  "category": "Breakfast Cereals",
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-high-energy-breakfast-mix-rolled-oats-green-moong-cheela-mix-amaranth-cheela-ragi-flakes-dark-choco-granola",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/updatedwebimg_3.png?v=1701684720"
+ },
+ {
+  "name": "Nutty Yogi Ragi Flakes",
+  "brand": "Nutty Yogi",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "400 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/ragi-flakes",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Ragi_Flakes.jpg?v=1606373687"
+ },
+ {
+  "name": "Nutty Yogi Red Rice Millet Flakes",
+  "brand": "Nutty Yogi",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/red-rice-millet-flakes",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF8963redriceflakes.jpg?v=1630993195"
+ },
+ {
+  "name": "Nutty Yogi Sorghum - Jowar Flakes",
+  "brand": "Nutty Yogi",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "400 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/sorghum-jowar-flakes",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Quinoa_Flakes_d8c2de10-2dc5-4d9f-92b8-e87e44a6a824.jpg?v=1752669347"
+ },
+ {
+  "name": "Organic Gyaan Oat Flakes",
+  "brand": "Organic Gyaan",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "200 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/oat-flakes",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Oats_Flakes.jpg?v=1721451170"
+ },
+ {
+  "name": "Organic Mandya Foxtail Millet Flakes (Navane Avalakki) Gluten-Free",
+  "brand": "Organic Mandya",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/foxtail-millet-flakes-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Foxtail_Millet_Flakes_5033c7c6-b2ad-4a4e-9553-d2f4e6e8e434.jpg?v=1757079687"
+ },
+ {
+  "name": "Parle Hide & Seek Choco Fills",
+  "brand": "Parle",
+  "category": "Breakfast Cereals",
+  "subCategory": "Choco-filled Cereal",
+  "claims": [
+   "Have them with milk like cereals or snack on them"
+  ],
+  "sourceUrl": "https://www.parleproducts.com/parle-platina-range/parle-hide-and-seek-fills/44",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/189prodsmall_hs-choco-fills.webp"
+ },
+ {
+  "name": "Patanjali Choco Flakes",
+  "brand": "Patanjali",
+  "category": "Breakfast Cereals",
+  "subCategory": "Chocos",
+  "packSizes": [
+   "30 g",
+   "125 g",
+   "250 g"
+  ],
+  "ingredients": "Wheat flour (Atta), Sugar, Cocoa Solids (4.69%), Iodized salt, Nature identical & artificial flavoring substances (chocolate), Color (INS 150d)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/corn-flakes/patanjali-choco-flakes/799",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1757571611chocoflakes1.webp"
+ },
+ {
+  "name": "Patanjali Chocolious- Choco Fill Pillow",
+  "brand": "Patanjali",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Pillows",
+  "packSizes": [
+   "20 g",
+   "125 g",
+   "250 g"
+  ],
+  "ingredients": "Choco cream {sugar, palmolein oil, cocoa solids (6.3%), emulsifier (INS 322)}, Rice flour, Corn flour, Wheat flour (Atta), Sugar, Corn starch, Milk solid, Cocoa powder (5.6%), Iodized Salt, Anticaking agent {INS 170 (i)}, Antioxidant (INS 320) Nature -identical & artificial (vanilla) flavoring substances",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/corn-flakes/patanjali-chocolious-choco-fill-pillow/1020",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690278763Chocolious125g1.png"
+ },
+ {
+  "name": "Patanjali Corn Flakes",
+  "brand": "Patanjali",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "875 g"
+  ],
+  "ingredients": "Corn (91%), Sugar, Iodized salt, Malt Extract, Antioxidant (INS 320)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/corn-flakes/patanjali-corn-flakes/1272",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1770620534cf1.webp"
+ },
+ {
+  "name": "Patanjali Corn Flakes Mix",
+  "brand": "Patanjali",
+  "category": "Breakfast Cereals",
+  "subCategory": "Corn Flakes",
+  "packSizes": [
+   "35 g",
+   "500 g"
+  ],
+  "ingredients": "Corn (91%), Sugar, Iodized salt, Malt Extract, Antioxidant (INS 320)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/corn-flakes/patanjali-corn-flakes-mix/1285",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1788238250cf1.webp"
+ },
+ {
+  "name": "Snackible Lemon Chilli Baked Crunchies (Source of Protein)",
+  "brand": "Snackible",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "40 g",
+   "120 g"
+  ],
+  "ingredients": "Flour mix (corn, rice, jowar, soy protein isolate, chickpea, lentil), spices and condiments (garlic powder, ginger powder, mango powder, onion powder, red chilli powder, coriander powder, turmeric, cumin, black pepper, nutmeg, mace), salt, dextrin, acidity regulator (INS 330), anti-caking agent (INS 551), flavour enhancers (INS 627, INS 631), antioxidant (INS 319), rice bran oil",
+  "claims": [
+   "No palm oil"
+  ],
+  "sourceUrl": "https://snackible.com/products/desi-masala-jowar-puffs-source-of-protein",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0126/6732/2432/files/Lemon_chilli_Baked_crunchies_lifestyle_jpg.jpg?v=1783943278"
+ },
+ {
+  "name": "Snackible Masala Baked Crunchies (Source of Protein)",
+  "brand": "Snackible",
+  "category": "Breakfast Cereals",
+  "packSizes": [
+   "40 g",
+   "120 g"
+  ],
+  "ingredients": "Flour mix (corn, rice, jowar, soy protein isolate, chickpea, lentil), spices and condiments (onion, chilli, coriander powder, garlic powder, cumin, nutmeg), corn starch, iodised salt, sugar, black salt, dehydrated mango powder, yeast extract, acidity regulator (INS 330), anti-caking agent (INS 551), flavour enhancers (INS 627, INS 631), antioxidant (INS 319), rice bran oil",
+  "claims": [
+   "No palm oil"
+  ],
+  "sourceUrl": "https://snackible.com/products/lemon-chilli-baked-crunchies-source-of-protein-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0126/6732/2432/files/Masala_Baked_crunchies_lifestyle_jpg_1f345015-d23a-41f9-b9c8-33aeb94b0411.jpg?v=1783943325"
+ },
+ {
+  "name": "Sundrop Popz - Chocolatey Crunch",
+  "brand": "Sundrop",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Multigrain Cereal",
+  "claims": [
+   "Goodness of nutritious multigrain"
+  ],
+  "sourceUrl": "https://www.sundropbrands.com/cereals-snacks.aspx",
+  "imageUrl": "https://www.sundropbrands.com/img/our-brands/cereal-snacks/popzchocolatecrunch.png"
+ },
+ {
+  "name": "Sundrop Popz - Coffee Crunch",
+  "brand": "Sundrop",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Multigrain Cereal",
+  "claims": [
+   "Goodness of nutritious multigrain"
+  ],
+  "sourceUrl": "https://www.sundropbrands.com/cereals-snacks.aspx",
+  "imageUrl": "https://www.sundropbrands.com/img/our-brands/cereal-snacks/sundrop-popz-coffee.png"
+ },
+ {
+  "name": "Sundrop Popz - Cookies and Creme",
+  "brand": "Sundrop",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Multigrain Cereal",
+  "claims": [
+   "Goodness of nutritious multigrain"
+  ],
+  "sourceUrl": "https://www.sundropbrands.com/cereals-snacks.aspx",
+  "imageUrl": "https://www.sundropbrands.com/img/our-brands/cereal-snacks/popzcookies.png"
+ },
+ {
+  "name": "Sundrop Popz - Hazelnut Crunch",
+  "brand": "Sundrop",
+  "category": "Breakfast Cereals",
+  "subCategory": "Filled Multigrain Cereal",
+  "claims": [
+   "Goodness of nutritious multigrain"
+  ],
+  "sourceUrl": "https://www.sundropbrands.com/cereals-snacks.aspx",
+  "imageUrl": "https://www.sundropbrands.com/img/our-brands/cereal-snacks/popzhazulnutcrunch.jpg"
+ },
+ {
+  "name": "Sundrop Popz Shells",
+  "brand": "Sundrop",
+  "category": "Breakfast Cereals",
+  "subCategory": "Cereal Shells",
+  "sourceUrl": "https://www.sundropbrands.com/cereals-snacks.aspx",
+  "imageUrl": "https://www.sundropbrands.com/img/our-brands/cereal-snacks/popshells.jpg"
+ },
+ {
+  "name": "Tata Soulfull Ragi Bites Choco Fills",
+  "brand": "Tata Soulfull",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Cereal",
+  "packSizes": [
+   "250 g",
+   "500 g"
+  ],
+  "claims": [
+   "No Maida",
+   "Power of Calcium",
+   "Dal Protein",
+   "Delicious Breakfast, Snack",
+   "No Preservatives",
+   "Gluten Free"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/ragi-bites-choco-fills",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/RagiBitesChocoFills250g_FOPcopy-fococlipping-HD_1.png?v=1748858295"
+ },
+ {
+  "name": "Tata Soulfull Ragi Bites No Maida Chocolate",
+  "brand": "Tata Soulfull",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Cereal",
+  "packSizes": [
+   "170 g",
+   "375 g",
+   "1.2 kg"
+  ],
+  "claims": [
+   "Yummy Chocolatey",
+   "7 Grains",
+   "High in Protein",
+   "Rich in Calcium"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/ragi-bites-no-maida-choco",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/51XiVkZD1GL._SL1001_f9b49f12-7c09-4bca-aa2d-71f58dd051ae-removebg-preview.png?v=1748858211"
+ },
+ {
+  "name": "Tata Soulfull Ragi Bites Vanilla Fills",
+  "brand": "Tata Soulfull",
+  "category": "Breakfast Cereals",
+  "subCategory": "Kids' Cereal",
+  "claims": [
+   "No maida"
+  ],
+  "sourceUrl": "https://1mg.com/otc/tata-soulfull-ragi-bites-choco-fills-no-maida-delicious-millets-breakfast-cereal-vanilla-fills-otc554654"
+ }
+]

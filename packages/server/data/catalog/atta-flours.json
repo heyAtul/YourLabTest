@@ -1,0 +1,5571 @@
+[
+ {
+  "name": "24 Mantra Organic 7 Grain Atta",
+  "brand": "24 Mantra Organic",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://24mantraorganic.com/products/organic-7-grain-atta-3",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/8540/9844/files/24mantra-new-1-kg-organic-7-grain-atta-45398330245428.jpg?v=1748952486"
+ },
+ {
+  "name": "24 Mantra Organic Bajra Flour",
+  "brand": "24 Mantra Organic",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://24mantraorganic.com/products/organic-bajra-flour-3",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/8540/9844/files/24mantra-new-500-g-organic-bajra-flour-45409199325492.jpg?v=1748953119"
+ },
+ {
+  "name": "24 Mantra Organic Ragi Flour",
+  "brand": "24 Mantra Organic",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://24mantraorganic.com/products/organic-ragi-flour-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/8540/9844/files/24mantra-new-500-g-organic-ragi-flour-45408575652148.jpg?v=1748952771"
+ },
+ {
+  "name": "24 Mantra Organic Whole Wheat Atta",
+  "brand": "24 Mantra Organic",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "packSizes": [
+   "5kg"
+  ],
+  "sourceUrl": "https://world.openfoodfacts.org/product/8904083506485",
+  "imageUrl": "https://images.openfoodfacts.org/images/products/890/408/350/6485/front_en.3.400.jpg"
+ },
+ {
+  "name": "Aachi Chemba Puttu Powder",
+  "brand": "Aachi",
+  "category": "Atta & Flours",
+  "subCategory": "Puttu Flour (red rice)",
+  "packSizes": [
+   "500g"
+  ],
+  "sourceUrl": "https://aachifoods.com/products/chemba-puttu-powder",
+  "imageUrl": "https://aachifoods.com/cdn/shop/files/chemba-puttu-maavu.webp?v=1785404680"
+ },
+ {
+  "name": "Aachi Kozhukattai Maavu (Idiyappam Maavu)",
+  "brand": "Aachi",
+  "category": "Atta & Flours",
+  "subCategory": "Rice Flour",
+  "packSizes": [
+   "500g"
+  ],
+  "sourceUrl": "https://aachifoods.com/products/kozhukattai-idiyappam-maavu",
+  "imageUrl": "https://aachifoods.com/cdn/shop/files/Kozhukattai-maavu-Free-with-Mould-500g.webp?v=1785913974"
+ },
+ {
+  "name": "Aachi Murukku Maavu",
+  "brand": "Aachi",
+  "category": "Atta & Flours",
+  "subCategory": "Murukku Flour",
+  "packSizes": [
+   "500g"
+  ],
+  "claims": [
+   "No preservatives"
+  ],
+  "sourceUrl": "https://aachifoods.com/products/murukku-maavu",
+  "imageUrl": "https://aachifoods.com/cdn/shop/files/murukku-flour.webp?v=1784720154"
+ },
+ {
+  "name": "Aachi Ragi Flour",
+  "brand": "Aachi",
+  "category": "Atta & Flours",
+  "subCategory": "Ragi Flour",
+  "packSizes": [
+   "500g"
+  ],
+  "claims": [
+   "Gluten free",
+   "No preservatives",
+   "100% Natural"
+  ],
+  "sourceUrl": "https://aachifoods.com/products/ragi-flour",
+  "imageUrl": "https://aachifoods.com/cdn/shop/files/ragi-flour.webp?v=1755855623"
+ },
+ {
+  "name": "Aachi Rice Puttu Powder",
+  "brand": "Aachi",
+  "category": "Atta & Flours",
+  "subCategory": "Puttu Flour",
+  "packSizes": [
+   "500g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://aachifoods.com/products/rice-puttu-powder",
+  "imageUrl": "https://aachifoods.com/cdn/shop/files/rice-puttu-powder.webp?v=1755516668"
+ },
+ {
+  "name": "Aashirvaad Atta with High Protein",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "High Protein Atta",
+  "packSizes": [
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "High protein"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/high-protein-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad-high-protein-fop-latest?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Atta with Millets",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Millet Atta",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "High in dietary fibre",
+   "Source of protein",
+   "Millet-based"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/millets/atta-with-millets.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/Atta%20with%20millets?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Atta with Multigrains",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Multigrain Atta",
+  "packSizes": [
+   "1 kg",
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "High in dietary fibre"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/multigrain-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/dq?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Bansi Rava",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Rava / Semolina",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/rava/bansi-rava.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20%20bansi%20rava?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Besan",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Besan",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/besan/besan.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/besan-packshot?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Chana Sattu",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Sattu",
+  "sourceUrl": "https://itcportal.com/media-centre/itc-stories/itc-fmcg-new-launches.html"
+ },
+ {
+  "name": "Aashirvaad Double Roasted Suji Rava",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Rava / Semolina",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Double roasted"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/rava/double-roasted-suji-rava.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20%20roastedrava?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Fortified Chakki Atta",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta (Fortified)",
+  "packSizes": [
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "Fortified with iron, folic acid and vitamin B12"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/fortified-chakki-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20fortified?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Gluten Free Flour",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Gluten-free Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/gluten-free-flour.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/gff?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad M.P. Chakki Atta",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "packSizes": [
+   "1 kg",
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "No maida"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/mp-chakki-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/mp-chakki-atta-packshot?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Millets Batter mix",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Millet Batter Mix",
+  "packSizes": [
+   "80 g",
+   "800 g"
+  ],
+  "claims": [
+   "High in dietary fibre",
+   "Naturally gluten free",
+   "Source of protein",
+   "Millet-based"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/millets/batter-mix.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/Batter%20mix?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Multi Millet Mix",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Multi Millet Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Millet-based"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/millets/multi-millet-flour.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20%20multi%20millet?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Organic Whole Wheat Atta",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Organic Whole Wheat Atta",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/organic-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20whole%20wheat?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Ragi Flour",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Ragi Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/millets/ragi-flour.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/ragi-flour?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Select 100% MP Sharbati Atta",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta (Sharbati)",
+  "packSizes": [
+   "1 kg",
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "100% MP Sharbati wheat"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/select-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaadh-select-atta-FOP-5-kg%20png-1?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Shudh Chakki Atta",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "packSizes": [
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "No maida"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/shudh-chakki-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20chakki?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Sugar Release Control Atta",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Low GI Atta",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Low GI"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/sugar-release-control-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20sugar?fmt=webp-alpha"
+ },
+ {
+  "name": "Aashirvaad Superior MP Atta",
+  "brand": "Aashirvaad",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "packSizes": [
+   "1 kg",
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "High in dietary fibre",
+   "No maida"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/atta/superior-mp-atta.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/superior-mp-atta?fmt=webp-alpha"
+ },
+ {
+  "name": "Amul High Protein Wheat Flour",
+  "brand": "Amul",
+  "category": "Atta & Flours",
+  "subCategory": "High Protein Atta",
+  "sourceUrl": "https://amul.com/product/high-protein-wheat-flour"
+ },
+ {
+  "name": "Amul Organic Atta (Whole Wheat Flour)",
+  "brand": "Amul",
+  "category": "Atta & Flours",
+  "subCategory": "Organic",
+  "sourceUrl": "https://amul.com/product/organic-atta-whole-wheat-flour"
+ },
+ {
+  "name": "Amul Organic Bajra Flour",
+  "brand": "Amul",
+  "category": "Atta & Flours",
+  "subCategory": "Organic",
+  "sourceUrl": "https://amul.com/product/organic-bajra-flour"
+ },
+ {
+  "name": "Amul Organic Besan (Gram Flour)",
+  "brand": "Amul",
+  "category": "Atta & Flours",
+  "subCategory": "Organic",
+  "sourceUrl": "https://amul.com/product/organic-besan-gram-flour"
+ },
+ {
+  "name": "Amul Whole Wheat Atta",
+  "brand": "Amul",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "sourceUrl": "https://amul.com/product/whole-wheat-atta"
+ },
+ {
+  "name": "Anveshan Cold-Pressed Khapli Atta",
+  "brand": "Anveshan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "2 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Cold pressed"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/cold-pressed-khapli-atta-low-100-emmer-wheat-gi-high-fiber-stone-ground-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/front_image_2kg_khapli_multigrain.webp?v=1791960504"
+ },
+ {
+  "name": "Anveshan High Protein Atta",
+  "brand": "Anveshan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "2 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "High protein"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/high-protein-atta-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/Khapli_version_main_version_2.0Front.webp?v=1782470555"
+ },
+ {
+  "name": "Anveshan High Protein Atta + Khapli Atta + Khapli Multigrain Atta - Family",
+  "brand": "Anveshan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "2 kg"
+  ],
+  "claims": [
+   "High protein"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/high-protein-atta-1kg-pack-of-2-khapli-atta-2kg-khapli-multigrain-atta-2kg-family-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/2400.jpg?v=1790255191"
+ },
+ {
+  "name": "Anveshan Khapli Multigrain Atta",
+  "brand": "Anveshan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "5 kg",
+   "10 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/khapli-5kg-multigrain-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/Frontcopy1.06.16PM1.08.54PM.webp?v=1775561230"
+ },
+ {
+  "name": "Bagrry's Oats Atta",
+  "brand": "Bagrry's",
+  "category": "Atta & Flours",
+  "subCategory": "Oats Flour",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://bagrrys.com/products/oats-atta-1kg-pouch",
+  "imageUrl": "https://bagrrys.com/cdn/shop/files/1_e85c3184-59dc-496d-9b10-5a3db2488b08.jpg?v=1787203064"
+ },
+ {
+  "name": "Bio Basics Bansi (durum) Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/bansi-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Bansi_Wheat_Flour_F.jpg?v=1755700231"
+ },
+ {
+  "name": "Bio Basics Barley Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/barley-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Barley_Flour_F.jpg?v=1755699933"
+ },
+ {
+  "name": "Bio Basics Blood Sugar Management/Low Glycemic Index",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based",
+   "Low GI"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/blood-sugar-management-low-glycemic-index",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Blood_Sugar_Management_Low_Glycemic_Index_-1.png?v=1743228307"
+ },
+ {
+  "name": "Bio Basics Chandausi Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/chandausi-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Chandausi_Wheat_Flour_F.jpg?v=1755699964"
+ },
+ {
+  "name": "Bio Basics Channa Sattu Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250 g",
+   "500 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/channa-sattu",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Channa_Sattu_Flour_F.png?v=1788847256"
+ },
+ {
+  "name": "Bio Basics Emmer/Khapli Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/emmer-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Emmer_Wheat_Flour_F.jpg?v=1755700106"
+ },
+ {
+  "name": "Bio Basics Emmer/Khapli Wheat Rava",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/emmer-wheat-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Emmer_Khapli_Wheat_Rava_F.png?v=1788799682"
+ },
+ {
+  "name": "Bio Basics Farmi Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/farmi-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Farmi_Wheat_Flour_F.png?v=1788847512"
+ },
+ {
+  "name": "Bio Basics Fragrant Brown Rice Appam flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/fragrant-brown-rice-appam-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Fragrant_Brown_Rice_Appam_flour_F.jpg?v=1755699895"
+ },
+ {
+  "name": "Bio Basics Fragrant Brown Rice Puttu Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/fragrant-brown-rice-puttu-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Fragrant_Brown_Rice_Puttu_Flour_F.png?v=1788847556"
+ },
+ {
+  "name": "Bio Basics Gluten-free",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/gluten-free",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Gluten-free.png?v=1743228308"
+ },
+ {
+  "name": "Bio Basics Idli/Dosa Batter",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/idli-dosa-batter",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/IdliDosa_Batter-1.png?v=1741450211"
+ },
+ {
+  "name": "Bio Basics Jowar Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/sorghum-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Jowar_Flour_F.png?v=1788799874"
+ },
+ {
+  "name": "Bio Basics Mappilai Samba Rice Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/mappilai-samba-rice-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Mappilai_Samba_Rice_Flour_F.jpg?v=1750922141"
+ },
+ {
+  "name": "Bio Basics Paigambari Whole Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/paigambari-whole-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Paigambari_Wheat_Flour_F.jpg?v=1755700257"
+ },
+ {
+  "name": "Bio Basics Pisi Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/pisi-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Pisi_Wheat_Flour_F.jpg?v=1755699966"
+ },
+ {
+  "name": "Bio Basics Rava/Dalia",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/rava-dalia",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Rava_Dalia.png?v=1743228307"
+ },
+ {
+  "name": "Bio Basics Red Rice Rava/Idli Rava",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/red-rice-rava-idli-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Red_Rice_Rava_Idli_Rava_F.png?v=1788800950"
+ },
+ {
+  "name": "Bio Basics Roti/Chapathi",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/roti-chapathi",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Roti_Chapathi.png?v=1743228307"
+ },
+ {
+  "name": "Bio Basics Sharbati Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/sharbati-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Sharbati_Wheat_Flour_F.jpg?v=1755700260"
+ },
+ {
+  "name": "Bio Basics Sprouted Finger Millet Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/sprouted-finger-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Sprouted_Finger_Millet_Flour_F.jpg?v=1755699991"
+ },
+ {
+  "name": "Bio Basics Sprouted Pearl Millet Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/sprouted-pearl-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Sprouted_Pearl_Millet_Flour_F.jpg?v=1755700116"
+ },
+ {
+  "name": "Bio Basics Thuyamalli White Rice Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/thuyamalli-white-rice-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Thuyamalli_White_Rice_Flour_F.jpg?v=1755700079"
+ },
+ {
+  "name": "Bio Basics Whole Wheat Flour",
+  "brand": "Bio Basics",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.biobasics.org/products/whole-wheat-flour-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0518/1980/6879/files/Whole_Wheat_Flour_F.jpg?v=1755700227"
+ },
+ {
+  "name": "Conscious Food Khapli Genhu Atta",
+  "brand": "Conscious Food",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://www.consciousfood.com/products/khapli-genhu-atta-emmer-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0489/5028/0356/files/khapliatta1new.jpg?v=1782541942"
+ },
+ {
+  "name": "Conscious Food Ragi Atta",
+  "brand": "Conscious Food",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://www.consciousfood.com/products/ragi-atta-finger-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0489/5028/0356/files/ragi11.jpg?v=1782557357"
+ },
+ {
+  "name": "Conscious Food Sprouted Ragi Atta",
+  "brand": "Conscious Food",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://www.consciousfood.com/products/sprouted-ragi-atta-sprouted-finger-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0489/5028/0356/files/1_11_20e188b1-8d07-4f13-b2d0-27857f43bc4a.jpg?v=1696329062"
+ },
+ {
+  "name": "Conscious Food Sprouted Ragi Powder",
+  "brand": "Conscious Food",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://www.consciousfood.com/products/sprouted-ragi-powder",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0489/5028/0356/files/SRP_0fcc32c4-d7ec-44e9-a155-af92cc014550.jpg?v=1745388213"
+ },
+ {
+  "name": "Diabexy Atta LITE Nuts Free",
+  "brand": "Diabexy",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "3 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "High fibre",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://diabexy.com/products/best-multigrain-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/atta_2.jpg?v=1753341642"
+ },
+ {
+  "name": "Diabexy Gluten Free Atta",
+  "brand": "Diabexy",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "750 g",
+   "2.25 kg"
+  ],
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://diabexy.com/products/gluten-free-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/WhatsApp_Image_2026-10-16_at_10.48.34.jpg?v=1792131465"
+ },
+ {
+  "name": "Diabexy NutroActive Keto Atta Daily (Nuts Free Low Carb Atta)",
+  "brand": "Diabexy",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "750 g"
+  ],
+  "claims": [
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-brownxatta-atta-high-protein",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/WhatsApp_Image_2026-08-13_at_17.46.19.jpg?v=1786623474"
+ },
+ {
+  "name": "Diabexy NutroActive Keto Atta Gluten Free Ultra Low Carb Flour",
+  "brand": "Diabexy",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "3 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-keto-gluten-free-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/ATTA_08b1e099-098a-4a1e-a28f-525530a1d158.jpg?v=1753341474"
+ },
+ {
+  "name": "Diabexy NutroActive Low Carb Keto Atta for Weight Loss (High Protein)",
+  "brand": "Diabexy",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "750 g",
+   "2.25 kg"
+  ],
+  "claims": [
+   "High protein",
+   "Keto"
+  ],
+  "sourceUrl": "https://diabexy.com/products/nutroactive-low-carb-keto-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/WhatsApp_Image_2026-08-26_at_9.50.14_AM.jpg?v=1787723602"
+ },
+ {
+  "name": "Diabexy Sugar Control Atta - India's 1st Diabetic Atta with Published Clinical Evidence",
+  "brand": "Diabexy",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "750 g",
+   "2.25 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://diabexy.com/products/sugar-free-diabetic-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0688/6562/2325/files/Diabexy_atta_750g_pack.jpg?v=1785241868"
+ },
+ {
+  "name": "Early Foods Jowar Millet Rava",
+  "brand": "Early Foods",
+  "category": "Atta & Flours",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/jowar-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/1_6c5211df-975a-45c6-9d29-c32a41619390.png?v=1751025852"
+ },
+ {
+  "name": "Early Foods Khapli Wheat Rava",
+  "brand": "Early Foods",
+  "category": "Atta & Flours",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/khapli-wheat-rava-250g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/17_e57d88af-6488-4a44-98f6-f85c183f2aea.png?v=1751026077"
+ },
+ {
+  "name": "Early Foods Little Millet Rava",
+  "brand": "Early Foods",
+  "category": "Atta & Flours",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/little-millet-rava-250g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/9_7e90dbe6-b931-4789-8d99-02c2c4e672f1.png?v=1751025950"
+ },
+ {
+  "name": "Early Foods Millet & Kaphli Wheat Rava",
+  "brand": "Early Foods",
+  "category": "Atta & Flours",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/early-foods-combo-of-millet-rava-sprouted-ragi-jowar-kodo-little-khapli-wheat",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Shopify_First_Image.png?v=1752239885"
+ },
+ {
+  "name": "Earthy Tales Amaranth Flour (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled",
+   "Gluten-Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/amaranth-flour-freshly-milled/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/8ff3810f09a2147cf60210ef6e912a2e.jpg"
+ },
+ {
+  "name": "Earthy Tales Barley Flour (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/organic-barley-flour/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/10c1a7aab5dc8670078cd48bcaa9177a.jpg"
+ },
+ {
+  "name": "Earthy Tales Besan (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/besan/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/DSC_5947.jpg"
+ },
+ {
+  "name": "Earthy Tales Finger Millet (Ragi) Flour (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled",
+   "Gluten-Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/finger-millet-ragi-flour/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/ae11b2b90d3217375251e90ceeb9e7d8.jpg"
+ },
+ {
+  "name": "Earthy Tales Khapli Emmer Atta (Freshly Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "1 kg",
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "Freshly Milled"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/emmer-khapli-atta/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/bbf418cc2400ddda3837368592c99371.jpg"
+ },
+ {
+  "name": "Earthy Tales Kuttu Atta (Buckwheat)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Freshly milled",
+   "Gluten-Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/buckwheat-kuttu-flour-freshly-milled/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/buckwheat-flour-kuttu-atta.jpg"
+ },
+ {
+  "name": "Earthy Tales Makki Atta (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled",
+   "Organic"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/makki-atta/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/DSC_5948.jpg"
+ },
+ {
+  "name": "Earthy Tales Multigrain Atta/Flour (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "1 kg",
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/multigrain-atta/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/1bd3850ce539e843374b42840e9cc563.jpg"
+ },
+ {
+  "name": "Earthy Tales Pearl Millet (Bajra) Flour (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled",
+   "Gluten-Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/pearl-millet-bajra-flour/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/52c7921c0ddd02f3f2d6e35fdcf11297.jpg"
+ },
+ {
+  "name": "Earthy Tales Rice Flour (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Gluten-Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/rice-flour/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/rice_flour.jpg"
+ },
+ {
+  "name": "Earthy Tales Sharbati Atta",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "1 kg",
+   "5 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/sharbati-wheat-flour/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/51ff5870d3211272d976cc10cf217005.jpg"
+ },
+ {
+  "name": "Earthy Tales Sorghum (Jowar) Flour (Stone Chakki Milled)",
+  "brand": "Earthy Tales",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Stone Chakki Milled",
+   "Freshly milled",
+   "Gluten-Free"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-flours/sorghum-jowar-flour/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/5ad4341e480fe354765fcf3932d18b14.jpg"
+ },
+ {
+  "name": "Fortune Atta With Multigrains",
+  "brand": "Fortune",
+  "category": "Atta & Flours",
+  "subCategory": "Multigrain Atta",
+  "claims": [
+   "Rich in dietary fibre",
+   "Rich in Protein",
+   "Rich in Iron",
+   "8 Super- Grains"
+  ],
+  "sourceUrl": "https://www.fortunefoods.com/fortune-atta/fortune-atta-with-multigrains/",
+  "imageUrl": "https://www.fortunefoods.com/wp-content/uploads/2026/07/Chakki-Fresh-Multigrain-Atta-5kg_FOP_ff-copy-1-scaled.webp"
+ },
+ {
+  "name": "Fortune Besan",
+  "brand": "Fortune",
+  "category": "Atta & Flours",
+  "subCategory": "Besan",
+  "packSizes": [
+   "200 g",
+   "500 g",
+   "1 kg",
+   "10 kg"
+  ],
+  "claims": [
+   "Made with quality chana dal",
+   "Hygienically processed",
+   "Advanced grinding technology retains the flavour and aroma of natural chana dal"
+  ],
+  "sourceUrl": "https://www.fortunefoods.com/fortune-chana-besan/",
+  "imageUrl": "https://www.fortunefoods.com/wp-content/uploads/2022/12/Besan.png"
+ },
+ {
+  "name": "Fortune Chakki Fresh Atta",
+  "brand": "Fortune",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "packSizes": [
+   "1kg",
+   "5kg",
+   "10kg"
+  ],
+  "claims": [
+   "100% atta, 0% maida",
+   "Natural chakki process retains the goodness & natural taste",
+   "Rich in dietary fibre",
+   "Soft & fluffy rotis",
+   "Atta that will fascinate your 5 senses"
+  ],
+  "sourceUrl": "https://www.fortunefoods.com/fortune-atta/fortune-chakki-fresh-atta/",
+  "imageUrl": "https://www.fortunefoods.com/wp-content/uploads/2022/12/Chakki-fresh-atta-FOP-1-kg-1.png"
+ },
+ {
+  "name": "Fortune Chana Sattu",
+  "brand": "Fortune",
+  "category": "Atta & Flours",
+  "subCategory": "Sattu",
+  "packSizes": [
+   "200g",
+   "500g"
+  ],
+  "claims": [
+   "Natural & High-Fibre",
+   "Instant Energy Boost",
+   "Made with High-grade Chana",
+   "Natural coolant",
+   "Improves Digestive Health"
+  ],
+  "sourceUrl": "https://www.fortunefoods.com/fortune-chana-sattu/",
+  "imageUrl": "https://www.fortunefoods.com/wp-content/uploads/2023/03/Chana-sattu-500g.png"
+ },
+ {
+  "name": "Fortune Premium Sharbati Atta",
+  "brand": "Fortune",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "packSizes": [
+   "5kg"
+  ],
+  "claims": [
+   "Made from Premium MP Sharbati Wheat",
+   "Slow Chakki Grinding",
+   "6-Hour Roti Softness",
+   "Higher Water Absorption",
+   "Pure & Untouched"
+  ],
+  "sourceUrl": "https://www.fortunefoods.com/fortune-atta/fortune-premium-sharbati-atta/",
+  "imageUrl": "https://www.fortunefoods.com/wp-content/uploads/2024/01/225x270.png"
+ },
+ {
+  "name": "Fortune Rawa",
+  "brand": "Fortune",
+  "category": "Atta & Flours",
+  "subCategory": "Sooji / Rava",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Made from the highest quality MP wheat",
+   "Perfect for sweets and breakfast",
+   "Untouched by hands & hygienically processed, ensuring purity"
+  ],
+  "sourceUrl": "https://www.fortunefoods.com/fortune-rawa/fortune-rawa/",
+  "imageUrl": "https://www.fortunefoods.com/wp-content/uploads/2022/12/1.png"
+ },
+ {
+  "name": "Fortune Suji",
+  "brand": "Fortune",
+  "category": "Atta & Flours",
+  "subCategory": "Sooji / Rava",
+  "packSizes": [
+   "200 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Made from high quality wheat",
+   "Source of Protein and dietary fiber",
+   "untouched by hands & hygienically processed, ensuring purity"
+  ],
+  "sourceUrl": "https://www.fortunefoods.com/fortune-suji/fortune-suji/",
+  "imageUrl": "https://www.fortunefoods.com/wp-content/uploads/2022/12/1kg-2.png"
+ },
+ {
+  "name": "Gramiyum Bajji/Pakoda Flour - Ready Mix",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "ingredients": "Gram Dhall flour, Raw rice flour, Red chili powder and Asafoetida",
+  "sourceUrl": "https://gramiyum.in/product/instant-bhajji-pakoda-mix/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Bajji-mix.jpg"
+ },
+ {
+  "name": "Gramiyum Cholam Flour (Sorghum)",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "0.5 kg",
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/cholam-flour-sorghum/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Cholam-Flour.jpg"
+ },
+ {
+  "name": "Gramiyum Gram Dhall Flour - Kadalai Maavu",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/gram-dhall-flour/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Gram-dal-floir.jpg"
+ },
+ {
+  "name": "Gramiyum Idiyappam / Puttu Flour / Kozhukattai Maavu",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/puttu-flour-maavu-online/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2020/08/Idiyappam-puttu-flour-produt-image.jpg"
+ },
+ {
+  "name": "Gramiyum Kambu Dosa Mix - Pearl Millet Dosa Flour",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "0.5 kg",
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/kambu-dosa-mix/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Kambu-dosa-mix.jpg"
+ },
+ {
+  "name": "Gramiyum Kambu Flour (Pearl Millet Flour)",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "0.5 kg",
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/kambu-flour-pearl-millet/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Kambu-Flour.jpg"
+ },
+ {
+  "name": "Gramiyum Murukku Flour - Murukku Maavu",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "R ice flour, Fried gram flour, Asafoetida, cashew, Urad dal",
+  "sourceUrl": "https://gramiyum.in/product/murukku-flour-murukku-maavu-500-gms/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Murukku-maavu-1.jpg"
+ },
+ {
+  "name": "Gramiyum Ragi Dosa Mix - Finger Millet Dosa Flour",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "0.5 kg",
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/ragi-dosa-mix/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Ragi-dosa-mix.jpg"
+ },
+ {
+  "name": "Gramiyum Ragi Flour",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "0.5 kg",
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/ragi-flour/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/ragi-flour.jpg"
+ },
+ {
+  "name": "Gramiyum Red Rice Puttu Flour (Instant Puttu Maavu)",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "0.5 kg",
+   "1 kg"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/red-rice-puttu-flour/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Red-Rice-puttu-flour.jpg"
+ },
+ {
+  "name": "Gramiyum Rice Flour - Arisi Maavu",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/rice-flour-arisi-maavu/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Multi-flour-1.jpg"
+ },
+ {
+  "name": "Gramiyum Samba Broken Wheat / Godhuma Rava / Dalia",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/broken-wheat-rava/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Brown-Wheat-Rava.jpg"
+ },
+ {
+  "name": "Gramiyum Whole Wheat Flour - Atta",
+  "brand": "Gramiyum",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "0.5 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/wheat-flour-atta/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/09/Wheat-Flour-atta.jpg"
+ },
+ {
+  "name": "Healthy Master Light and Crispy Bhakarwadi",
+  "brand": "Healthy Master",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250 g",
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Vegan"
+  ],
+  "sourceUrl": "https://healthymaster.in/products/light-crispy-bhakarwadi",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0551/9779/4433/files/1_d37f874e-c25f-4e90-b802-e488692fc552.jpg?v=1793788258"
+ },
+ {
+  "name": "Jus' Amazin Gluten-Free Atta- Lab Certified",
+  "brand": "Jus' Amazin",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://jusamazin.com/products/gluten-free-atta-1-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0013/1514/3733/files/GFA_infographic-01.jpg?v=1772799068"
+ },
+ {
+  "name": "Just Organik 9 Grains Flour (Navratna Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://justorganik.com/products/9-grains-flour-navratna-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_9_Grain_Flour.png?v=1795593149"
+ },
+ {
+  "name": "Just Organik Amaranth Flour (Chaulai Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/amaranth-flour-chaulai-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Amaranth_Flour_Front.png?v=1795523667"
+ },
+ {
+  "name": "Just Organik Barley Flour (Jau Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/barley-flour-jau-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Bajra_Flour.png?v=1795592100"
+ },
+ {
+  "name": "Just Organik Barnyard Millet Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://justorganik.com/products/barnyard-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Barnyard_Millet_Flour_Front.png?v=1795589191"
+ },
+ {
+  "name": "Just Organik Buckwheat Flour (Kuttu Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/buckwheat-flour-kuttu-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Buckwheat_Flour_Front.png?v=1795588999"
+ },
+ {
+  "name": "Just Organik Chana Besan",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/chana-besan",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/Just_Organik_Chana_Besan.png?v=1795524076"
+ },
+ {
+  "name": "Just Organik Chana Flour (Chana Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/chana-flour-chana-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Chana_Flour_Front.png?v=1795592388"
+ },
+ {
+  "name": "Just Organik Chana Sattu",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/chana-sattu",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Chana_Sattu_Front.png?v=1795522350"
+ },
+ {
+  "name": "Just Organik Foxtail Millet Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://justorganik.com/products/foxtail-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/Just_Organik_Millet_Flour.png?v=1795523945"
+ },
+ {
+  "name": "Just Organik Gluten Free Chapati Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1.5 kg"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://justorganik.com/products/gluten-free-chapati-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Gluten_Free_Chapati_Flour.png?v=1795593106"
+ },
+ {
+  "name": "Just Organik Khapli Wheat Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://justorganik.com/products/khapli-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Khapli_Wheat_Flour_Front.png?v=1795593071"
+ },
+ {
+  "name": "Just Organik Kodo Millet Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://justorganik.com/products/kodo-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Kodo_Millets_Flour_Front.png?v=1795523789"
+ },
+ {
+  "name": "Just Organik Maize Flour (Makki Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "900 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/maize-flour-makki-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Maize_Flour_Front.png?v=1795589304"
+ },
+ {
+  "name": "Just Organik Multi grain flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "4 kg"
+  ],
+  "sourceUrl": "https://justorganik.com/products/multi-grain-flour-4-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/Just_Organik_Multigrain_Flour.png?v=1795522929"
+ },
+ {
+  "name": "Just Organik Oats Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/oats-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Oats_Flour_Front.png?v=1795588090"
+ },
+ {
+  "name": "Just Organik Pearl Millet Flour (Bajra Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://justorganik.com/products/pearl-millet-flour-bajra-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Bajra_Flour_Front.png?v=1795592759"
+ },
+ {
+  "name": "Just Organik Quinoa White Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/quinoa-white-flour-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Quinoa_White_Front.png?v=1795592687"
+ },
+ {
+  "name": "Just Organik Ragi (Finger Millet) Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://justorganik.com/products/ragi-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Ragi_Flour_Front.png?v=1795522975"
+ },
+ {
+  "name": "Just Organik Rice Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/rice-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Rice_Flour_Front.png?v=1795592306"
+ },
+ {
+  "name": "Just Organik Roasted Semolina (Bhuni Suji)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/roasted-semolina-bhuni-suji",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Roasted_Semolina.png?v=1795589349"
+ },
+ {
+  "name": "Just Organik Semolina (Suji)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/semolina-suji",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/Just_Organik_Semolina.png?v=1795524035"
+ },
+ {
+  "name": "Just Organik Singhara Atta",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "300 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/singhara-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Singhara_Atta.png?v=1795522569"
+ },
+ {
+  "name": "Just Organik Sorghum Flour (Jowar Aata)",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://justorganik.com/products/sorghum-flour-jowar-aata",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Jowar_Flour_Front.png?v=1795588153"
+ },
+ {
+  "name": "Just Organik Whole Wheat Chakki Flour",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "5 kg",
+   "1 kg"
+  ],
+  "sourceUrl": "https://justorganik.com/products/whole-wheat-chakki-flour-5kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/Whole_Wheat_Chakki_Flour_5kg.jpg?v=1795518216"
+ },
+ {
+  "name": "Just Organik Wholesome Multigrain Atta",
+  "brand": "Just Organik",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://justorganik.com/products/diabetic-friendly-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/JO_Diabetic_Friendly_Flour_Font.png?v=1795522896"
+ },
+ {
+  "name": "Kapiva Dia Free Atta Mix",
+  "brand": "Kapiva",
+  "category": "Atta & Flours",
+  "subCategory": "Atta Mix",
+  "packSizes": [
+   "150 g"
+  ],
+  "ingredients": "Each 100g contains: Fenugreek (Trigonella foenum-graecum) Sd pwd: 45g, Barley (Hordeum vulgare) Sd. Pwd 11.15g, Jack fruit (Artocarpus heterophyllus) Fr. Pwd 20g, Buckwheat (Fagopyrum esculentum) Sd. pwd 7.5g, Oats (Avena sativa) Sd. pwd 5g, Ragi (Eleusine coracana) Sd. pwd 5g, Rajgeera (Amaranthus tricolor) Sd. pwd 4g, Flaxseed (Linum usitatissimum) Sd. pwd 2g, Chia (Salvia hispanica) Sd. pwd 0.25g, Pumpkin (Cucurbita pepo) Sd. pwd 0.1g",
+  "sourceUrl": "https://kapiva.in/lifestyle-diseases/gluco-xpert-atta-mix/",
+  "imageUrl": "https://cdn11.bigcommerce.com/s-5h8rqg02f8/images/stencil/original/products/1299/13608/01__79222.1778503554.jpg"
+ },
+ {
+  "name": "Lo! Foods Lo Carb High Protein Flour",
+  "brand": "Lo! Foods",
+  "category": "Atta & Flours",
+  "subCategory": "Low Carb Atta",
+  "packSizes": [
+   "1 kg",
+   "2 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "High Protein"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/low-carb-high-protein-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/fop-1kg.png?v=1785395514"
+ },
+ {
+  "name": "Lo! Foods Protein Chef Gluten Free Atta (Jowar, Ragi & Millet)",
+  "brand": "Lo! Foods",
+  "category": "Atta & Flours",
+  "subCategory": "Gluten-free Atta",
+  "claims": [
+   "Gluten Free",
+   "High in protein",
+   "High in fibre",
+   "No maida"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/gluten-free-multi-millet-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/gf_millet_atta1.png?v=1779359225"
+ },
+ {
+  "name": "Lo! Foods Ultra Lo Carb Keto Atta (High Protein)",
+  "brand": "Lo! Foods",
+  "category": "Atta & Flours",
+  "subCategory": "Keto Atta",
+  "packSizes": [
+   "1 kg",
+   "2 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "High Protein",
+   "No maida"
+  ],
+  "sourceUrl": "https://lofoods.fit/products/ultra-low-carb-keto-atta-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0060/2551/1012/files/keto_ulc.png?v=1779358989"
+ },
+ {
+  "name": "Manna Bajra Flour",
+  "brand": "Manna",
+  "category": "Atta & Flours",
+  "subCategory": "Millet Flour",
+  "packSizes": [
+   "1.5kg (pack of 3)"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/bajra-flour-500g-pack-of-3"
+ },
+ {
+  "name": "Manna Jowar Flour",
+  "brand": "Manna",
+  "category": "Atta & Flours",
+  "subCategory": "Millet Flour",
+  "packSizes": [
+   "1.5kg (pack of 3)"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/jowar-flour-500g-pack-of-3"
+ },
+ {
+  "name": "Manna Low GI Atta",
+  "brand": "Manna",
+  "category": "Atta & Flours",
+  "subCategory": "Low GI Atta",
+  "packSizes": [
+   "1.1 kg"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/collections/all?page=1"
+ },
+ {
+  "name": "Manna Multigrain Atta",
+  "brand": "Manna",
+  "category": "Atta & Flours",
+  "subCategory": "Multi-millet Atta",
+  "packSizes": [
+   "5kg"
+  ],
+  "claims": [
+   "25% millets",
+   "Source of protein",
+   "Rich in iron, magnesium, dietary fibre"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/multi-millet-atta-25-millets-source-of-protein-rich-in-iron-magnesium-dietary-fibre-5kg"
+ },
+ {
+  "name": "Manna Ragi Flour",
+  "brand": "Manna",
+  "category": "Atta & Flours",
+  "subCategory": "Ragi Flour",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/ragi-flour-1-kg"
+ },
+ {
+  "name": "Manna Sattu",
+  "brand": "Manna",
+  "category": "Atta & Flours",
+  "subCategory": "Sattu",
+  "packSizes": [
+   "500g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-sattoo"
+ },
+ {
+  "name": "Manna Sprouted Ragi Flour",
+  "brand": "Manna",
+  "category": "Atta & Flours",
+  "subCategory": "Ragi Flour",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Rich in calcium & protein"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-sprouted-ragi-flour-1kg-100-natural-sprouted-finger-millet-flour-1-kg-nachni-atta-kelvaragu-flour-rich-in-calcium-protein"
+ },
+ {
+  "name": "MDH MP Atta",
+  "brand": "MDH",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "sourceUrl": "https://mdhspices.com/products/mp-atta/",
+  "imageUrl": "https://mdhspices.com/wp-content/uploads/2025/05/12.png"
+ },
+ {
+  "name": "MDH Sharbati Atta",
+  "brand": "MDH",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "sourceUrl": "https://mdhspices.com/products/sharbati-atta/",
+  "imageUrl": "https://mdhspices.com/wp-content/uploads/2025/05/13.png"
+ },
+ {
+  "name": "Millet Amma Amaranth Millet Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Amaranth",
+  "claims": [
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/amaranth-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Amaranth-Flour_1.webp?v=1778481780"
+ },
+ {
+  "name": "Millet Amma Bajra (Pearl Millet) Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/bajra-perl-milet-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Pearl-Millet-Flour_1.webp?v=1778655719"
+ },
+ {
+  "name": "Millet Amma Bajra (Pearl Millet) Rava Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Bajra",
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/bajra-pearl-millet-rava-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Untitleddesign_93_336a7219-bb21-4ff2-9632-6f189f27519c.png?v=1717386350"
+ },
+ {
+  "name": "Millet Amma Barnyard Millet (Rava) Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/barnyard-millet-rava-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/products/barnyard-millet-rava.png?v=1717387632"
+ },
+ {
+  "name": "Millet Amma Barnyard Millet Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/barnyard-millet-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Barnyard-Millet-Flour_1.webp?v=1778482961"
+ },
+ {
+  "name": "Millet Amma BrownTop Millet Flour",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/browntop-millet-flour-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Browntop-Millet-Flour_1.webp?v=1778484386"
+ },
+ {
+  "name": "Millet Amma Foxtail Millet Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/foxtail-millet-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Foxtail-Millet-Flour_1.webp?v=1778501465"
+ },
+ {
+  "name": "Millet Amma Foxtail Millet Rava Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/foxtail-millet-rava-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/organicfoxtailrava.pdf_page-0001.jpg?v=1765280525"
+ },
+ {
+  "name": "Millet Amma Gluten Free Premium Mix Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://milletamma.com/products/gluten-free-premium-mix-flour-organic-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/glutenfreepremiummixflour.pdf_page-0001.jpg?v=1765283103"
+ },
+ {
+  "name": "Millet Amma Jowar Millet Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/jowar-millet-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Jowar-Flour_1.webp?v=1778501827"
+ },
+ {
+  "name": "Millet Amma Jowar Millet Rava Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Jowar",
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/jowar-millet-rava-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/products/82.jpg?v=1717386365"
+ },
+ {
+  "name": "Millet Amma Khapli Wheat Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Whole Khapli wheat",
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://milletamma.com/products/khapli-wheat-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/wholewheatflour.pdf_1__page-0001.jpg?v=1765351364"
+ },
+ {
+  "name": "Millet Amma Kodo Millet Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/kodo-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/flour_Details.png?v=1765352420"
+ },
+ {
+  "name": "Millet Amma Kodo Millet Rava Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/kodo-millet-rava-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/organickodomilletrava.pdf_1_.pdf_page-0001.jpg?v=1765609255"
+ },
+ {
+  "name": "Millet Amma Little Millet Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/little-millet-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Little-Millet-Flour_1.webp?v=1778652758"
+ },
+ {
+  "name": "Millet Amma Little Millet Rava Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/little-millet-rava-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Little-Millet-Rava_1.webp?v=1778653756"
+ },
+ {
+  "name": "Millet Amma Organic Ragi (Finger Millet) Millet Flour (Gluten Free)",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/ragi-finger-millet-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Ragi-Flour_1.webp?v=1778656342"
+ },
+ {
+  "name": "Millet Amma Proso Millet Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/proso-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Proso-Millet-Flour_1.webp?v=1778656147"
+ },
+ {
+  "name": "Millet Amma Quinoa Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Quinoa",
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://milletamma.com/products/quinoa-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Untitleddesign_5.png?v=1717386631"
+ },
+ {
+  "name": "Millet Amma Roasted Gram Flour (Sattu) Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Roasted Gram",
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://milletamma.com/products/roasted-gram-flour-sattu-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Sattu_Flour.jpg?v=1766402106"
+ },
+ {
+  "name": "Millet Amma Soyabean Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Soya Bean",
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://milletamma.com/products/soyabean-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/Sattu_Flour.jpg?v=1766402106"
+ },
+ {
+  "name": "Millet Amma Sprouted Ragi (Finger Millet) Flour",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Sprouted Ragi gluten free millets",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "Millet based"
+  ],
+  "sourceUrl": "https://milletamma.com/products/sprouted-ragi-finger-millet-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/sproutedragimilletflour.pdf_page-0001.jpg?v=1766403193"
+ },
+ {
+  "name": "Millet Amma Whole Wheat Flour Organic",
+  "brand": "Millet Amma",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://milletamma.com/products/whole-wheat-flour-organic-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0601/1505/8873/files/sproutedragimilletflour.pdf_page-0001.jpg?v=1766403193"
+ },
+ {
+  "name": "MuscleBlaze High Protein Pancake Mix - Choco Vanilla",
+  "brand": "MuscleBlaze",
+  "category": "Atta & Flours",
+  "subCategory": "High Protein Pancake Mix",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Protein Density: 10g per Serving",
+   "Dietary Fibre: 4.66g per Serving",
+   "Natural Sweetener: Jaggery Powder"
+  ],
+  "sourceUrl": "https://www.muscleblaze.com/sv/muscleblaze-high-protein-pancake/SP-142285"
+ },
+ {
+  "name": "Nutriorg Flour Oats flour",
+  "brand": "Nutriorg",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "2*500 g"
+  ],
+  "claims": [
+   "High fibre"
+  ],
+  "sourceUrl": "https://nutriorg.com/products/nutriorg-flour-oats-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0522/2826/0008/products/1.jpg?v=1758694276"
+ },
+ {
+  "name": "Nuts About You Gram Flour (Besan)",
+  "brand": "Nuts About You",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://nutsaboutyou.in/product/gram-flour-besan/",
+  "imageUrl": "https://nutsaboutyou.in/wp-content/uploads/2026/04/8904155875341.FRONT_.png"
+ },
+ {
+  "name": "Nuts About You Sooji",
+  "brand": "Nuts About You",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://nutsaboutyou.in/product/sooji/",
+  "imageUrl": "https://nutsaboutyou.in/wp-content/uploads/2026/04/FRONT-1.png"
+ },
+ {
+  "name": "Nutty Yogi 5 Multi Millet Flour l Gluten & Grain-Free l Amaranth",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g"
+  ],
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-5-multi-millet-flour-l-gluten-grain-free-l-amaranth-bajra-foxtail-millet-sorghum-ragi-flour-l-diet-food-for-weight-loss-l-mix-in-atta-to-make-it-multigrain-atta-800gm-pack-of-5",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/16652a95-7e38-40bd-91b4-4c5493da3a15.png?v=1787312775"
+ },
+ {
+  "name": "Nutty Yogi Amaranth Flour / Rajgira Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/amaranth-flour-rajgira-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/71W-YAxvfGS.jpg?v=1752651237"
+ },
+ {
+  "name": "Nutty Yogi Bajra or Pearl Millet Rava",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/bajra-or-pearl-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF8986bajraorpearlmilletrava.jpg?v=1630992742"
+ },
+ {
+  "name": "Nutty Yogi Black Chana Atta (Sattu)",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "High protein",
+   "No preservatives",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-black-chana-atta-sattu",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/68eebe94-95a3-478a-9bb3-afc4b774a22e.png?v=1787549169"
+ },
+ {
+  "name": "Nutty Yogi Buckwheat Flour/ Kuttu Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/buckwheat-flour-kuttu-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Nutty_Yogi_Buckwheat_Flour_under_300KB.jpg?v=1783076080"
+ },
+ {
+  "name": "Nutty Yogi Chia Seeds Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/chia-seeds-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Chiaseedflour2.jpg?v=1680765249"
+ },
+ {
+  "name": "Nutty Yogi Coconut Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Keto"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/coconut-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/coconutflour.jpg?v=1674452566"
+ },
+ {
+  "name": "Nutty Yogi Farali Atta(Vrat Ka Atta)",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-farali-attavrat-ka-atta-800g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Nutty_Yogi_Farali_Atta_1to1_HD_under300KB_923e17cb-68db-4cb8-8086-02adf32bf24d.jpg?v=1783063786"
+ },
+ {
+  "name": "Nutty Yogi Finger Millet Flour / Ragi Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/finger-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/ragiflour.png?v=1674452807"
+ },
+ {
+  "name": "Nutty Yogi Fitness Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/fitness-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Amaranth_Flour_02_765417c2-a9da-46fa-a655-4e4c4c35fd2e.jpg?v=1674453899"
+ },
+ {
+  "name": "Nutty Yogi Foxtail Millet Rava",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/foxtail-millet-rava-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF8959foxtailmilletrava.jpg?v=1630992884"
+ },
+ {
+  "name": "Nutty Yogi Gluten Free Baking Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "ingredients": "Amaranth, Quinoa, Jowar, Barnyard Millet, Tapioca, Potato Starch, Natural Gum",
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/gluten-free-baking-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Nutty_Yogi_Gluten_Free_Baking_Flour_1x1_HD_under_300KB_1674fa3b-8dd2-4498-beeb-79afc36d852f.jpg?v=1785931794"
+ },
+ {
+  "name": "Nutty Yogi Gluten Free Coconut Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g",
+   "400 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Keto"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-gluten-free-coconut-flour-atta-grain-free-delicious-healthy-alternative-goodness-of-coconut-good-fat-low-carb-keto-friendly-200-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Yourparagraphtext-3.png?v=1690788016"
+ },
+ {
+  "name": "Nutty Yogi Gluten Free Organic Brown Rice Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "No preservatives",
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/gluten-free-organic-brown-rice-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/CrunchyChatpataCashews_4.png?v=1680769933"
+ },
+ {
+  "name": "Nutty Yogi Gluten Free Organic Rice Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "No preservatives",
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-gluten-free-organic-rice-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/NuttyYogiGlutenFreeOrganicRiceFlour.jpg?v=1674454129"
+ },
+ {
+  "name": "Nutty Yogi Gluten Free Sugar Lite Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/gluten-free-sugar-lite-atta-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF0401-17.jpg?v=1674455707"
+ },
+ {
+  "name": "Nutty Yogi Gluten Free Superlite Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "ingredients": "Amaranth, Water Chestnut Flour (Singhada Atta), Barnyard Millet (Samak)",
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-gluten-free-superlite-flour-800g-pack-of-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/NuttyYogi_Roti_with_Product_under_300KB_463ddb9e-0b70-4ced-8b8d-8b06f659a82e.jpg?v=1783056837"
+ },
+ {
+  "name": "Nutty Yogi Gluten Free Trio Blend",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-gluten-free-flours-superlite-multi-millet-oats-flour-3-kg1-kg-each",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/1_937bb29e-e9b5-42b2-b14f-080f72fae46b.png?v=1710229914"
+ },
+ {
+  "name": "Nutty Yogi Gluten- Free Everyday Nutri Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "No preservatives"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-gluten-free-everyday-nutri-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Nutty_Yogi_Everyday_Nutri_Atta_under_300KB.jpg?v=1782993740"
+ },
+ {
+  "name": "Nutty Yogi Gluten- Free Multi Millet Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-gluten-free-multi-millet-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/81RQVf54ZqL.jpg?v=1674452394"
+ },
+ {
+  "name": "Nutty Yogi Gluten- Free Multigrain Missi Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "No preservatives",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/gluten-free-missi-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/NuttyYogi_MultigrainMissiAtta_under300KB.jpg?v=1783408881"
+ },
+ {
+  "name": "Nutty Yogi Healthy & High Fibre Wheat Bran",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "2400 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-healthy-high-fibre-wheat-bran-chokar-atta-fresh-from-organic-farm-2400-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/41pAqSu2tYL_36a1cf25-db4f-4d34-b214-780554454eb2.jpg?v=1681200196"
+ },
+ {
+  "name": "Nutty Yogi Jowar Upma Rava",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/jowar-upma-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/9.png?v=1656588516"
+ },
+ {
+  "name": "Nutty Yogi Kodo Millet Rava",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/kodo-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF8988kodomilletrava.jpg?v=1630993060"
+ },
+ {
+  "name": "Nutty Yogi Low Carb Flours",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "300 g"
+  ],
+  "claims": [
+   "Keto"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-low-carb-flours-low-carb-keto-500-g-almond-flour-300-g-coconut-flour-500-g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/updatedwebimg_8.png?v=1701684876"
+ },
+ {
+  "name": "Nutty Yogi Low Carb Keto Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g"
+  ],
+  "claims": [
+   "Keto",
+   "No preservatives",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-low-carb-keto-flour-400g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Nutty_Yogi_Keto_Flour_Product_Image_300KB.jpg?v=1782973119"
+ },
+ {
+  "name": "Nutty Yogi Methi Thepla Atta Mix",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-methi-thepla-atta-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Thepla_Atta.jpg?v=1606373553"
+ },
+ {
+  "name": "Nutty Yogi Multi Millet Flour l Gluten Free l Grain-Free",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g"
+  ],
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-5-multi-millet-flour-l-gluten-free-l-grain-free-l-amaranth-bajra-foxtail-millet-sorghum-ragi-l-diet-food-for-weight-loss-l-mix-in-atta-to-make-it-multigrain-atta-400gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/160dd759-3c6e-42ea-a2bd-e8d165cad353_f02f277c-4bbf-4278-8867-429d17d63e11.png?v=1787312328"
+ },
+ {
+  "name": "Nutty Yogi Natural Almond Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-natural-almond-flour-gluten-free-low-carb-un-blanched",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/almond_flour_scene_under_300kb.jpg?v=1783054376"
+ },
+ {
+  "name": "Nutty Yogi Oats Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/oats-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/90743e33-dbbd-4ce4-b3ce-39ce4c4fd433.png?v=1787571800"
+ },
+ {
+  "name": "Nutty Yogi Organic Barley Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-organic-barley-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/c0216a5e-926a-4342-8c31-c41e5f21a9ea.png?v=1787381473"
+ },
+ {
+  "name": "Nutty Yogi Organic Black Wheat Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "ingredients": "Organic Black Wheat Freshly Milled",
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-organic-black-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/blackwheatflour.png?v=1680766351"
+ },
+ {
+  "name": "Nutty Yogi Organic Gram Flour (Besan)",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/organic-gram-flour-besan",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/HealthyOrganic_Besan_1080x_cec1c8a6-8fb2-421c-a135-29858e0b0f6e.jpg?v=1606373711"
+ },
+ {
+  "name": "Nutty Yogi Organic High Protein Browntop Millet Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/organic-browntop-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/BronwTopMillet_0c6e3bae-10e0-482d-8513-ccbcaae1490e.jpg?v=1716880098"
+ },
+ {
+  "name": "Nutty Yogi Organic High Protein Mixed Lentil Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-organic-mixed-lentil-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/MixedLentilFlour.jpg?v=1674456859"
+ },
+ {
+  "name": "Nutty Yogi Organic Jave godhi - Farro Long Wheat Atta / Khapli Wheat",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/javegodhi-farro-long-wheat-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/OrganicJavegodhi_36cd4306-a058-4895-8224-fe7bd48d1c6c.png?v=1716630255"
+ },
+ {
+  "name": "Nutty Yogi Organic Kodo Millet Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/organic-kodo-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/8_f9ff1c69-94f4-42fb-b0ba-c0a1e1117dc2.jpg?v=1674457600"
+ },
+ {
+  "name": "Nutty Yogi Organic Maize Flour (Makki Atta)",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/maize-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/71_tmPoj1XL.jpg?v=1674453736"
+ },
+ {
+  "name": "Nutty Yogi Organic Quinoa Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/quinoa-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/Nutty_Yogi_Quinoa_Flour_1to1_HD_under300KB.jpg?v=1783072383"
+ },
+ {
+  "name": "Nutty Yogi Pearl Millet Flour/ Bajra Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/pearl-millet-bajra",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/PearlMilletFlour.png?v=1674453379"
+ },
+ {
+  "name": "Nutty Yogi Power Protein Flour I 22g Protein per meal",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1.2 kg",
+   "300 g"
+  ],
+  "claims": [
+   "High protein"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-power-protein-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/NuttyYogi_22g_under_300KB_8f91e366-286c-4cc7-a489-493a384db859.jpg?v=1782822356"
+ },
+ {
+  "name": "Nutty Yogi Power Protein Gluten Free Flour (20g Protein per)",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1.2 kg",
+   "300 g"
+  ],
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "No preservatives"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-power-protein-gluten-free-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/ChatGPT_Image_Jun_30_2026_at_03_50_32_PM.png?v=1782831234"
+ },
+ {
+  "name": "Nutty Yogi Power Protein Sattu Mix",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "claims": [
+   "High protein",
+   "High fibre",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-power-protein-sattu-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/ChatGPT_Image_Jun_30_2026_at_04_56_13_PM.png?v=1782818804"
+ },
+ {
+  "name": "Nutty Yogi Power Protein Sattu Mix (30g Protein per)",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "100 g",
+   "500 g"
+  ],
+  "claims": [
+   "High protein",
+   "No preservatives",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/sattu-protein-mix-xml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/ChatGPT_Image_Jun_17_2026_at_11_52_21_AM.png?v=1781677403"
+ },
+ {
+  "name": "Nutty Yogi Singhara Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/singhara-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Singhara-Atta-1_17f9cd96-ed0c-40e2-aa18-1d6568512e1f.jpg?v=1606373631"
+ },
+ {
+  "name": "Nutty Yogi Sorghum Flour / Jowar Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/sorghum-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/4010232e-646e-4807-be4c-e41d7ffd1b02.png?v=1787305752"
+ },
+ {
+  "name": "Nutty Yogi Sprouted Ragi Flour / Sprouted Finger Millet Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/finger-millet-flour-ragi-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/a4cf412f-b694-455b-b588-72b747478eb2.png?v=1787307288"
+ },
+ {
+  "name": "Nutty Yogi Sugar Control Diabetic Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/sugar-control-diabetic-atta-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF0407-15_e7540e9b-237e-42de-89bc-e891fd818ffd.jpg?v=1719204087"
+ },
+ {
+  "name": "Nutty Yogi Sugar Control Release Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-sugar-control-release-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Sugar_Control_Release_Atta.jpg?v=1752642415"
+ },
+ {
+  "name": "Nutty Yogi Sugar Lite Flours",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "300 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-sugar-lite-flours-flaxseed-flour-300-g-sugar-control-release-flour-1-kg-oats-flour-1-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/HIGHRE_1_542f51b6-2797-4cbb-8fca-640ae6c8c2c9.png?v=1701678139"
+ },
+ {
+  "name": "Nutty Yogi Sugar Smartplus Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "claims": [
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/sugar-smartplus-atta-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF0407-15.jpg?v=1645517947"
+ },
+ {
+  "name": "Nutty Yogi Super Keto Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g"
+  ],
+  "claims": [
+   "Keto",
+   "No preservatives",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/super-keto-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Low_carb_keto_flour_091fad02-9b96-4d93-a671-1a56b8361795.jpg?v=1674454783"
+ },
+ {
+  "name": "Nutty Yogi Tapioca Flour / Sabudana Atta",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/tapioca-flour-sabudana",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/CrunchyChatpataCashews_6.png?v=1680771101"
+ },
+ {
+  "name": "Nutty Yogi Whole Wheat Atta (with Bran & Wheat germ)",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g",
+   "800 g"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/whole-wheat-bran-and-wheatgerm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Whole_Wheat.jpg?v=1752641930"
+ },
+ {
+  "name": "Nutty Yogi Yellow Moong Daal Flour",
+  "brand": "Nutty Yogi",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "800 g",
+   "400 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-yellow-moong-daal-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/71vuRzMcx_S.jpg?v=1716633472"
+ },
+ {
+  "name": "Organic Gyaan Amaranth",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/amaranth-rajgira-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Activated_Flour_-_Organic_Gyaan-2719353.jpg?v=1724620947"
+ },
+ {
+  "name": "Organic Gyaan Bajra (Pearl Millet Flour)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/pearl-millet-bajra-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Activated_Flour_-_Organic_Gyaan-2719563.jpg?v=1724621307"
+ },
+ {
+  "name": "Organic Gyaan Barnyard Millet Flour (Pre Soaked, Gluten-Free)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/barnyard-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Activated_Flour_-_Organic_Gyaan-2719678.jpg?v=1724621507"
+ },
+ {
+  "name": "Organic Gyaan Barnyard Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/barnyard-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Barnyard_Millet_Rava.jpg?v=1721391105"
+ },
+ {
+  "name": "Organic Gyaan Bejad ka Atta (Bejad Flour)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/bejad-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Bejad_Flour.jpg?v=1721399383"
+ },
+ {
+  "name": "Organic Gyaan Besan Atta / Gram Flour",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/gram-flour-besan",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Gram_Flour_Besan.jpg?v=1721399450"
+ },
+ {
+  "name": "Organic Gyaan Browntop Millet Flour (Pre Soaked, Gluten-Free)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/brown-top-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Browntop_Millet_Flour.jpg?v=1721377864"
+ },
+ {
+  "name": "Organic Gyaan Browntop Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/browntop-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/BrowntopMilletRava.jpg?v=1748859929"
+ },
+ {
+  "name": "Organic Gyaan Finger Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/finger-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/FingerMilletRava.jpg?v=1715699095"
+ },
+ {
+  "name": "Organic Gyaan Fortified Wheat Flour",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Fortified_Wheat_Flour.jpg?v=1721399343"
+ },
+ {
+  "name": "Organic Gyaan Foxtail Millet Flour (Sprouted Foxtail Millet Flour)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/foxtail-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Foxtail_Millet_Flour_133c3c97-2d37-4c22-b305-662fcbeab805.jpg?v=1721378017"
+ },
+ {
+  "name": "Organic Gyaan Foxtail Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/foxtail-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Foxtail_Millet_Rava.jpg?v=1721391077"
+ },
+ {
+  "name": "Organic Gyaan Jau Atta (Barley Flour)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/barley-jau-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Activated_Flour_-_Organic_Gyaan-2719649.jpg?v=1724621459"
+ },
+ {
+  "name": "Organic Gyaan Khapli Wheat Flour",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/khapli-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Khapli-Flour-DI-Image.jpg?v=1764056389"
+ },
+ {
+  "name": "Organic Gyaan Kodo Millet Flour (Pre Soaked, Gluten-Free)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/kodo-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Kodo_Millet_Flour_28319273-110d-482a-b554-9830eda4d01f.jpg?v=1721378508"
+ },
+ {
+  "name": "Organic Gyaan Kodo Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/kodo-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Kodo_Millet_Rava.jpg?v=1721391150"
+ },
+ {
+  "name": "Organic Gyaan Little Millet Flour (Pre Soaked, Gluten-Free)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/little-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Little_Millet_Flour.jpg?v=1721378255"
+ },
+ {
+  "name": "Organic Gyaan Little Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/little-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Little_Millet_Rava.jpg?v=1721391217"
+ },
+ {
+  "name": "Organic Gyaan Maize Flour / Makki Atta",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/maize-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Maize_Flour_2941360d-db82-46cc-aa3a-bf87a12dad70.jpg?v=1721399415"
+ },
+ {
+  "name": "Organic Gyaan Missi Flour / Missi Atta",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/missi-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Missi_Flour_6ffcfb27-d288-418e-abf2-3d44ee27ad14.jpg?v=1721399185"
+ },
+ {
+  "name": "Organic Gyaan Multi Grain Flour / Atta",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/multi-grain-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Multigrain_Flour_ae751290-dd0b-4371-b0be-2834c17d0704.jpg?v=1721399486"
+ },
+ {
+  "name": "Organic Gyaan Pearl Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/pearl-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/PearlMilletRawa.jpg?v=1715699641"
+ },
+ {
+  "name": "Organic Gyaan Positive Millet Rava",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "100% Positive Millet Rava (made from one or more Siridhanya millets)",
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/positive-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Siridhanya-Millet-Rava-1080px-1080px_1.jpg?v=1766662098"
+ },
+ {
+  "name": "Organic Gyaan Ragi (Finger Millet) Flour (Pre Soaked, Sprouted Ragi Flour)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "ingredients": "1/4 cup finger millet flour",
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/finger-millet-ragi-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Finger_Millet_Flour_ecaf1593-e5e6-4e56-9d9a-9e4ab0751974.jpg?v=1721377811"
+ },
+ {
+  "name": "Organic Gyaan Sattu / Roasted Chana Dal Flour",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/sattu-roasted-chana-dal-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Sattu_Roasted_Bengal_Gram_Flour.jpg?v=1721378344"
+ },
+ {
+  "name": "Organic Gyaan Siridhanya Millet Flour (Atta, Activated Flour)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "2.25 kg",
+   "4.5 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/siridhanya-millet-flour-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Siridhanya_Millet_Flour.jpg?v=1721378571"
+ },
+ {
+  "name": "Organic Gyaan Sooji / Wheat Semolina",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g",
+   "900 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/wheat-semolina",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Wheat_Semolina_1.jpg?v=1721452618"
+ },
+ {
+  "name": "Organic Gyaan Sorghum (Jowar Flour)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "450 g"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/sorghum-jowar-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/Sorgham_Jowar_Flour.jpg?v=1721378626"
+ },
+ {
+  "name": "Organic Gyaan Sorghum Millet Rava (Suji)",
+  "brand": "Organic Gyaan",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/sorghum-millet-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/sorghumRava_1.jpg?v=1715699339"
+ },
+ {
+  "name": "Organic Mandya Bajra Flour (Pearl Millet Atta / Kambu Maavu) (Gluten Free)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/pearl-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Pearl_Millet_Flour.png?v=1757083608"
+ },
+ {
+  "name": "Organic Mandya Bansi Rava (Coarse Wheat Semolina)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/bansi-rava-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Bansi_Rava.png?v=1757077157"
+ },
+ {
+  "name": "Organic Mandya Barley Flour (Jau Atta)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/barley-flour-500-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Barley_Flour.png?v=1757077157"
+ },
+ {
+  "name": "Organic Mandya Barnyard Millet Flour (Samak Atta / Oodalu Hittu)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Diabetic friendly",
+   "Millet based",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/barnyard-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Barnyard_Millet_Flour.png?v=1757082697"
+ },
+ {
+  "name": "Organic Mandya Brown Rice Flour (Akki Hittu)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/brown-rice-flour-500-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Brown_Rice_Flour.png?v=1757078648"
+ },
+ {
+  "name": "Organic Mandya Browntop Millet Flour",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Part of the wider family of nutrient-dense millets",
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/browntop-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Browntop_Millet_Flour.png?v=1757082902"
+ },
+ {
+  "name": "Organic Mandya Gram Flour (Chana Besan)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/chana-besan-500-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Chana_Besan.png?v=1757078868"
+ },
+ {
+  "name": "Organic Mandya Hand Pounded Ragi Flour (Finger Millet)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/hand-pounded-finger-millet-ragi-flour-1-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Hand_Pounded_Finger_Millet_Ragi_Flour.png?v=1757080225"
+ },
+ {
+  "name": "Organic Mandya Idli Rava (Unpolished)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/idli-rice-rava-500gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Idly_Rice_Rava.png?v=1757080779"
+ },
+ {
+  "name": "Organic Mandya Jave Wheat Flour (Khapli Atta) (Stone Ground Pouch)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "High fibre",
+   "Organic",
+   "Diabetic friendly"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/jave-wheat-flour-1-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Jave_Wheat_Flour.png?v=1757080779"
+ },
+ {
+  "name": "Organic Mandya Jowar Atta (Sorghum Flour)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/sorghum-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Sorghum_flour.png?v=1757084022"
+ },
+ {
+  "name": "Organic Mandya Khara Boondi - Crispy South Indian Spiced Gram Flour Snack",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "150 g"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/khara-boondi",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/KHARA_BOONDI_FRONT.jpg?v=1773037285"
+ },
+ {
+  "name": "Organic Mandya Kodo Millet Flour (Kodo Atta / Harka Atta) (Gluten Free)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Organic",
+   "Diabetic friendly",
+   "Millet based"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/kodo-millet-flour-500-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Kodo_Millet_Flour.png?v=1757081233"
+ },
+ {
+  "name": "Organic Mandya Little Millet Flour (Samai / Kutki Atta)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Organic",
+   "Diabetic friendly",
+   "Millet based",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/little-millet-flour-500-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Little_Millet_Flour.png?v=1757081503"
+ },
+ {
+  "name": "Organic Mandya Nippat (Nippattu)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "150 g"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/nippattu",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Nippatu_Front.jpg?v=1773038383"
+ },
+ {
+  "name": "Organic Mandya Proso Millet Flour (Chenna Atta) (Gluten Free)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Millet based",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/proso-millet-flour-500-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Proso_Millet_Flour.png?v=1757083608"
+ },
+ {
+  "name": "Organic Mandya Ragi Flour (Finger Millet) Stone Ground",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free",
+   "Organic",
+   "Diabetic friendly",
+   "Millet based",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/finger-millet-flour-ragi-flour-1-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Finger_Millet_Flour.png?v=1757079687"
+ },
+ {
+  "name": "Organic Mandya Red Rice Flour (Kempu Akki Hittu) Whole",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/red-rice-flour-500-gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Red_rice_flour.png?v=1757083842"
+ },
+ {
+  "name": "Organic Mandya Red Rice Upma Rava",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/red-rice-rava-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Red_rice_Upma_Rava.png?v=1757083842"
+ },
+ {
+  "name": "Organic Mandya Sooji (Rava / Semolina)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/rava-sooji",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Rava_sooji.jpg?v=1757083842"
+ },
+ {
+  "name": "Organic Mandya Wheat Atta (Chakki Atta) (Stone Ground, Whole Wheat)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/wheat-chakki-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Wheat_Chakki_Atta.png?v=1757084179"
+ },
+ {
+  "name": "Organic Mandya White Rice Flour (Akki Hittu) (Gluten Free)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/white-rice-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/White_Rice_Flour.png?v=1757090113"
+ },
+ {
+  "name": "Organic Mandya White Rice Upma Rava (Gluten Free, Quick Cook, Pouch)",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/white-rice-upma-rava-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/White_Rice_Upma_Rava.png?v=1757090112"
+ },
+ {
+  "name": "Organic Mandya Whole Wheat Atta Flour Chakki Ground",
+  "brand": "Organic Mandya",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "ingredients": "Whole wheat. No maida, no additives. Contains gluten (wheat)",
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Wheat_Flour_1kg.png?v=1757090112"
+ },
+ {
+  "name": "Organic Tattva Organic Amaranth Flour",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-amaranth-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/lIFESTYLE_ce5f3f7e-795c-4df1-84ef-ae57bdd71ded.png?v=1776947627"
+ },
+ {
+  "name": "Organic Tattva Organic Bajra Flour",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-bajra-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1_4_cbd910f6-a9d8-4c62-92d0-75b2386bc160.jpg?v=1783942164"
+ },
+ {
+  "name": "Organic Tattva Organic Besan",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-besan",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1lifestyle_cf961bde-2f94-4412-a884-56faff0db3ea.png?v=1776676425"
+ },
+ {
+  "name": "Organic Tattva Organic Buckwheat (Kuttu) Flour",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-buckwheat-kuttu-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1lifestyle_af3a9478-78d7-4d51-bfcb-fbad2da6777e.png?v=1776948786"
+ },
+ {
+  "name": "Organic Tattva Organic Chana Sattu",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-chana-sattu",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/Lifestyle_3c7f9395-5d82-4c3d-b6ad-b9632986758a.jpg?v=1779105582"
+ },
+ {
+  "name": "Organic Tattva Organic Jowar Flour",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-jowar-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/Lifestyle_db961f5f-4fd1-47bc-b57f-077b810e645b.jpg?v=1776682570"
+ },
+ {
+  "name": "Organic Tattva Organic Khapli Atta",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "1 Kg x 5"
+  ],
+  "sourceUrl": "https://organictattva.com/products/organic-khapli-atta-1-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/Khapli-Atta1.png?v=1792155502"
+ },
+ {
+  "name": "Organic Tattva Organic Maize Flour (Makka Atta)",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-maize-flour-makka-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1lifestyle_c763990a-f9b9-4fed-9ce2-da6125a02168.png?v=1777003085"
+ },
+ {
+  "name": "Organic Tattva Organic Multigrain Flour",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "5kg"
+  ],
+  "sourceUrl": "https://organictattva.com/products/organic-multigrain-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1lifestyle_fc71bc81-2ace-48b0-86a5-7165b54ab80c.png?v=1776683871"
+ },
+ {
+  "name": "Organic Tattva Organic Quinoa Flour",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-quinoa-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1lifestyle_8e5b62de-62e7-4ca2-84f3-ba7b7578bd78.png?v=1776859929"
+ },
+ {
+  "name": "Organic Tattva Organic Ragi Flour",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-ragi-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1lifestyle_1d21676d-c863-43d6-8d74-41ffeb00925e.png?v=1776680419"
+ },
+ {
+  "name": "Organic Tattva Organic Suji",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "sourceUrl": "https://organictattva.com/products/organic-suji",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/lIFESTYLR.jpg?v=1776669526"
+ },
+ {
+  "name": "Organic Tattva Organic Whole Wheat Flour (Chakki Atta)",
+  "brand": "Organic Tattva",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "5kg"
+  ],
+  "sourceUrl": "https://organictattva.com/products/organic-whole-wheat-flour-chakki-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/Lifestyle.jpg?v=1776755124"
+ },
+ {
+  "name": "Parle-G Premium Chakki Atta",
+  "brand": "Parle",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "sourceUrl": "https://www.parleproducts.com/brands/atta-parle-g/43",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/cki-atta-premium.webp"
+ },
+ {
+  "name": "Parle-G Select Chakki Atta",
+  "brand": "Parle",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "sourceUrl": "https://www.parleproducts.com/brands/atta-parle-g/43",
+  "imageUrl": "https://www.parleproducts.com/Uploads/prdsmallimage/cki-atta-select.webp"
+ },
+ {
+  "name": "Patanjali Bajra Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Bajra",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/bajra-atta/4457",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1750244993bajraatta500g1.webp"
+ },
+ {
+  "name": "Patanjali Besan",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Chana Daal",
+  "claims": [
+   "Besan is traditionally used in various Indian cuisines"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-besan/793",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1739534018Besan500g-1.webp"
+ },
+ {
+  "name": "Patanjali Chana Sattu",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Roasted Bengal Gram",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-chana-sattu/3841",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/16923542201.png"
+ },
+ {
+  "name": "Patanjali Diabetic Care Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Barley flour (7%), Gram flour (7%), Green gram flour (7%), Moth bean flour (7%), Lentil flour (7%), Pea flour (7%), Sorghum flour (7%), Kidney bean flour (7%), Finger millet flour (7%), Horse gram flour (7%), Pigeon pea flour (7%), preal millet flour (7%), Oats flour (7%), Wheat flour atta (7%), Cluster bean flour (2%)",
+  "claims": [
+   "चुनिंदा स्त्रोतों से प्राप्त उत्तम श्रेणी का गेहूँ",
+   "विनिर्माण प्रक्रिया में स्वच्छता का विशेष ध्यान",
+   "कुदरती गुणों को सुरक्षित रखने के लिये उत्तम पैकिंग",
+   "स्वादिष्ट एंव पौष्टिक रोटियां"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-diabetic-care-atta/1104",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1748577201diabeticcareatta1kg1.webp"
+ },
+ {
+  "name": "Patanjali Extra Fibre Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Whole wheat 85% , Wheat bran 10%, Oat flour 5%.",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/extra-fibre-atta/1823",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1696418671ExtraFibreAtta1Kg1.png"
+ },
+ {
+  "name": "Patanjali Gluten Free Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Jawar, Maize, Bengal gram, Ragi, Bajra, Oats",
+  "claims": [
+   "High in Iron & phosphorus"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-gluten-free-atta/3562",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690017777GlutenFreeAtta-1kg1.png"
+ },
+ {
+  "name": "Patanjali Jau Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Barley (Jau) Flour",
+  "claims": [
+   "High in vitamin B1, Phosphorus & Dietary Fibre. Source of vitamin B3"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-jau-atta/3456",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1733915782JauAtta-500g1.png"
+ },
+ {
+  "name": "Patanjali Jawar Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Sorghum Flour",
+  "claims": [
+   "High in dietary fibre & phosphorus"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-jawar-atta/3457",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690021051jawaratta1kg1.png"
+ },
+ {
+  "name": "Patanjali Kodo Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Kodo millet- Kodo (Paspalum scorbicalatum)",
+  "claims": [
+   "Made from high-quality Kodo millet grains",
+   "Naturally rich in dietary fibre",
+   "Gluten free"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-kodo-atta/7129",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1776227644ka1.webp"
+ },
+ {
+  "name": "Patanjali Kuttu Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Kuttu Atta (Buckwheat flour)",
+  "claims": [
+   "High in phosphorus, vitamin B1. Rich in Dietary fibre"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-kuttu-atta/3459",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1756720725kuttuatta1.webp"
+ },
+ {
+  "name": "Patanjali Makka Atta (Maize Atta)",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Maize Flour",
+  "claims": [
+   "High in magnesium, phosphorous, vitamins (B1, B2, B3, B6). Source of Iron & Zinc",
+   "Naturally gluten free",
+   "Rich in dietary fibre"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-makka-atta-maize-atta/3310",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690179166maizeattta1kg1.png"
+ },
+ {
+  "name": "Patanjali Methi Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Gram (39%.2%), Barley (39.2%), Whole wheat (19.6%), Methi Seed (2%)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-methi-atta/1276",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1788154192ma1.webp"
+ },
+ {
+  "name": "Patanjali Missi Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Whole wheat Flour ( 70 % ), Gram flour ( 29%), Dried fenugreek leaves (1%)",
+  "claims": [
+   "Rich in protein",
+   "Source of Zinc & phosphorus",
+   "High in magnesium & dietary fibre",
+   "High in vitamin B9"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-missi-atta/1275",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1742022860MissiAtta-1kg-1.webp"
+ },
+ {
+  "name": "Patanjali Navratna Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "2 kg"
+  ],
+  "ingredients": "Wheat (50.4%), Barley (9.52%), Amaranth (9.52%), Water Caltrop (9.52%), Gram (4.76%), Sorghum (4.76%), Soybean (4.76%), Maize (4.76%), Pearl Millet (2%)",
+  "claims": [
+   "Make wholesome chapatis, rotis or phulkas (traditional Indian bread), pooris, paranthas, biscuits and halwas"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-navratna-atta/1105",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690269024NavratnaAtta-2kg1.png"
+ },
+ {
+  "name": "Patanjali Ragi Atta (Madwa Atta)",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Ragi flour",
+  "claims": [
+   "High in Calcium, Iron & Phosphorus",
+   "Rich in Dietary fibre",
+   "Naturally Gluten free"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-ragi-atta-madwa-atta/3317",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690179094ragiatta1kg1.png"
+ },
+ {
+  "name": "Patanjali Ramdana Atta (Rajgira Atta)",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "400 g"
+  ],
+  "ingredients": "Rajgira",
+  "claims": [
+   "Gluten free Rich in protein"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/ramdana-atta-rajgira-atta/6761",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1738836066rajgiraatta1.webp"
+ },
+ {
+  "name": "Patanjali Sharbati Whole Wheat Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "5 kg"
+  ],
+  "ingredients": "Sharbati Whole Wheat",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-sharbati-whole-wheat-atta/2800",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1692354083SharbatiAtta5kg1.png"
+ },
+ {
+  "name": "Patanjali Singhada Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Singhada (Trapa bispinosa Roxb.)",
+  "claims": [
+   "High in phosphorus & vit B1. Source of vit B9",
+   "Very low in sodium"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-singhada-atta/3458",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690020983Singharaatta-500g1.png"
+ },
+ {
+  "name": "Patanjali Sooji",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "ingredients": "Whole Wheat",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/patanjali-sooji/1031",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1735555346sooji500g1.png"
+ },
+ {
+  "name": "Patanjali Traditional Whole Wheat Atta",
+  "brand": "Patanjali",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "5 kg"
+  ],
+  "ingredients": "Wheat",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-food-products/flours/traditional-whole-wheat-atta/3873",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/17675921061.webp"
+ },
+ {
+  "name": "Pillsbury Chakki Fresh Atta",
+  "brand": "Pillsbury",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat Atta",
+  "ingredients": "100% whole wheat, 0% maida",
+  "claims": [
+   "Superior Quality atta made from the finest wheat locally sourced from India’s finest wheat fields for long-lasting soft rotis.",
+   "Does not contain maida.",
+   "Rich in dietary fibres essential for digestion.",
+   "Aids in maintaining overall health and vitality.",
+   "Made using the traditional chakki grinding method.",
+   "Retains the goodness of whole wheat, adding softness to the rotis."
+  ],
+  "sourceUrl": "https://www.pillsbury.in/products/chakki-fresh-atta/",
+  "imageUrl": "https://www.pillsbury.in/wp-content/uploads/2021/08/Chakki-Fresh-Atta-.jpg"
+ },
+ {
+  "name": "Pillsbury Multigrain Atta",
+  "brand": "Pillsbury",
+  "category": "Atta & Flours",
+  "subCategory": "Multigrain Atta",
+  "ingredients": "Wheat: 90%, Multigrains: 10% (Soy, Maize, Barley, Ragi {Nachni}, Oats, Channa Dal)",
+  "claims": [
+   "A blended atta of 7 natural grains like wheat, soy, maize, barley, ragi, oats, and chana dal.",
+   "Nutrition Powerhouse - Multigrain fibre is needed for better metabolism and great overall health.",
+   "There is no compromise in taste as the rotis made from Pillsbury Multigrain atta are super soft and tastes yummy!",
+   "Fibre Rich - Pillsbury™ Multigrain atta is rich in dietary fibre, which improves digestion and is ideal for a healthy digestive system.",
+   "This multigrain flour is rich in proteins, vitamins, minerals and fibre which ensures a fit, active and healthy life."
+  ],
+  "sourceUrl": "https://www.pillsbury.in/products/muligrain-atta/",
+  "imageUrl": "https://www.pillsbury.in/wp-content/uploads/2021/09/Multi-Grain-Atta.jpg"
+ },
+ {
+  "name": "Pillsbury Organic Atta",
+  "brand": "Pillsbury",
+  "category": "Atta & Flours",
+  "subCategory": "Organic Atta",
+  "ingredients": "Organic Wheat",
+  "claims": [
+   "Made from 100% organic wheat. No synthetic pesticides used during organic farming.",
+   "Pillsbury™ Organic Atta is made using Organic wheat, selected from India’s finest wheat fields with nature-friendly farming methods that guarantee the best product.",
+   "There is no chemical interference, and the wheat crops are free from pesticides and fertilizers, ensuring a safe product.",
+   "The traditional chakki grinding method is used to achieve optimum coarseness in the Atta providing maximum health benefits."
+  ],
+  "sourceUrl": "https://www.pillsbury.in/products/organic-atta/",
+  "imageUrl": "https://www.pillsbury.in/wp-content/uploads/2021/09/Organic-Atta.jpg"
+ },
+ {
+  "name": "Pillsbury Roasted Rava",
+  "brand": "Pillsbury",
+  "category": "Atta & Flours",
+  "subCategory": "Sooji / Rava",
+  "ingredients": "Wheat",
+  "claims": [
+   "Premium quality Roasted Rava made from the best wheat grown without the use of pesticides.",
+   "Rich in dietary fibre and iron, low in fat; an ideal, satisfying and healthy meal.",
+   "Ideal for making delicious dishes like idli, dosa, kesari, halwa etc.",
+   "No preservatives or chemicals; always fresh and flavoursome."
+  ],
+  "sourceUrl": "https://www.pillsbury.in/products/roasted-rava/",
+  "imageUrl": "https://www.pillsbury.in/wp-content/uploads/2021/09/Rava_LS-1-1-1.jpg"
+ },
+ {
+  "name": "Pro Nature Atta (Whole Wheat)",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1KG",
+   "5KG"
+  ],
+  "claims": [
+   "Made from organically grown whole wheat grains.",
+   "Stone-ground to preserve the natural character of the grain.",
+   "Retains the wheat’s natural bran and germ.",
+   "Free from synthetic pesticides and chemical fertilisers.",
+   "Suitable for everyday Indian cooking.",
+   "Ideal for rotis, parathas, theplas, and traditional Indian breads."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/whole-wheat-flour/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/04/Whole-Wheat-Flour-1kg_0000_Front-scaled.jpg"
+ },
+ {
+  "name": "Pro Nature Bajra Flour",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500GM"
+  ],
+  "claims": [
+   "Made from organically grown pearl millet, stone-ground for authentic texture.",
+   "Characteristic earthy, robust flavour.",
+   "Naturally gluten-free.",
+   "Free from synthetic pesticides and chemical fertilisers.",
+   "A traditional staple in North and West Indian kitchens.",
+   "Suitable for rotis, bhakri, and traditional Indian preparations."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/bajra-flour-500g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/04/PN_Mockup_Bajra-Flour-500g_Front_20260724-copy-scaled.jpg"
+ },
+ {
+  "name": "Pro Nature Barley Flour",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500G"
+  ],
+  "claims": [
+   "Made from organically grown barley.",
+   "Mild, earthy flavour.",
+   "Finely milled for convenient use.",
+   "Suitable for rotis, breads, pancakes and other preparations.",
+   "No preservatives, artificial colours or artificial flavourings.",
+   "No GMO used in production."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/barley-flour-500g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/barley-flour-500g-front.jpg"
+ },
+ {
+  "name": "Pro Nature Besan (Gram Flour)",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250GM",
+   "500GM"
+  ],
+  "claims": [
+   "Made from organically grown chana dal, finely milled for a smooth texture.",
+   "Free from synthetic pesticides and chemical fertilisers.",
+   "Suitable for a wide range of savoury and sweet preparations.",
+   "An everyday kitchen staple across Indian regional cuisines.",
+   "Versatile across snacks, main course, and festive sweets."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/besan-gram-flour/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2024/03/PN_Mockup_Besan_500gms_20260625.jpg"
+ },
+ {
+  "name": "Pro Nature Channa Sattu",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250GM",
+   "500GM"
+  ],
+  "claims": [
+   "Made from organically grown kala chana, slow-roasted and finely ground.",
+   "Distinctive roasted, earthy flavour.",
+   "Minimally processed to retain its natural character.",
+   "Free from synthetic pesticides and chemical fertilisers.",
+   "Versatile across both sweet and savoury preparations."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/channa-sattu/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/04/PN_Mockup_Channa-Sattu-Flour-500g_front_20260729-scaled.jpg"
+ },
+ {
+  "name": "Pro Nature Channa Sattu (Jeera Yukt)",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250G"
+  ],
+  "claims": [
+   "Made from organically grown roasted chana.",
+   "Blended with jeera for a savoury flavour.",
+   "Characteristic roasted taste with mild cumin notes.",
+   "Convenient mix for preparing a savoury beverage.",
+   "No preservatives, artificial colours or artificial flavourings."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/channa-sattu-jeera-yukt-250g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/channa-sattu-jeera-yukt-250g-front.jpg"
+ },
+ {
+  "name": "Pro Nature Chiroti Rava",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500G"
+  ],
+  "claims": [
+   "Made from organically grown wheat.",
+   "Fine, delicate texture.",
+   "Suitable for traditional sweet and savoury preparations.",
+   "Versatile for chiroti, rava dosa, upma and sweets.",
+   "Cooks faster than coarser rava."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/chiroti-rava-500g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/chiroti-rava-500g-front.jpg"
+ },
+ {
+  "name": "Pro Nature Idly Rava",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1KG"
+  ],
+  "claims": [
+   "Made from organically grown rice.",
+   "Fine, grainy texture suitable for idli preparation.",
+   "Convenient for making traditional South Indian idlis.",
+   "Easy to combine with urad dal for idli batter.",
+   "Suitable for everyday breakfast preparation."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/idly-rava-1kg/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/idly-rava-1kg-front.jpg"
+ },
+ {
+  "name": "Pro Nature Jowar Flour",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500GM"
+  ],
+  "claims": [
+   "Made from organically grown sorghum, stone-ground for authentic texture.",
+   "Mild, slightly sweet flavour suitable for everyday cooking.",
+   "Naturally gluten-free.",
+   "Free from synthetic pesticides and chemical fertilisers.",
+   "A traditional staple in Maharashtrian and Karnataka kitchens.",
+   "Versatile across savoury and sweet preparations."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/jowar-flour-500g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/04/PN_Mockup_Jowar-Flour-500g_Front_20260710-copy-scaled.jpg"
+ },
+ {
+  "name": "Pro Nature Khapli Wheat Atta",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1KG"
+  ],
+  "claims": [
+   "Made from organically grown Khapli wheat.",
+   "Traditional wheat variety with an earthy flavour.",
+   "Finely milled and suitable for everyday cooking.",
+   "Versatile for rotis, parathas, puris and other preparations.",
+   "No preservatives, artificial colours or artificial flavourings.",
+   "No GMO used in production."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/khapli-wheat-atta-1kg/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/khapli-wheat-atta-1kg-front.jpg"
+ },
+ {
+  "name": "Pro Nature Kuttu Atta (Buck Wheat Flour)",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500G"
+  ],
+  "claims": [
+   "Made from buckwheat.",
+   "Naturally gluten-free.",
+   "Mild, earthy flavour with a smooth texture.",
+   "Suitable for traditional fasting preparations.",
+   "Versatile for rotis, puris, cheelas and pakoras.",
+   "No preservatives, artificial colours or artificial flavourings."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/kuttu-atta-buck-wheat-flour-500g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/kuttu-atta-buck-wheat-flour-500g-front.jpg"
+ },
+ {
+  "name": "Pro Nature Ragi Flour",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500GM"
+  ],
+  "claims": [
+   "Made from organically grown finger millet.",
+   "Characteristic earthy flavour rooted in South Indian culinary tradition.",
+   "Free from synthetic pesticides and chemical fertilisers.",
+   "Suitable for everyday meals and traditional South Indian preparations.",
+   "Versatile across savoury and sweet recipes."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/ragi-flour/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/04/PN_Mockup_ragi-Flour-500g_front_20260710-copy-scaled.jpg"
+ },
+ {
+  "name": "Pro Nature Rice Flour",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500GM"
+  ],
+  "claims": [
+   "Made from organically grown rice, finely milled for a smooth texture.",
+   "Free from synthetic pesticides and chemical fertilisers.",
+   "Suitable for everyday and festive preparations.",
+   "Ideal for South Indian and traditional Indian recipes.",
+   "Versatile flour for both savoury and sweet preparations."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/rice-flour-500g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/04/PN_Mockup_Rice-Flour-500g_front_20260710-copy-scaled.jpg"
+ },
+ {
+  "name": "Pro Nature Sooji / Rava (Whole Wheat)",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500G"
+  ],
+  "claims": [
+   "Made from organically grown whole wheat.",
+   "Fine, slightly grainy texture.",
+   "Versatile for both sweet and savoury preparations.",
+   "Suitable for upma, halwa, kesari and pancakes.",
+   "Convenient for everyday cooking."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/sooji-rava-whole-wheat-500g/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/sooji-rava-whole-wheat-500g-front.jpg"
+ },
+ {
+  "name": "Pro Nature Sooji/Rava (Regular)",
+  "brand": "Pro Nature",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500G",
+   "1KG"
+  ],
+  "claims": [
+   "Made from organically grown wheat.",
+   "Fine, slightly grainy texture.",
+   "Mild flavour that works well in sweet and savoury recipes.",
+   "Suitable for upma, rava idli, halwa and kesari.",
+   "Available in 500g and 1kg packs."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/sooji-rava-regular/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/10/sooji-rava-regular-front.jpg"
+ },
+ {
+  "name": "Pure & Sure Organic Besan Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-besan-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Besan_Flour.jpg?v=1769180165"
+ },
+ {
+  "name": "Pure & Sure Organic Coconut Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "350 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-coconut-flour-350gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Coconut_flour_lifestyle.jpg?v=1773663130"
+ },
+ {
+  "name": "Pure & Sure Organic Green Banana Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-green-banana-flour-500gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Lifestyle_27.jpg?v=1769847244"
+ },
+ {
+  "name": "Pure & Sure Organic Jowar Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-jowar-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Jowar_lifestyle.jpg?v=1769180419"
+ },
+ {
+  "name": "Pure & Sure Organic Khapli Wheat Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/khapli-wheat-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Lifestyle_ab2726e2-39ed-4507-b12a-62edec74e3a1.jpg?v=1773493714"
+ },
+ {
+  "name": "Pure & Sure Organic Kuttu Atta (Buckwheat Flour)",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-rajgira-flour-500gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Lifestyle_16_856206e9-1813-421e-af48-6d58382bf350.jpg?v=1791793474"
+ },
+ {
+  "name": "Pure & Sure Organic Multigrain Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-multigrain-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Multigrain_lifestyle.jpg?v=1776420998"
+ },
+ {
+  "name": "Pure & Sure Organic Ragi Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Organic",
+   "Millet based"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-ragi-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Ragi_Lifestyle.jpg?v=1769179798"
+ },
+ {
+  "name": "Pure & Sure Organic Rajgira Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-rajgira-flour-500gms-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Lifestyle_17_13e69c57-8bc4-4839-b43b-39dd14c1afa2.jpg?v=1791798274"
+ },
+ {
+  "name": "Pure & Sure Organic Rava",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-rava-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Rava_lifestyle.jpg?v=1769178694"
+ },
+ {
+  "name": "Pure & Sure Organic Raw Jackfruit Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic",
+   "Raw"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-raw-jackfruit-flour-500gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Jackfruit_Flour_lifestyle.jpg?v=1773663350"
+ },
+ {
+  "name": "Pure & Sure Organic Rice Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-rice-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Rice_Lifestyle.jpg?v=1769180665"
+ },
+ {
+  "name": "Pure & Sure Organic Singhara Atta (Water Chestnut Flour)",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-water-chestnut-flour-singara-500gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Lifestyle_18_5964d653-d745-45e1-a16c-4e89ffeadf2e.jpg?v=1791798720"
+ },
+ {
+  "name": "Pure & Sure Organic Soya Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-soya-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Soya_lifestyle.jpg?v=1773663648"
+ },
+ {
+  "name": "Pure & Sure Organic Sprouted Ragi Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-sprouted-ragi-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/7_94ad3508-66c8-4621-a5dc-3ffa8e5066a8.png?v=1788522234"
+ },
+ {
+  "name": "Pure & Sure Organic Sweet Potato Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-sweet-potato-flour-500gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Sweet_lifestyle.jpg?v=1773663731"
+ },
+ {
+  "name": "Pure & Sure Organic Wheat Flour",
+  "brand": "Pure & Sure",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-wheat-flour-5kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/wheat_flour_lifestyle.jpg?v=1773493297"
+ },
+ {
+  "name": "Sakthi Masala Bengal Gram Flour",
+  "brand": "Sakthi Masala",
+  "category": "Atta & Flours",
+  "subCategory": "Besan",
+  "sourceUrl": "https://www.sakthimasala.com/sakthimasala_products_ethnic_range.php",
+  "imageUrl": "https://www.sakthimasala.com/assets/images/products/ethnic_range/sakthi-masala-bengal-gram-flour.png"
+ },
+ {
+  "name": "Sakthi Masala Ragi Flour",
+  "brand": "Sakthi Masala",
+  "category": "Atta & Flours",
+  "subCategory": "Ragi Flour",
+  "sourceUrl": "https://www.sakthimasala.com/sakthimasala_products_ethnic_range.php",
+  "imageUrl": "https://www.sakthimasala.com/assets/images/products/ethnic_range/sakthi-masala-ragi-flour.png"
+ },
+ {
+  "name": "Sri Sri Tattva Sona Moti Emmer Wheat Flour",
+  "brand": "Sri Sri Tattva",
+  "category": "Atta & Flours",
+  "subCategory": "Emmer Wheat",
+  "packSizes": [
+   "2 kg"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/sona-moti-emmer-wheat-flour-2kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/products/sonamoti_984f24c9-9c82-417c-ae83-b9b1a1a6490b.jpg?v=1663913765"
+ },
+ {
+  "name": "Sri Sri Tattva Whole Wheat Atta",
+  "brand": "Sri Sri Tattva",
+  "category": "Atta & Flours",
+  "subCategory": "Whole Wheat",
+  "packSizes": [
+   "1 kg",
+   "5 kg"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/whole-wheat-atta-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/products/wheat-atta1kg-srisritattva_a6c3dee2-4dba-4f1a-8e2e-f8cb1485d3ea.jpg?v=1614403658"
+ },
+ {
+  "name": "Suhana Chakali Bhajani Pith/Peeth",
+  "brand": "Suhana",
+  "category": "Atta & Flours",
+  "subCategory": "Bhajani (roasted multigrain flour)",
+  "sourceUrl": "https://suhana.com/products/suhana-chakali-bhajni-peeth-500g-pouch",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0851/0010/1946/files/1.png?v=1707834153"
+ },
+ {
+  "name": "Suhana Upwas Bhajani",
+  "brand": "Suhana",
+  "category": "Atta & Flours",
+  "subCategory": "Bhajani (roasted multigrain flour)",
+  "sourceUrl": "https://suhana.com/products/suhana-upwas-bhajani-peeth-atta-fasting-flour-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0851/0010/1946/files/Upwas-Bhajani.png?v=1707834377"
+ },
+ {
+  "name": "Tata Sampann Besan",
+  "brand": "Tata Sampann",
+  "category": "Atta & Flours",
+  "subCategory": "Besan",
+  "packSizes": [
+   "200 g",
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Made from Unpolished Chana Dal",
+   "5-Step Purity Process"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-sampann-besan",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/61j0zYyPbuS._SL1000-fococlipping-HD_8dfcc5fe-a957-43cf-8c25-c4a41cbf2047.png?v=1748858411"
+ },
+ {
+  "name": "Tata Sampann Easy Cook Ragi Atta",
+  "brand": "Tata Sampann",
+  "category": "Atta & Flours",
+  "subCategory": "Ragi Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Rich in Fibre & Calcium",
+   "Crack-Free Soft Rotis",
+   "No Preservative",
+   "Millet Flour"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-sampann-ragi-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/TS_Millet_Simulation_FOP-removebg-preview.png?v=1748858410"
+ },
+ {
+  "name": "Tata Sampann Gargara Besan",
+  "brand": "Tata Sampann",
+  "category": "Atta & Flours",
+  "subCategory": "Besan",
+  "claims": [
+   "Made from 100% unpolished chana dal"
+  ],
+  "sourceUrl": "https://www.tataconsumer.com/brands/foods/tata-sampann",
+  "imageUrl": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/Besan-Gargara.png"
+ },
+ {
+  "name": "Tata Sampann Shahi Besan Plus",
+  "brand": "Tata Sampann",
+  "category": "Atta & Flours",
+  "subCategory": "Besan",
+  "claims": [
+   "100% chana dal besan"
+  ],
+  "sourceUrl": "https://www.tataconsumer.com/brands/foods/tata-sampann",
+  "imageUrl": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/TS%20Shahi%20Besan%20Plus.png"
+ },
+ {
+  "name": "Tata Simply Better High Protein Sprouted Moong Flour",
+  "brand": "Tata Simply Better",
+  "category": "Atta & Flours",
+  "subCategory": "Sprouted Flour",
+  "packSizes": [
+   "11 g",
+   "200 g"
+  ],
+  "claims": [
+   "11g Protein in 2 Chillas"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-simply-better-sprouted-moong-flour-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/1_2_e6e1e451-1af1-4762-8755-d1450d64ba6e.jpg?v=1788932060"
+ },
+ {
+  "name": "Tata Simply Better Khapli Wheat Flour",
+  "brand": "Tata Simply Better",
+  "category": "Atta & Flours",
+  "subCategory": "Khapli Atta",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-simply-better-khapli-wheat-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/1_87cbff3f-fd17-463e-8e93-b75dc212be7a.jpg?v=1789637623"
+ },
+ {
+  "name": "Tata Simply Better Sprouted Bajra Flour",
+  "brand": "Tata Simply Better",
+  "category": "Atta & Flours",
+  "subCategory": "Sprouted Flour",
+  "packSizes": [
+   "8 g",
+   "100 g",
+   "500 g"
+  ],
+  "claims": [
+   "8g Fibre per 100g"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-simply-better-sprouted-bajra-flour-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/FOP_1.jpg?v=1783408474"
+ },
+ {
+  "name": "Tata Simply Better Sprouted Jowar Flour",
+  "brand": "Tata Simply Better",
+  "category": "Atta & Flours",
+  "subCategory": "Sprouted Flour",
+  "packSizes": [
+   "8 g",
+   "100 g",
+   "500 g"
+  ],
+  "claims": [
+   "8g Fibre per 100g"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-simply-better-sprouted-jowar-flour-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/1_1_8fc7251c-0aa5-40a7-8d33-5fcf25bf6ab9.jpg?v=1788931862"
+ },
+ {
+  "name": "Tata Simply Better Sprouted Ragi Flour",
+  "brand": "Tata Simply Better",
+  "category": "Atta & Flours",
+  "subCategory": "Sprouted Flour",
+  "packSizes": [
+   "10 g",
+   "500 g"
+  ],
+  "claims": [
+   "10g Fibre in 3 Rotis"
+  ],
+  "sourceUrl": "https://www.tatanutrikorner.com/products/tata-simply-better-sprouted-ragi-flour-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/4552/6694/files/1_3_e574b7c4-61a3-4237-b84d-a7a7292d3da3.jpg?v=1788932662"
+ },
+ {
+  "name": "True Elements Bajra Atta (Pearl Millet Flour)",
+  "brand": "True Elements",
+  "category": "Atta & Flours",
+  "subCategory": "Millet Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "High fibre",
+   "Gluten free"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0D4ZDZJ4C",
+  "imageUrl": "https://m.media-amazon.com/images/I/71gEGi5CiKL._AC_UL320_.jpg"
+ },
+ {
+  "name": "True Elements Jowar Atta (Sorghum Flour)",
+  "brand": "True Elements",
+  "category": "Atta & Flours",
+  "subCategory": "Millet Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0BNHQT5YP",
+  "imageUrl": "https://m.media-amazon.com/images/I/61LdOtl+3PL._AC_UL320_.jpg"
+ },
+ {
+  "name": "True Elements Quinoa Flour",
+  "brand": "True Elements",
+  "category": "Atta & Flours",
+  "subCategory": "Quinoa Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Gluten free",
+   "Rich in dietary fibre",
+   "Protein rich"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0BNN1LY37",
+  "imageUrl": "https://m.media-amazon.com/images/I/61JscEwo-eL._AC_UL320_.jpg"
+ },
+ {
+  "name": "True Elements Sattu Atta (Chana Sattu Flour)",
+  "brand": "True Elements",
+  "category": "Atta & Flours",
+  "subCategory": "Sattu",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "High in protein and fibre",
+   "Gluten free"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0D4ZBX388",
+  "imageUrl": "https://m.media-amazon.com/images/I/71lc5sjbfTL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Two Brothers Kuttu Atta",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/two-brothers-kuttu-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/KuttuAttaIngredients.jpg?v=1789469939"
+ },
+ {
+  "name": "Two Brothers Organic Farms Bajra Atta",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/bajra-atta-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Bajra_atta_Ingredient.jpg?v=1785254912"
+ },
+ {
+  "name": "Two Brothers Organic Farms Besan Flour (Gram Flour)",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/besan-flour-gram-flour-stoneground",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/BesanFlourIngredients.jpg?v=1785255132"
+ },
+ {
+  "name": "Two Brothers Organic Farms High Protein Khapli Atta",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "10 kg",
+   "5 kg",
+   "2 kg",
+   "1 kg"
+  ],
+  "claims": [
+   "High protein",
+   "Raw"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/protein-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/High_Protein_atta_listing_images-01.jpg?v=1785234780"
+ },
+ {
+  "name": "Two Brothers Organic Farms Jowar (Sorghum) Atta, Desi Dagdi Stoneground",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "4 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/jowar-sorghum-atta-desi-dagdi-stoneground-2kg-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Jowar_Atta_Ingredients_2kg.jpg?v=1785248088"
+ },
+ {
+  "name": "Two Brothers Organic Farms Khapli Multigrain Atta",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "10 kg",
+   "5 kg",
+   "2 kg"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/khapli-multigrain-atta-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Khapli_Multigrain_Atta_Ingredient_5kg.jpg?v=1785246161"
+ },
+ {
+  "name": "Two Brothers Organic Farms Khapli Wheat Atta (Emmer Wheat Flour)",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "10 kg",
+   "5 kg",
+   "2 kg"
+  ],
+  "claims": [
+   "Raw"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/khapli-emmer-long-wheat-atta-stoneground-2kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Khapli_Atta_Ingredients_2kg.jpg?v=1792668941"
+ },
+ {
+  "name": "Two Brothers Organic Farms Sattu Atta, Stoneground",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/amorearth-stone-ground-sattu-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/SattuAtta1kgIngredients.jpg?v=1785247195"
+ },
+ {
+  "name": "Two Brothers Organic Farms Sprouted Ragi Flour - Nachni Satva",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/sprouted-ragi-malt-nachni-satva",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Ragi_Atta_Ingredients_500g.jpg?v=1785249627"
+ },
+ {
+  "name": "Two Brothers Organic Farms Sprouted Rajgira Atta (Sprouted Amaranth Flour)",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/rajgira-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Rajgira_Atta_Ingredient_500g_TBIF_DOM.jpg?v=1785254569"
+ },
+ {
+  "name": "Two Brothers Singhara Atta",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/two-brothers-singhara-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/SingharaAttaIngredient.jpg?v=1789471488"
+ },
+ {
+  "name": "Two Brothers Unsprouted Rajgira Atta",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "native-variety amaranth, kept whole and unaltered, so it holds onto its natural grain structure and earthy sweetness. It's also a source of protein and rich in dietary fiber, helping with longer fullness and energy during long fasting hours",
+  "sourceUrl": "https://twobrothersindiashop.com/products/two-brothers-unsprouted-rajgira-atta",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/UnsproutedRajgiraAttaIngredient.jpg?v=1789470807"
+ },
+ {
+  "name": "Urban Platter All Purpose Gluten-free Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-all-purpose-gluten-free-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13688_01_-AllPurposeGluten-FreeFlour1kg.jpg?v=1786101599"
+ },
+ {
+  "name": "Urban Platter Bajra Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Pearl Millet Flour",
+   "Ancient Supergrain",
+   "Good Source of Iron",
+   "Fibre and Protein"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/bajra-pearl-millet-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13704_01_-BajraFlour500g.jpg?v=1746792787"
+ },
+ {
+  "name": "Urban Platter Barley Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Jau Aata",
+   "High in Fibre",
+   "Nutrient-Rich Pantry Staple"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-barley-flour-500g-jau-aata-high-in-fibre-nutrient-rich-pantry-staple-reimagined",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13702_01_-BarleyFlour500g_1458947d-ef83-4a6b-a07f-e643c3f4ce94.jpg?v=1747830489"
+ },
+ {
+  "name": "Urban Platter Besan",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Besan",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Split Bengal Gram or Gram Flour",
+   "Good Source of Fibre and Protein",
+   "Gluten- free",
+   "Pantry Essential"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-besan-500g-split-bengal-gram-or-gram-flour-good-source-of-fibre-and-protein-gluten-free-pantry-essential",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13706_01_-GramFlour500g_a1f58db8-06e3-4a19-afc3-31a07c2ad8a1.jpg?v=1762582269"
+ },
+ {
+  "name": "Urban Platter Brown Rice Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten-free",
+   "Good Source of Fiber and Protein"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-brown-rice-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13700_01_-BrownRiceFlour500g_f12d9ea6-cca4-4e24-b6d0-9834396515b8.jpg?v=1782389196"
+ },
+ {
+  "name": "Urban Platter Cashew Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "200 g",
+   "500 g"
+  ],
+  "claims": [
+   "Finely Ground",
+   "Cashew Powder",
+   "Gravies",
+   "Additive Free"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-cashew-flour-500g-finely-ground-cashew-powder-ideal-for-baking-gravies-additive-free",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13464_01_-CashewFlour500g.jpg?v=1738232200"
+ },
+ {
+  "name": "Urban Platter Chana Sattu Powder",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "claims": [
+   "Traditional Roasted Gram Flour",
+   "Rich in Protein",
+   "Gluten-free"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-chana-sattu-powder-500g-traditional-roasted-gram-flour-rich-in-protein-perfect-for-sattu-drink-gluten-free",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13814_01_-ChanaSattu500g.jpg?v=1758720071"
+ },
+ {
+  "name": "Urban Platter Coconut Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "1 kg",
+   "400 g"
+  ],
+  "claims": [
+   "Made with Coconuts from Tamil Nadu",
+   "Naturally Gluten-free",
+   "Fiber-rich",
+   "Paleo friendly",
+   "making cookies"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-coconut-flour-400g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/11486-01-Professional-Coconut-Flour-400g.jpg?v=1749536606"
+ },
+ {
+  "name": "Urban Platter Fine Almond Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g",
+   "1 kg",
+   "200 g"
+  ],
+  "claims": [
+   "Naturally Gluten-free",
+   "Blanched & Finely Milled",
+   "Low-Carb"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-fine-california-almond-flour-500g-keto-friendly-naturally-protein-rich-blanched-almond-fine-powder",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/11961_01_-CaliforniaFineAlmondFlour500g.jpg?v=1781854326"
+ },
+ {
+  "name": "Urban Platter Oats Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Gluten-free",
+   "Fibre-rich",
+   "Pancakes & Smoothies",
+   "Made from 100% Whole Oats"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-fine-oats-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13710_01_-OatFlour500g_2839c660-9450-43ce-b024-68473694fbbe.jpg?v=1777964953"
+ },
+ {
+  "name": "Urban Platter Pecan Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Imported from the USA"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-pecan-flour-200g-imported-from-the-usa-ideal-for-baking-desserts",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13944_01_-PecanFlour200g.jpg?v=1770878206"
+ },
+ {
+  "name": "Urban Platter Self Raising Gluten-free Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Ready Mix",
+   "Wheat Free",
+   "Muffins and Cakes"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-self-raising-gluten-free-flour-500g-ready-mix-wheat-free-for-pancakes-muffins-and-cakes",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13793_01_-SelfRaisingGluten-FreeFlour500g_79dd1ef9-37c4-4dae-9a15-c0e434a3679b.jpg?v=1779105991"
+ },
+ {
+  "name": "Urban Platter White Quinoa Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Naturally Gluten-free",
+   "High in Protein & Fibre"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-white-quinoa-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/13699_01_-QuinoaFlour500g.jpg?v=1746792562"
+ },
+ {
+  "name": "Urban Platter Whole Ground Flax Seed Flour",
+  "brand": "Urban Platter",
+  "category": "Atta & Flours",
+  "subCategory": "Flour",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Alsi Powder",
+   "Coarsely Ground",
+   "Excellent for Rotis and Baking"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/urban-platter-whole-ground-flax-seed-flour-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/11115-01-Whole-Ground-Flax-Seed-Flour-1kg.jpg?v=1742205275"
+ },
+ {
+  "name": "Vintage Farmers Barnyard Millet Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/barnyard-millet-flour-per-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/nirvapate-agro-pvt-ltd-powder-barnyard-millet-dosa-flour-500-g-12081269735491.jpg?v=1591521421"
+ },
+ {
+  "name": "Vintage Farmers Biyyam Chuppulu-Rice Flour Sesame Spirals",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250 g",
+   "500 g"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/biyyam-chuppulu",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_9974d4c0-f404-4592-a95c-cfb144c17211.jpg?v=1640588844"
+ },
+ {
+  "name": "Vintage Farmers Browntop Millets Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/1kg-browntop-millets-flour",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_97ab1097-74e0-4c70-87f0-632cc77ab1e9.jpg?v=1591496334"
+ },
+ {
+  "name": "Vintage Farmers Chakki Fresh Whole Wheat Atta",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "5 kgs",
+   "2 kgs"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/dhruvam-chakki-fresh-whole-wheat-atta-5-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/DhruvamChakkiFreshAtta_5kg.jpg?v=1676215717"
+ },
+ {
+  "name": "Vintage Farmers Chegodi-Rice Flour Sesame Dough Rings",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250 g",
+   "500 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/chegodi-rice-flour-sesame-dough-rings-250-grams-pack",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_2f004b15-879e-48c2-a0d2-4f6e060d3c06.jpg?v=1630944735"
+ },
+ {
+  "name": "Vintage Farmers Finger Millet-Ragi Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/finger-millet-flour-500-g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_5c93bbcb-0d6c-48e9-8d86-4928a3c7548a.jpg?v=1585135149"
+ },
+ {
+  "name": "Vintage Farmers Foxtail Millet Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/foxtail-millet-flour-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_faf582b5-e7f4-42a2-844b-ad941ac65561.jpg?v=1587147042"
+ },
+ {
+  "name": "Vintage Farmers Green Sorghum Flour-Jowar-Pacha Jonna Pindi",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/green-sorghum-flour-jowar-pacha-jonna-pindi",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_9bc31b7b-95e3-4214-b568-3a30b82aa711.jpg?v=1666793089"
+ },
+ {
+  "name": "Vintage Farmers Kodo Millet Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/kodo-millet-flourper-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_60d91910-3ab5-4651-9ebf-8d015c6849f4.jpg?v=1591521482"
+ },
+ {
+  "name": "Vintage Farmers Little Millet Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/little-millet-flour-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/nirvapate-agro-pvt-ltd-powder-little-millet-dosa-flour-500g-12105528311875.jpg?v=1587147763"
+ },
+ {
+  "name": "Vintage Farmers Millets Ravva Dosa Flour - Packs",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/millets-ravva-dosa-flour-1-kg-packs",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_13968db2-420a-4bdf-923e-0e842726ae8c.jpg?v=1601363008"
+ },
+ {
+  "name": "Vintage Farmers Mixed Millets Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/mixed-millets-flour-500-g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_d96c337c-c739-400a-83af-4853e636a400.jpg?v=1583506944"
+ },
+ {
+  "name": "Vintage Farmers Multi Millet Idli Rava - 9 Millet Breakfast Mix",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/multi-millet-idli-rava",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/files/27846806-4C47-41C7-912B-616D300FB20D.jpg?v=1788496240"
+ },
+ {
+  "name": "Vintage Farmers Nalla Biyyam Chuppulu-Black Rice Flour Sesame Spirals",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250 g",
+   "500 g"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/nalla-biyyam-chuppulu-black-rice-flour-sesame-spirals-250-grams",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_0913ea0e-695d-4728-ad02-a05480f33a28.jpg?v=1640503335"
+ },
+ {
+  "name": "Vintage Farmers Natural Bajra Flour-Gantelu-Pearl Millet Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/natural-bajra-flour-gantelu-pearl-millet-flour-1-kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_332d71ae-f15c-42b3-8495-6da5a7ecb85d.jpg?v=1615693692"
+ },
+ {
+  "name": "Vintage Farmers Natural Black Rice Flour",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "2 kgs",
+   "4 kgs"
+  ],
+  "claims": [
+   "Organic",
+   "Unpolished"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/black-rice-flour-organic-2-kg-pack",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_2743294b-b7dd-4129-8f1b-01cef4cba96c.heic?v=1679248550"
+ },
+ {
+  "name": "Vintage Farmers Proso Millet Flour-Varigelu Pindi",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "claims": [
+   "Millet based"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/proso-millet-flour-varigelu-pindi",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/files/image_fe3fb2ae-dd2a-444e-90a6-1120fbcddf0e.jpg?v=1690264987"
+ },
+ {
+  "name": "Vintage Farmers Ready Mix For Janthikalu-Basan-Rice Flour Mix",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/ready-mix-for-janthikalu-basan-rice-flour-mix-500-grams",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_fe4cd4b8-3020-4289-b00c-91aeab790af5.jpg?v=1606369465"
+ },
+ {
+  "name": "Vintage Farmers Sorghum Seeds Flour-Jowar-Jonna Pindi- Pack",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/sorghum-seeds-flour-jowar-jonna-pindi-2-kg-pack",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_34098639-ac3c-4812-9ded-790be52d97e5.jpg?v=1602535374"
+ },
+ {
+  "name": "Vintage Farmers Stone Grounded Curry Leaf Flour-Karvepaaku Podi",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "250 g",
+   "100 g",
+   "500 g",
+   "1 kg"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/stone-grounded-young-leafs-flour-chinta-chiguru-podi",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/files/image_0df1457e-6a4c-4d7c-8862-e10784bbcb9f.jpg?v=1687772379"
+ },
+ {
+  "name": "Vintage Farmers Varipindi-Washed-Dried-Semi Polished Samba Rice Flour-Natural",
+  "brand": "Vintage Farmers",
+  "category": "Atta & Flours",
+  "packSizes": [
+   "1 kg"
+  ],
+  "claims": [
+   "Unpolished"
+  ],
+  "sourceUrl": "https://gonefarmers.com/products/varipindi-washed-dried-semi-polished-samba-rice-flour-natural",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0251/6942/8589/products/image_53f2f0ed-d7c7-4c5a-8f70-c98ac6085eaf.jpg?v=1605338467"
+ }
+]

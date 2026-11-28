@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch --inspect server.js",
+    "seed:catalog": "node scripts/seed-catalog.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",

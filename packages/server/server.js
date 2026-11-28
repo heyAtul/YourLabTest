@@ -1,8 +1,15 @@
 import 'dotenv/config'
+import dns from 'node:dns';
 import express, { Router } from "express";
 import cors from 'cors';
 import { MongoClient, ServerApiVersion } from 'mongodb';
 import product from "./product/product.controller.js";
+
+// Some networks' DNS resolvers mangle the SRV lookup behind mongodb+srv:// URLs
+// ("querySrv EBADRESP"). Set MONGO_DNS_SERVERS (e.g. "8.8.8.8,1.1.1.1") to resolve via those servers.
+if (process.env.MONGO_DNS_SERVERS) {
+  dns.setServers(process.env.MONGO_DNS_SERVERS.split(',').map(s => s.trim()))
+}
 
 let db = null
 

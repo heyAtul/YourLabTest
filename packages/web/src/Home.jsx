@@ -17,60 +17,27 @@ import ShieldIcon from '@mui/icons-material/Shield'
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome'
 import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment'
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward'
-import FitnessCenterIcon from '@mui/icons-material/FitnessCenter'
-import BoltIcon from '@mui/icons-material/Bolt'
-import RestaurantIcon from '@mui/icons-material/Restaurant'
-import LocalPharmacyIcon from '@mui/icons-material/LocalPharmacy'
-import SpaIcon from '@mui/icons-material/Spa'
 import CategoryIcon from '@mui/icons-material/Category'
-
-// Category icon mapping
-const categoryIcons = {
-  'Whey Protein': FitnessCenterIcon,
-  'Pre-Workout': BoltIcon,
-  'Creatine': ScienceIcon,
-  'BCAA': RestaurantIcon,
-  'Multivitamins': LocalPharmacyIcon,
-  'Fish Oil': SpaIcon,
-}
-
-const categoryColors = {
-  'Whey Protein': { bg: '#fef3c7', color: '#d97706', border: '#fcd34d' },
-  'Pre-Workout': { bg: '#fce7f3', color: '#db2777', border: '#f9a8d4' },
-  'Creatine': { bg: '#dbeafe', color: '#2563eb', border: '#93c5fd' },
-  'BCAA': { bg: '#d1fae5', color: '#059669', border: '#6ee7b7' },
-  'Multivitamins': { bg: '#ede9fe', color: '#7c3aed', border: '#c4b5fd' },
-  'Fish Oil': { bg: '#ffedd5', color: '#ea580c', border: '#fdba74' },
-}
+import { getCategoryMeta, compareCategories } from './categories'
 
 function Home() {
   const navigate = useNavigate()
-  const [products, setProducts] = useState([])
-  const [categories, setCategories] = useState([])
+  const [categoryStats, setCategoryStats] = useState([])
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    fetchCategories()
-    fetchProducts()
+    fetchCategoryStats()
   }, [])
 
-  const fetchCategories = async () => {
-    try {
-      const response = await api.get('/product/getCategories')
-      setCategories(response.data.data || [])
-    } catch (error) {
-      console.error('Failed to fetch categories:', error)
-    }
-  }
-
-  const fetchProducts = async () => {
+  const fetchCategoryStats = async () => {
     setLoading(true)
     try {
-      const response = await api.post('/product/getProducts', { grouped: false })
-      setProducts(response.data.data || [])
+      const response = await api.get('/product/getCategoryStats')
+      const stats = response.data.data || []
+      setCategoryStats([...stats].sort((a, b) => compareCategories(a.category, b.category)))
     } catch (error) {
-      console.error('Failed to fetch products:', error)
-      setProducts([])
+      console.error('Failed to fetch categories:', error)
+      setCategoryStats([])
     } finally {
       setLoading(false)
     }
@@ -80,10 +47,9 @@ function Home() {
     navigate(`/category/${encodeURIComponent(category)}`)
   }
 
-  // Get product count per category
-  const getProductCount = (category) => {
-    return products.filter(p => p.category === category).length
-  }
+  const categories = categoryStats.map((s) => s.category)
+  const totalProducts = categoryStats.reduce((sum, s) => sum + s.products, 0)
+  const getProductCount = (category) => categoryStats.find((s) => s.category === category)?.products || 0
 
   return (
     <Box sx={{ minHeight: '100vh', bgcolor: '#f8fafc' }}>
@@ -239,7 +205,7 @@ function Home() {
               }}
             >
               {[
-                { value: `${products.length}`, label: 'Products', icon: <LocalFireDepartmentIcon sx={{ fontSize: 18 }} /> },
+                { value: `${totalProducts}`, label: 'Products', icon: <LocalFireDepartmentIcon sx={{ fontSize: 18 }} /> },
                 { value: `${categories.length}`, label: 'Categories', icon: <AutoAwesomeIcon sx={{ fontSize: 18 }} /> },
                 { value: '100%', label: 'Transparent', icon: <VerifiedIcon sx={{ fontSize: 18 }} /> },
               ].map((stat, i) => (
@@ -350,7 +316,7 @@ function Home() {
             Select a Category
           </Typography>
           <Typography sx={{ color: '#64748b', maxWidth: 500 }}>
-            Choose a supplement category to view products and cast your vote.
+            Choose a category to view products and cast your vote.
           </Typography>
         </Box>
 
@@ -370,8 +336,7 @@ function Home() {
         ) : (
           <Grid container spacing={3}>
             {categories.map((category) => {
-              const IconComponent = categoryIcons[category] || CategoryIcon
-              const colors = categoryColors[category] || { bg: '#eef2ff', color: '#6366f1', border: '#c7d2fe' }
+              const { icon: IconComponent, colors } = getCategoryMeta(category)
               const productCount = getProductCount(category)
 
               return (

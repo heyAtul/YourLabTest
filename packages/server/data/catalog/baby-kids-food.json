@@ -1,0 +1,1820 @@
+[
+ {
+  "name": "Aachi Junior Health Drink Mix",
+  "brand": "Aachi",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids' Health Drink Mix",
+  "packSizes": [
+   "200g"
+  ],
+  "claims": [
+   "No added colour",
+   "No added preservatives"
+  ],
+  "sourceUrl": "https://aachifoods.com/products/junior-health-drink-mix",
+  "imageUrl": "https://aachifoods.com/cdn/shop/files/Junior-Health-Drink-Mix.webp?v=1783583637"
+ },
+ {
+  "name": "BabyOrgano Chocovita Chocolate Milk Mix",
+  "brand": "BabyOrgano",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://babyorgano.com/products/nutriverse-chocolate-milk-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0615/7756/0253/files/nutriverse-chocovita-chocolate-milk-mix.webp?v=1789388522"
+ },
+ {
+  "name": "BabyOrgano Kesar Haldi Milk Mix",
+  "brand": "BabyOrgano",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://babyorgano.com/products/nutriverse-kesarhaldi-milk-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0615/7756/0253/files/nutriverse-kesar-haldi-daily-mix.webp?v=1789647901"
+ },
+ {
+  "name": "BabyOrgano Waterless Hand Wash",
+  "brand": "BabyOrgano",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://babyorgano.com/products/no-water-handwash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0615/7756/0253/files/waterless-handwash.webp?v=1789548770"
+ },
+ {
+  "name": "Early Foods A2 Ghee Laddoos For Kids",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "No maida",
+   "A2",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/pack-of-3-laddoos-for-kids-ragi-chocolate-jowar-bajra-ladoos-250g-x-3",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/23_37189884-6643-403a-8ddd-46e9341675b5.png?v=1717224753"
+ },
+ {
+  "name": "Early Foods A2 Ghee Millet Laddoos",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "No maida",
+   "A2",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/pack-of-6-laddoos-dry-ginger-gond-ragi-sesame-ragi-chocolate-jowar-bajra-ladoos-250g-x-6",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/25_54394893-7c95-4a30-9a86-45a9a103e520.png?v=1717225466"
+ },
+ {
+  "name": "Early Foods Ajwain & Jeera Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ajwain-jeera-cookies-150gm",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/67_447cd10f-f421-439a-ad47-7ffc17b1d139.png?v=1780562214"
+ },
+ {
+  "name": "Early Foods All Millet Rusks",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/millet-rusk-ragi-millet-rusk-jowar-millet-rusk-and-multigrain-millet-rusk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Rusksamazon_18.png?v=1762510574"
+ },
+ {
+  "name": "Early Foods Almond Drink Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/badam-drink-date-drink-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/early-foods-almond-dates-drink-mix-pouch-packaging_webp.png?v=1794982296"
+ },
+ {
+  "name": "Early Foods Bajra and Pumpkin Seeds Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/bajra-pumpkin-seeds-porridge-mixes-for-baby-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/143_d988f311-15aa-4f0a-b8ec-7f90633f3f53.png?v=1782977453"
+ },
+ {
+  "name": "Early Foods Bajra Vermicelli",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/bajra-vermicelli",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/15_eab291db-33bb-449e-8ca9-3933c41e780d.png?v=1768903437"
+ },
+ {
+  "name": "Early Foods Black Sesame Seeds Chutney Powder",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/black-sesame-seeds-chutney-powder",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/4.png?v=1738043743"
+ },
+ {
+  "name": "Early Foods Chota Millet Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/pack-of-6-chota-millet-jaggery-cookies-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Cookies_amazonproductpages_5d182398-8c3f-45b8-a08a-8abce7d1c209.png?v=1778141271"
+ },
+ {
+  "name": "Early Foods Chota Pack - Jowar Millet Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/chota-pack-jowar-millet-rusk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/25_d44f30ca-302d-4571-a10c-dce813925626.png?v=1750842895"
+ },
+ {
+  "name": "Early Foods Chota Pack - Multigrain Millet Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/chota-pack-multigrain-millet-rusk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/13_93b071d9-a677-4076-be75-c8ca64c8322b.png?v=1750842417"
+ },
+ {
+  "name": "Early Foods Chota Pack - Ragi and Choco Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-and-choco-jaggery-cookies-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/12_e1ee16ea-cc16-4bbe-9c5f-f89b023394d3.png?v=1772788613"
+ },
+ {
+  "name": "Early Foods Chota Pack - Ragi Millet Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/chota-pack-ragi-millet-rusk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/37_51549322-3e4d-4bf5-9e55-bb8cba8e51da.png?v=1750842866"
+ },
+ {
+  "name": "Early Foods Chota Pack - Whole Wheat Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/chota-pack-whole-wheat-rusk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/1_9ea6fad2-1e1c-4a1d-884e-b707c6ed4c4e.png?v=1750842489"
+ },
+ {
+  "name": "Early Foods Chota Pack- Ajwain, Jeera Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ajwain-jeera-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/67_d0d8d292-fde3-433a-8b61-e8bd876297db.png?v=1772789106"
+ },
+ {
+  "name": "Early Foods Chota Pack- Dry Fruit Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/dry-fruit-jaggery-cookies-150gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/45_bbf90685-73bd-46da-bfea-60e5ff0b1a15.png?v=1772789019"
+ },
+ {
+  "name": "Early Foods Chota Pack- Foxtail Almond Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/foxtail-almond-jaggery-cookies-80g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/23_b71e08c9-9a1a-4c54-a0e9-7cd7dbc0befd.png?v=1772788934"
+ },
+ {
+  "name": "Early Foods Chota Pack- Jowar Almond Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/jowar-almond-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/56_04b029a6-bc56-4290-956b-8996def6aeab.png?v=1772788755"
+ },
+ {
+  "name": "Early Foods Chota Pack- Multi-grain Millet Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/multi-grain-millet-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/34_dcce608f-e08d-4260-b4dd-e4a38f38d2cb.png?v=1772788864"
+ },
+ {
+  "name": "Early Foods Chota Pack- Ragi & Amaranth Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-amaranth-jaggery-cookies-150gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/1_710a4010-61ae-4464-963c-448bd625d641.png?v=1772784711"
+ },
+ {
+  "name": "Early Foods Curry Leaves & Almonds Chutney Powder",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/curry-leaves-chutney-powder",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/15_b58d6fa7-9005-43c8-947d-926d8fec2928.png?v=1738044076"
+ },
+ {
+  "name": "Early Foods Diwali Swaad - Jowar Choco Chip Laddoos & Millet Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/diwali-gifts-for-kids-new-moms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Diwali_Gift_boxes_5.png?v=1753001893"
+ },
+ {
+  "name": "Early Foods Dry Dates Powder, Kharik Powder",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/dry-dates-powder-natural-sweetener-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/early-foods-organic-dry-dates-powder-pouch-packaging_webp.png?v=1793713354"
+ },
+ {
+  "name": "Early Foods Dry Fruit Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/dry-fruit-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/45_6e3bdccb-e2eb-4acf-83c5-9c8fcd31c0a7.png?v=1780562535"
+ },
+ {
+  "name": "Early Foods Dry Fruits & Seeds Powder for Kids",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://earlyfoods.com/products/dry-fruit-powder-for-baby-kids",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/early-foods-dry-fruits-seeds-powder-pouch-packaging_webp.png?v=1794309729"
+ },
+ {
+  "name": "Early Foods Food Adventure Children Story Books",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://earlyfoods.com/products/pack-of-4-food-adventure-children-story-books",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Booksamazon_0ffe1907-2362-4733-8491-c51c0230052c.png?v=1771327177"
+ },
+ {
+  "name": "Early Foods Foxtail Almond Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/foxtail-almond-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/23_90e1fc28-273e-43f7-af7f-7234362a9550.png?v=1780562385"
+ },
+ {
+  "name": "Early Foods Foxtail Millet Dates Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/organic-foxtail-millet-dates-porridge-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/66_249c92ae-7c14-4aac-adb8-1f51f5dd3b53.png?v=1782977452"
+ },
+ {
+  "name": "Early Foods Jowar Almond Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/jowar-almond-millet-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/56_b328c62a-1a8f-4987-afdc-519325b94e47.png?v=1780562421"
+ },
+ {
+  "name": "Early Foods Jowar Millet Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/jowar-millet-rusk-230gms-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/RuskShopify_e84c36be-925a-40d4-aea4-61d476b5d96f.png?v=1762498647"
+ },
+ {
+  "name": "Early Foods Jowar Vermicelli",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/jowar-vermicelli",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/3_1bfb76bf-6e95-49be-a463-3632c7841a29.png?v=1768903471"
+ },
+ {
+  "name": "Early Foods Kodo Millet Walnut Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/kodo-millet-walnut-porridge-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/117_6b91fbed-49ac-4e9b-8a7d-d496420c49cc.png?v=1782977453"
+ },
+ {
+  "name": "Early Foods Little Millet Almond & Dates Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/little-millet-dates-porridge-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/104_c303990b-9e92-4329-8b17-017a1643b513.png?v=1782977453"
+ },
+ {
+  "name": "Early Foods Millet & Whole Wheat Rusks",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/pack-of-4-millet-whole-wheat-rusks",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Rusksamazon_38.png?v=1773128767"
+ },
+ {
+  "name": "Early Foods Millet Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/assorted-pack-of-6-ragi-dry-fruit-millet-chocolate-jaggery-cookies-x-6",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/289_ae6641a2-268e-419a-bcf9-90147634ad46.png?v=1780563059"
+ },
+ {
+  "name": "Early Foods Mini - Dry Fruit Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/smaller-packs-dry-fruit-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Single_Pouch_Cookies_Product_pages_Swiggy_Instamart_3.png?v=1790860539"
+ },
+ {
+  "name": "Early Foods Mini - Ragi and Choco Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/smaller-packs-ragi-and-choco-jaggery-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Single_Pouch_Cookies_Product_pages_Swiggy_Instamart_2.png?v=1790860402"
+ },
+ {
+  "name": "Early Foods Moong & Sprouted Ragi Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/sprouted-ragi-porridge-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/27_98e640d3-9d4e-472a-8382-0b89c4114f85.png?v=1782977452"
+ },
+ {
+  "name": "Early Foods Moringa Chutney Powder",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/moringa-chutney-powder",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/57_081929c2-a94d-43c2-bb67-652459de78bc.png?v=1738221059"
+ },
+ {
+  "name": "Early Foods Multi-grain Millet Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/millet-cookies",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/34_1a083993-732c-441a-a3df-9b7b8aed4173.png?v=1780562727"
+ },
+ {
+  "name": "Early Foods Multigrain Millet Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/multigrain-millet-rusk-230gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/RuskShopify_2.png?v=1762499023"
+ },
+ {
+  "name": "Early Foods Pumpkin & Flax Seeds Chutney Powder",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/pumpkin-powder-flax-seeds-chutney-powder-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/29_a9c0bd69-92d3-49d1-a7ed-d1932028f82b.png?v=1738044391"
+ },
+ {
+  "name": "Early Foods Ragi & Amaranth Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-and-amaranth-cookies-200gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/1_d82988ca-25f5-422a-bb15-2dc6db3b8123.png?v=1780562770"
+ },
+ {
+  "name": "Early Foods Ragi & Chocolate Drink Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-chocolate-drink-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/12_44c6758b-d184-4111-86ee-fb851bcd4124.png?v=1763642285"
+ },
+ {
+  "name": "Early Foods Ragi and Choco Jaggery Cookies",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-choco-butter-cookies-130gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/12_7215b2fa-2c66-4c98-9f79-89ed068ce331.png?v=1780562596"
+ },
+ {
+  "name": "Early Foods Ragi Chocolate & Dry Fruit Choco Chip A2 Ghee Laddoos",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No maida",
+   "A2",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/gift-combo-pack-of-2-a2-ghee-millet-laddoos-ragi-choco-dry-fruits",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/FinalCombobox_2_8dd7946c-36dd-497a-96ed-9388b96f93ed.png?v=1727074568"
+ },
+ {
+  "name": "Early Foods Ragi Millet Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Vegan",
+   "No maida",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-millet-rusk-230gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Rusksamazon_28_e703293b-1a6b-4573-be15-35834b9c7a49.png?v=1769679401"
+ },
+ {
+  "name": "Early Foods Ragi Vermicelli",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/ragi-vermicelli",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/1_15cc3d7d-0a2d-45a3-b3b3-99ee520e0cb5.png?v=1768903504"
+ },
+ {
+  "name": "Early Foods Rasam for Runny Nose",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://earlyfoods.com/products/rasam-for-runny-nose",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/145.png?v=1702551310"
+ },
+ {
+  "name": "Early Foods Rice & Moong Khichdi Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/rice-moong-khichdi-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/130_4f62444f-e4c8-439e-98f7-8f100e4dcbde.png?v=1782977453"
+ },
+ {
+  "name": "Early Foods Rice Almond & Makhana Kheer Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/rice-almond-kheer-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/53_04ac7ede-50d4-4ec7-809b-e62226e7d284.png?v=1782977453"
+ },
+ {
+  "name": "Early Foods Sathu Badam A2 Ghee Laddoos",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "No maida",
+   "A2",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/sathu-badam-laddoos",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/7_d91f0e25-bea0-478f-8c5f-f0ee053ffb9a.png?v=1721727956"
+ },
+ {
+  "name": "Early Foods Sathu Maavu Almond & Dates Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/multi-grain-porridge-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/1_cd95f7a1-3da2-4145-ad4d-fb0ce23741e5.png?v=1782977452"
+ },
+ {
+  "name": "Early Foods Sesame Seeds Chutney Powder",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/sesame-seeds-chutney-powder-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/43_2d182aaf-5072-417e-be2a-50515d93e410.png?v=1738045281"
+ },
+ {
+  "name": "Early Foods Small Pack - Sathu Badam Desi Ghee Laddoos",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Gluten free",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/sathu-badam-desi-ghee-laddoos",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/EarlyFoodsSathuBadamLaddoo162gProductImage1.png?v=1792665463"
+ },
+ {
+  "name": "Early Foods South Indian Food Stories",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://earlyfoods.com/products/pack-of-3-food-adventure-books-rasam-for-running-nose-the-missing-ragi-idlis-ammas-magic-tonic",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/152_ac7b1dc7-0b9d-4a51-a6fc-e2f3138a5fd6.png?v=1702551209"
+ },
+ {
+  "name": "Early Foods Spice Mix for Kids",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/spice-mix-for-kids",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/ChutneypowderTrialpacks_2_16182a0e-4478-4add-980e-d16b39691e59.png?v=1768630549"
+ },
+ {
+  "name": "Early Foods Sprouted Ragi Almond Date Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/sprouted-ragi-almond-dates-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/14_3151c91d-23ec-4e5e-b2b7-760581e55a83.png?v=1782977452"
+ },
+ {
+  "name": "Early Foods Sprouted Ragi Carrot Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/sprouted-ragi-carrot-porridge-mix-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/91_95eb87de-4974-4dc4-8d04-e2ec62a3c76e.png?v=1782977452"
+ },
+ {
+  "name": "Early Foods Sprouted Ragi Makhana Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Gluten free",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/sprouted-ragi-makhana-porridge-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/40_7f772bb2-0bcc-4f10-8079-25bd05fac828.png?v=1782977452"
+ },
+ {
+  "name": "Early Foods Whole Wheat Almond Date Porridge Mix",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/instant-porridge-mix-whole-wheat-almond-dates-200g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/79_5e526be7-ab06-4714-82d6-8edf72ca3a1e.png?v=1782977452"
+ },
+ {
+  "name": "Early Foods Whole Wheat Rusk",
+  "brand": "Early Foods",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "High protein",
+   "Vegan",
+   "No maida",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://earlyfoods.com/products/whole-wheat-rusk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1695/6563/files/Rusksamazon_37.png?v=1773128453"
+ },
+ {
+  "name": "Happa Baby Puffs",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "40 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-multigrain-strawberry-banana-melts-super-puffs-healthy-organic-snack-for-little-one-8-months-pack-of-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/17_df3e419b-60e1-46d0-8c4c-97c9c543c485.jpg?v=1767331396"
+ },
+ {
+  "name": "Happa Carrot Beetroot and Strawberry Banana Baby Puffs",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "40 g"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-multigrain-strawberry-banana-carrot-beetroot-melts-super-puffs-healthy-organic-snack-for-little-one-8-months-pack-of-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/3_0d901b2c-c2ab-417b-aadc-3064a5ad23d9.jpg?v=1767331129"
+ },
+ {
+  "name": "Happa Healthy Baby Food Puree Travel Pack",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://happafoods.com/products/veggie-and-grain-puree-trial-pack-of-8-combo-pack",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/Happa-TrialPackof8.jpg?v=1768546445"
+ },
+ {
+  "name": "Happa Himalayan Golden Honey",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "400 g",
+   "150 g"
+  ],
+  "claims": [
+   "Raw"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-himalayan-golden-honey-100-pure-raw-nmr-tested-kids-approved-low-pollen-mild-aroma-natural-immunity-booster-healthy-sweetener-400g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/23.jpg?v=1767281235"
+ },
+ {
+  "name": "Happa Jamun Melts",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "20 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-jamun-melts-for-little-ones-made-with-100-blackberry-nothing-else-no-added-flavour-or-sugar",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/5.jpg?v=1767253122"
+ },
+ {
+  "name": "Happa Mango & Jamun Melts",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "20 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-mango-jamun-melts-100-fruit-candy-for-babies-kids-adults-no-added-sugar-no-colours-no-artificial-flavours-melt-in-mouth-8m-single-ingredient-20g-pack-of-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/13.jpg?v=1767260971"
+ },
+ {
+  "name": "Happa Mango Melts",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "20 g"
+  ],
+  "claims": [
+   "No added sugar"
+  ],
+  "sourceUrl": "https://happafoods.com/products/mango-fruit-melts-made-with-100-organic-mango-nothing-else",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/1_f1b5d1ea-a1df-4363-8e0e-64467ca19677.jpg?v=1767256435"
+ },
+ {
+  "name": "Happa Organic Dry Dates Powder",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Organic",
+   "No preservatives"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-organic-dates-powder-200-gram",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/5_083ff390-8c8f-4cef-b01d-ed2d37738569.jpg?v=1768200717"
+ },
+ {
+  "name": "Happa Vanilla Blueberry and Apple Cinnamom Baby Puffs",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "40 g"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-multigrain-vanilla-blueberry-apple-cinnamon-melts-super-puffs-healthy-organic-snack-for-little-one-8-months-1-each-pack-of-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/1_6fe38017-eee7-4858-800e-cd5faee4e279.jpg?v=1767331738"
+ },
+ {
+  "name": "Happa Vanilla Blueberry and Carrot Beetroot and Apple Cinnamom Baby Puffs",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "40 g"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-multigrain-super-puffs-variety-pack-of-3",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/25_d877cb44-1370-44d3-ba08-3f985acecb6b.jpg?v=1767284045"
+ },
+ {
+  "name": "Happa Vanilla Blueberry and Carrot Beetroot and Strawberry Banana Baby Puffs",
+  "brand": "Happa",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "40 g"
+  ],
+  "sourceUrl": "https://happafoods.com/products/happa-multigrain-melts-super-puffs-healthy-organic-snack-for-little-one-8-months-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0254/9897/6359/files/27.jpg?v=1767287005"
+ },
+ {
+  "name": "Kapiva Happi Champs Milk Mix",
+  "brand": "Kapiva",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Milk Mix",
+  "packSizes": [
+   "350 g"
+  ],
+  "ingredients": "Skimmed milk powder 48%, Fructooligosaccharides (FOS) 10%, High oleic sunflower oil powder 8% (vegetable oil), Cocoa powder blend 11% [Natural cocoa powder, Alkalized cocoa powder], Soya protein isolate 5%, Medium-chain triglycerides (MCT) oil powder, Flavour, Jaggery, Mineral & Vitamin Mix#, Date powder, Almond Powder, Colloidal silicon dioxide (Anti-caking agent INS 551) , Lecithin (Soy lecithin) (INS 322 (i)), Stevia (Natural Sweetner INS 960a), Guar Gum (Thickner INS 412), Bramhi Extract, DHA, Ragi, Bajra, Jowar, Shankhapuspi extract.",
+  "claims": [
+   "No artificial colour",
+   "No palm oil",
+   "27 nutrients",
+   "8 g of protein",
+   "24 vitamins and minerals"
+  ],
+  "sourceUrl": "https://kapiva.in/kids-nutrition/happi-champs-milk-mix/",
+  "imageUrl": "https://cdn11.bigcommerce.com/s-5h8rqg02f8/images/stencil/original/products/1378/13994/FOP_PDP__87678.1786519857.png"
+ },
+ {
+  "name": "Lil' Goodness Milk Squeezy, Chocolate, Banana & Ragi",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "120 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/chocolate-banana-ragi-in-milk-squeezy-120g-each-pack-of-6",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/1_3e2df97d-2f0e-43f4-9038-48b5c7dc7bd2.jpg?v=1660816526"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Break Shake - Chocolate Milkshake with Oats",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "200 ml"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-break-shake-chocolate-milkshake-with-oats-200-ml-pack-of-8",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/10.jpg?v=1660814630"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Break Shake - Vanilla Milkshake with Oats",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "200 ml"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-break-shake-vanilla-milkshake-with-oats-200-ml-pack-of-8",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/2_583e2936-ce43-4827-ad4a-5d9abbf076a9.jpg?v=1660814369"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Cocoa Powder",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "150 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-cocoa-powder-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/Lilgoodness_hotcocoa_2.jpg?v=1660817504"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Golden Latte",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "150 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-golden-latte-150g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/ButterscotchmixLifestyle-min.png?v=1662459621"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Jaggery Chocolate Almond",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "35 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-jaggery-chocolate-almond-35g-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/2FrontLifestyle_Almond_b2ed1a33-4ae4-4238-968e-fb87b4f1cccd.png?v=1661613056"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Jaggery Chocolate Blueberry",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "35 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-jaggery-chocolate-blueberry-35g-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/2FrontLifestyle_Blueberry_7cb618ef-6092-4ae7-be60-b21d40ebee49.png?v=1661613073"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Jaggery Chocolate Cranberry",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "35 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-jaggery-chocolate-cranberry-35g-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/2FrontLifestyle_Cranberry_7dac0d27-34b4-495e-9618-0f22e86cc337.png?v=1661613038"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Jaggery Chocolate Fruit & Nut",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "35 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-jaggery-chocolate-fruit-nut-35g-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/2FrontLifestyle_FruitnNut_ff5d6c36-00ce-4bac-a5e8-ae5fb6fe4ec0.png?v=1661613020"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Moringa Cookies",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "100 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-moringa-cookies-100g-pack-of-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/Listing_MoringaCookie_Lifestyle3.jpg?v=1668407417"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Nutshots - Chocolate Coated Almonds",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "30 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-nutshots-chocolate-coated-almonds-30g-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/Listing_AlmondNutshot_Lifestyle2.jpg?v=1667321553"
+ },
+ {
+  "name": "Lil' Goodness Prebiotic Nutshots - Chocolate Coated Cranberry",
+  "brand": "Lil' Goodness",
+  "category": "Baby & Kids Food",
+  "packSizes": [
+   "30 g"
+  ],
+  "sourceUrl": "https://lilgoodness.com/products/prebiotic-nutshots-chocolate-coated-cranberry-30g-pack-of-4",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0530/0145/3717/products/Listing_CranberryNutshot_Lifestyle2.jpg?v=1667321858"
+ },
+ {
+  "name": "Manna Banana Powder",
+  "brand": "Manna",
+  "category": "Baby & Kids Food",
+  "subCategory": "Banana Powder",
+  "packSizes": [
+   "200g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/banana-powder"
+ },
+ {
+  "name": "Manna Health Mix Multigrain Instant Cereal Apple and Guava",
+  "brand": "Manna",
+  "category": "Baby & Kids Food",
+  "subCategory": "Instant Baby Cereal",
+  "packSizes": [
+   "200g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-instant-health-mix-200g-apple-guava-baby-cereal-baby-food"
+ },
+ {
+  "name": "Manna Health Mix Multigrain Instant Cereal Beetroot and Carrot",
+  "brand": "Manna",
+  "category": "Baby & Kids Food",
+  "subCategory": "Instant Baby Cereal",
+  "packSizes": [
+   "200g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-instant-health-mix-200g-beetroot-carrot-baby-cereal-baby-food"
+ },
+ {
+  "name": "Manna Health Mix Nutrition Drink for Kids",
+  "brand": "Manna",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids' Health Mix (multigrain)",
+  "packSizes": [
+   "300g",
+   "600g",
+   "1.05 kg"
+  ],
+  "claims": [
+   "100% natural",
+   "No added sugar"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-health-mix-100-natural-nutrition-600-grams"
+ },
+ {
+  "name": "Manna Health Mix Plus Multigrain Instant Cereal Spinach, Carrot and Dal",
+  "brand": "Manna",
+  "category": "Baby & Kids Food",
+  "subCategory": "Instant Baby Cereal",
+  "packSizes": [
+   "200g"
+  ],
+  "sourceUrl": "https://www.mannafoods.in/products/manna-instant-health-mix-plus-multigrain-cereal-vegetables-200grams"
+ },
+ {
+  "name": "Nestlé CEREGROW Multigrain Kids Cereal (Milk & Fruits)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (32.5%), Milk solids (25.9%), Rice flour (10%), Apple juice concentrate (7.8%), Oat flour (7.2%), Soyabean oil, Wheat mango puffs (Wheat flour (Atta) (4.2%), Mango pulp (0.7%), Mango powder (0.4%), Maltodextrin and Starch), Cereal Discs (Corn flour (2.6%) and Barley flour (0.8%)), Pomegranate puffs (Wheat flour (Atta) (1.9%), Pomegranate juice concentrate (0.3%), Maltodextrin and Starch), Orange juice concentrate (1.9%), Apple bits (1.8%), Minerals and Vitamins. Allergen Note: Contains Wheat, Milk, Oats and Barley.",
+  "claims": [
+   "No refined sugar",
+   "No preservatives",
+   "With iron, protein, calcium",
+   "19 nutrients"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DR6QW72F",
+  "imageUrl": "https://m.media-amazon.com/images/I/81HChtR5jmL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CEREGROW Multigrain Puffs - Choco Crunch",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack",
+  "packSizes": [
+   "20 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (33.1%), Sugar, Rice flour (19.3%), High oleic acid sunflower oil, Oat flour (9.9%), Milk solids, Cocoa Powder (4.1%), Nature identical flavouring substance, Mineral, Starch and Antioxidant (307 b).",
+  "sourceUrl": "https://www.amazon.in/dp/B0DSQ8VS8K",
+  "imageUrl": "https://m.media-amazon.com/images/I/81rMbW1nHlL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CEREGROW Multigrain Puffs - Onion Twist",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack",
+  "packSizes": [
+   "20 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (53.1%), Rice flour (17.7%), High oleic sunflower oil, Oat flour (8.8%), Tomato paste, Milk solids, Salt, Onion (1.7%), Starch, Sugar, Mineral, Nature identical flavourings substances and Antioxidant (307 b).",
+  "sourceUrl": "https://www.amazon.in/dp/B0DSQ86TGY",
+  "imageUrl": "https://m.media-amazon.com/images/I/81YRdWDyr5L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal 5 Grains & Fruits (Stage 5)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Milk solids (35.2%), Wheat flour (Atta) (21.1%), Out flour (14.4%), Apple juice concentrate (8.5%) Soyabean oil, Rice flour [5.5%), Cereal discs (Corn flour (3.1%), Barley Bour (1%)), Mango puffs (Wheat flour (Atta)(2.1%), Mango pulp (0.3%), Mongo powder(0.2%), Starch, Maltodextring, Orange juice concentrate (3%), Black current puffs (Wheat flour (Arts)(1.9%), Black carrant juice concentrate (0.3%), Starch, Maltodextrin), Pomegranate puffs (Wheat flour (Atta) (1.9%), Pomegranate juice concentrate (0.3%), Starck, Maltodextrin), Minerals, Vitamins and Enzyme (Alpha amylase).Allergen Notes Contains Milk, Wheat, Oats and Barley.",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DP6DX8Q3",
+  "imageUrl": "https://m.media-amazon.com/images/I/61HfNn-6c9L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal 5 Grains & Vegetables",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (36.8%), Milk solids (32.9%), Oat flour (14.4%), Soyabean oil, Rice flour (5.5%), Tomato paste (5.3%), Corn flour (3.1%), Barley flour (1%), Broccoli puree (0.6%), Carrot puree (0.5%), Spinach puree (0.5%), Starch, Minerals, Carrot powder (0.1%), Spinach powder (0.1%), Broccoli powder (0.09%), Vitamins and Enzyme (Alpha Amylase). Allergen Note: Contains Milk, Wheat, Oats and Barley.",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DP6JB8QB",
+  "imageUrl": "https://m.media-amazon.com/images/I/61oAoXOU+TL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Khichdi with Veg & Ghee",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Green gram flour (39.5%), Rice flour (38%), Wheat flour (Atta) (9.6%), Tomato paste (7.1%), Ghee (5%), Milk solids (4.6%), Corn flour (2.5%), Spinach flakes (Starch, Spinach puree (0.3%), Rice flour (0.04%)), Carrot flakes (1.5%), Minerals, Acidity regulator (Dibasic potassium phosphate), Vitamins and Enzyme* (Alpha amylase). Allergen Note: Contains Wheat and Milk. May contain Barley and Oats",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DSCBN6RC",
+  "imageUrl": "https://m.media-amazon.com/images/I/818RS7ib0jL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Multigrain & Fruits (Stage 4)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (45.3%), Milk solids (33.1%), Cereal Discs (Corn flour (7.5%), Barley flour (2.5%)), Orange juice concentrate (6.9%), Soyabean oil, Dehydrated apple bits (2%), Cherry flakes (1.7%), Minerals, Vitamins and Enzyme* (Alpha amylase).",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DNKJB9WZ",
+  "imageUrl": "https://m.media-amazon.com/images/I/81L8CLYCEOL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Multigrain Dal Veg (Stage 4)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (36.1%), Milk solids (31%), Rice flour (14.5%), Soyabean oil, Cereal discs (Corn flour (4.6%), Barley flour (1.5%)), Green gram flour (5.4%), Tomato paste (5.3%), Carrot flakes (2.5%), Minerals, Vitamins and Enzyme* (Alpha amylase). Allergen Note: Contains Milk, Wheat & Barley",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DSCCVBH1",
+  "imageUrl": "https://m.media-amazon.com/images/I/81hknLk8NRL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Ragi (Nachni) Apple (Stage 1)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Milk Solids (41.7%), Rice flour (29.8%), Extruded ragi flour (15.4%), Apple juice concentrate (11.4%), Soyabean oil, Acidity regulator (Dibasic Potassium phosphate), Minerals, Vitamins and Enzyme (Alpha amylase). Allergen Note: Contains Milk",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DHS74T1T",
+  "imageUrl": "https://m.media-amazon.com/images/I/61rnVHnAAFL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Rice (Stage 1)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Rice flour (59.1%), Milk Solids (38.1%), Soyabean oil, Acidity regulator (Dibasic potassium phosphate), Minerals, Vitamins and Enzyme (Alpha Amylase). Allergen Note: Contains Milk",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DHS5DWJH",
+  "imageUrl": "https://m.media-amazon.com/images/I/81dPDb73yWL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Rice Vegetables (Stage 2)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Rice flour (53.9%), Milk solids (39.1%), Soyabean oil, Carrot juice concentrate (2.1%), Starch, Spinach puree (0.5%), Acidity Regulator^ (Dibasic Potassium phosphate), Minerals, Vitamins and Enzyme (Alpha amylase)",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DSCCCF6S",
+  "imageUrl": "https://m.media-amazon.com/images/I/81OSqveIRLL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat (Stage 1)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "330 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (68.3%), Milk solids (30.8%), Soyabean oil, Minerals, Vitamins and Enzyme* (Alpha amylase). Allergen Note: Contains Wheat and Milk. May contain Barley.",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DHS7WB8M",
+  "imageUrl": "https://m.media-amazon.com/images/I/81iu9eFxEfL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat Apple (Stage 1)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "360 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (59%), Milk solids (29.5%), Apple juice concentrate (13.5%), Soyabean oil, Ghee, Minerals, Vitamins and Enzyme (Alpha amylase) Allergen Note: Contains Wheat and Milk. May contain Barley and Oats.",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DHS74TJ6",
+  "imageUrl": "https://m.media-amazon.com/images/I/8193xlB3mML._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat Apple Carrot (Stage 1)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "330 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (58%), Milk solids (31.9%), Apple juice concentrate (11.4%), Soyabean oil, Carrot juice concentrate (1.8%), Minerals, Vitamins and Enzyme (Alpha amylase)",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DHS7799N",
+  "imageUrl": "https://m.media-amazon.com/images/I/81phfU8qZrL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat Apple Cherry (Stage 2)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "360 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (51.1%), Milk solids (31.9%), Apple juice concentrate (11.4%), Soyabean oil, Corn puffs (4.1%), Cherry flakes (2.1%), Ghee, Minerals, Vitamins and Enzyme (Alpha amylase). Allergen Note: Contains Milk and Wheat. May contain Oats and Barley.",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DKTK9PVG",
+  "imageUrl": "https://m.media-amazon.com/images/I/818Qs+ZmjXL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat Honey (Stage 4)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (55.9%), Milk solids (31.3%), Honey (7.5%), Corn flour (4.6%), Soyabean oil, Sugar, Minerals, Vitamins and Enzyme (Alpha amylase). Allergen note: Contains Wheat, Milk and Barley.",
+  "sourceUrl": "https://www.amazon.in/dp/B0DR6SZWV5",
+  "imageUrl": "https://m.media-amazon.com/images/I/81ISG5SP2jL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat Orange (Stage 2)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (58.1%), Milk solids (30.8%), Orange juice concentrate (5.3%), Sugar, Soyabean oil, Corn flour (3.4%), Minerals, Vitamins and Enzyme* (Alpha amylase) Allergen Note: Contains Wheat and Milk. May contain Barley.",
+  "sourceUrl": "https://www.amazon.in/dp/B00FPQ8FHY",
+  "imageUrl": "https://m.media-amazon.com/images/I/81lHm7jdQYL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat Rice Mixed Fruit (Stage 3)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "ingredients": "Wheat flour (Atta) (38.9%), Milk solids (35.9%), Apple juice concentrate (8.5%), Rice flour (6.7%), Soyabean oil, Corn puffs (4.5%), Orange juice concentrate (3.8%), Cherry flakes (2.1%), Minerals, Vitamins and Enzyme* (Alpha amylase).",
+  "claims": [
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DKTNH2MH",
+  "imageUrl": "https://m.media-amazon.com/images/I/81ZGGBkUcsL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé CERELAC Baby Cereal Wheat Rice Mixed Veg (Stage 3)",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B0DSCCF7MG",
+  "imageUrl": "https://m.media-amazon.com/images/I/81nUyB7XB4L._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé NESTUM Baby Cereal Rice",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "300 g",
+   "325 g"
+  ],
+  "ingredients": "Rice flour (86.9%), Sugar, Apple juice concentrate, Minerals, Acidity regulator (Dibasic potassium phosphate), Vitamins, Inositol and Enzyme (Alpha amylase). May contain Milk. Milk is not an ingredient in this product and is not used in the recipe. Due to process conditions it may be present.",
+  "claims": [
+   "No milk",
+   "No preservatives",
+   "6 to 24 months"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B00I4SZC1M",
+  "imageUrl": "https://m.media-amazon.com/images/I/81BS+1pqeBL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Nestlé NESTUM Baby Cereal Rice Fruits",
+  "brand": "Nestlé",
+  "category": "Baby & Kids Food",
+  "subCategory": "Infant Cereal",
+  "packSizes": [
+   "325 g",
+   "600 g"
+  ],
+  "ingredients": "Rice flour (90%), Apple juice concentrate (7.1%), Sugar, Orange juice concentrate (2.3%), Cherry flakes (Maltodextrin, Cherry puree (0.5%) and Starch), Minerals, Acidity regulator (Dibasic potassium phosphate), Vitamins, Inositol and Enzyme (Alpha amylase). Allergen Note: May contain Milk. Milk is not an ingredient in this product and is not used in the recipe. Due to process conditions it may be present.",
+  "claims": [
+   "No preservatives",
+   "10 to 24 months"
+  ],
+  "sourceUrl": "https://www.amazon.in/dp/B00I4SZE88",
+  "imageUrl": "https://m.media-amazon.com/images/I/81fSkOM7mrL._AC_UL320_.jpg"
+ },
+ {
+  "name": "Slurrp Farm Banana, Ragi and Rice Cereal with Milk",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Sugar free",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/no-refined-sugar-banana-ragi-rice-cereal",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_Banana-Cereal_D2C_1500x1500_972364d0-94d9-4900-8aac-61a293ebad33.jpg?v=1789638733"
+ },
+ {
+  "name": "Slurrp Farm Instant Healthy Cereal (Wheat, Apple & Banana Cereal)",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "ingredients": "Whole wheat flour (atta) (74%), fruit blend (banana powder, apple powder) (25%), vitamins# and minerals##",
+  "claims": [
+   "No added sugar",
+   "Gluten free"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/wheat-apple-banana-cereal",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_Sprouted-Wheat-Apple-_-Banana-Cereal_D2C_1500x1500_Sept-26.jpg?v=1789365135"
+ },
+ {
+  "name": "Slurrp Farm Mango, Ragi and Rice Cereal with Milk",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Sugar free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/no-refined-sugar-mango-ragi-rice-cereal",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_MangoCereal_D2C_1500x1500_Sept26.jpg?v=1789365395"
+ },
+ {
+  "name": "Slurrp Farm Moong Dal Khichdi Porridge Mix",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Sugar free",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/moong-dal-khichdi-porridge-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_MoongDalKhichdi_D2C_1500x1500_Aug26copy.jpg?v=1789638758"
+ },
+ {
+  "name": "Slurrp Farm Multigrain Millets and Mixed Fruit Cereal with Milk",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "ingredients": "Multigrain flour blend (43%) [rice, sprouted ragi, jowar, oat], whole milk powder (30%), skimmed milk powder (4%), fruit powder blend (13%) [mango, strawberry, banana], date powder (9%), vitamin and minerals, antioxidant (natural Vitamin E)",
+  "claims": [
+   "Sugar free",
+   "No preservatives",
+   "Millet based",
+   "No refined sugar"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/multigrain-millets-and-mixed-fruit-cereal-with-milk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_Multigrain-Millets-Mixed-Fruit_D2C_1500x1500_July-26.jpg?v=1789638771"
+ },
+ {
+  "name": "Slurrp Farm Ragi, Almond and Banana Cereal",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "ingredients": "Supergrain blend (sprouted ragi, jowar (sorghum) (74%)), banana powder (20%), almond flour, cardamom powder, vitamins and minerals",
+  "claims": [
+   "No added sugar",
+   "Sugar free",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/ragi-almond-and-banana-porridge-mix",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_Ragi-Almond-_-Banana-Powder_D2C_1500x1500_Aug-26.jpg?v=1789638782"
+ },
+ {
+  "name": "Slurrp Farm Sprouted Ragi Cereal",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "No added sugar",
+   "Sugar free",
+   "Gluten free",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/sprouted-ragi-cereal",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_Sprouted-Ragi-Cereal_D2C_1500x1500_202b3bfc-5815-4439-b98b-28d08024737c.jpg?v=1789638815"
+ },
+ {
+  "name": "Slurrp Farm Strawberry, Ragi & Rice Cereal with Milk",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "claims": [
+   "Sugar free",
+   "No maida",
+   "Millet based"
+  ],
+  "sourceUrl": "https://slurrpfarm.com/products/no-refined-sugar-strawberry-ragi-rice-cereal",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_Strawberry-Sprouted-Ragi-Cereal_D2C_1500x1500_Sept-26.jpg?v=1789365222"
+ },
+ {
+  "name": "Slurrp Farm Sweet Potato, Beetroot & Oat Cereal with Milk",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://slurrpfarm.com/products/sweet-potato-beetroot-oat-cereal-with-milk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/VeggieCereal_SBO_ListingAnimation.gif?v=1792065056"
+ },
+ {
+  "name": "Slurrp Farm Sweet Potato, Carrot & Oat Cereal with Milk",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "sourceUrl": "https://slurrpfarm.com/products/sweet-potato-carrot-oat-cereal-with-milk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/VeggieCereal_SCO_ListingAnimation.gif?v=1792065063"
+ },
+ {
+  "name": "Slurrp Farm Wheat, Apple & Date with Milk (Instant Cereal)",
+  "brand": "Slurrp Farm",
+  "category": "Baby & Kids Food",
+  "ingredients": "Whole wheat flour (40%), whole milk powder (30%), fruit powder blend (16%) [banana, apple (7%)], date powder (10%), skimmed milk powder, vitamin and minerals",
+  "sourceUrl": "https://slurrpfarm.com/products/wheat-apple-date-with-milk-instant-cereal",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0178/3798/1796/files/1_Sprouted-Wheat-Apple-and-Date-with-Milk_D2C_1500x1500_July-26.jpg?v=1789638828"
+ },
+ {
+  "name": "Tata Soulfull Ragi Bites Choco Sticks",
+  "brand": "Tata Soulfull",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids' Millet Wafer Snack",
+  "claims": [
+   "Made with millets",
+   "No maida",
+   "Less added sugar than leading competition"
+  ],
+  "sourceUrl": "https://www.tataconsumer.com/news/tata-soulfull-launches-ragi-bites-choco-sticks-unlocks-power-millets-exciting-format-kids"
+ },
+ {
+  "name": "The Whole Truth Almond Cocoa Snackbar (for 2+ yr olds)",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack Bar",
+  "packSizes": [
+   "Pack of 15",
+   "Pack of 30"
+  ],
+  "sourceUrl": "https://thewholetruthfoods.com/products/almond-cocoa-snackbar",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/cms/seo_og_Image_1791277153034_9e52ef66e1.webp"
+ },
+ {
+  "name": "The Whole Truth Double Cocoa Protein Bar for 5+ yr olds",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Protein Bar",
+  "packSizes": [
+   "30 bars / 810 g",
+   "15 bars / 405 g"
+  ],
+  "sourceUrl": "https://thewholetruthfoods.com/products/double-cocoa-for-5-yr-old",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/backend-assets/01KTY5SY85H0ZZBK0V41BE5HVJ.jpeg?w=600"
+ },
+ {
+  "name": "The Whole Truth Food Drink Jr Milk-mix for 2-6 yr olds",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Milk Mix",
+  "packSizes": [
+   "350 g",
+   "1 kg",
+   "7 Sachets"
+  ],
+  "ingredients": "Whole milk powder, cocoa powder, date powder, palm jaggery powder, sprouted ragi powder, almonds, lactoferrin",
+  "sourceUrl": "https://thewholetruthfoods.com/products/food-drink-jr",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/backend-assets/01KJ4E8TFZEP5KBCNJM0MWCHJK.png?w=600"
+ },
+ {
+  "name": "The Whole Truth Food Drink Pre-Teen Milk-mix for 7-12 yr olds",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Milk Mix",
+  "packSizes": [
+   "350 g",
+   "1 kg",
+   "7 Sachets"
+  ],
+  "ingredients": "Whey protein concentrate, whole milk powder, cocoa powder, date powder, palm jaggery powder, sprouted ragi powder, almonds, lactoferrin",
+  "sourceUrl": "https://thewholetruthfoods.com/products/food-drink-pre-teen",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/backend-assets/01M5EY8SMF87KTTWQTTT939RJD.png?w=600"
+ },
+ {
+  "name": "The Whole Truth Hazelnut Cocoa Protein Bar for 5+ yr olds",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Protein Bar",
+  "packSizes": [
+   "30 bars / 810 g",
+   "15 bars / 405 g"
+  ],
+  "sourceUrl": "https://thewholetruthfoods.com/products/hazelnut-cocoa-for-5-yr-old",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/backend-assets/01KTZWE1G7MSJRWZV0BYYPQJYR.jpeg?w=600"
+ },
+ {
+  "name": "The Whole Truth Hazelnut Fudge Snackbar (for 2+ yr olds)",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack Bar",
+  "packSizes": [
+   "Pack of 15",
+   "Pack of 30"
+  ],
+  "sourceUrl": "https://thewholetruthfoods.com/products/hazelnut-fudge-snackbar",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/cms/seo_og_Image_1791277186156_aa5ee30b4a.webp"
+ },
+ {
+  "name": "The Whole Truth Mango Snackbar (for 2+ yr olds)",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack Bar",
+  "packSizes": [
+   "Pack of 15",
+   "Pack of 30"
+  ],
+  "sourceUrl": "https://thewholetruthfoods.com/products/mango-snackbar",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/cms/seo_og_Image_1791277198197_68329b0df6.webp"
+ },
+ {
+  "name": "The Whole Truth Mixed Fruit Snackbar (for 2+ yr olds)",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack Bar",
+  "packSizes": [
+   "Pack of 15",
+   "Pack of 30"
+  ],
+  "sourceUrl": "https://thewholetruthfoods.com/products/mixed-fruit-snackbar",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/cms/seo_og_Image_1791277199670_885fe6f5d9.webp"
+ },
+ {
+  "name": "The Whole Truth Peanut Cocoa Protein Bar for 5+ yr olds",
+  "brand": "The Whole Truth",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Protein Bar",
+  "packSizes": [
+   "30 bars / 810 g",
+   "15 bars / 405 g"
+  ],
+  "sourceUrl": "https://thewholetruthfoods.com/products/peanut-cocoa-for-5-yr-old",
+  "imageUrl": "https://media.thewholetruthfoods.com/public/backend-assets/01KTY5ABV9ZP5P9BE9NGTP1JVN.jpeg?w=600"
+ },
+ {
+  "name": "Timios High Protein Chocolate Swirl Milk Mix",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Milk Mix",
+  "packSizes": [
+   "250 g"
+  ],
+  "claims": [
+   "High protein"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-high-protein-chocolate-swirl-milk-mix-250-g/12231714/product-detail"
+ },
+ {
+  "name": "Timios Maida-Free Eggless Organic Multigrain Cookies Choco & Sesame",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Cookies",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "Maida-free",
+   "Eggless",
+   "100% organic",
+   "Multigrain"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-maida-free-eggless-100-organic-multigrain-cookie-tub-with-choco-and-sesame-150-g/9900804/product-detail"
+ },
+ {
+  "name": "Timios Melts Non-Fried Wholegrain Snacks Apple & Cinnamon",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack",
+  "packSizes": [
+   "50 g"
+  ],
+  "claims": [
+   "Non-fried",
+   "No maida",
+   "Wholegrain"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-melts-non-fried-no-maida-wholegrain-snacks-apple-and-cinnamon-flavour-50-g/8714187/product-detail"
+ },
+ {
+  "name": "Timios Melts Non-Fried Wholegrain Snacks Blueberry",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack",
+  "packSizes": [
+   "50 g"
+  ],
+  "claims": [
+   "Non-fried",
+   "No maida",
+   "Wholegrain"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-melts-non-fried-no-maida-wholegrain-snacks-blueberry-flavour-50-g/8714189/product-detail"
+ },
+ {
+  "name": "Timios Multigrain Organic Millet Choco Banana Instant Pancake Mix",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Pancake Mix",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "No maida",
+   "Made with organic ragi, jowar & jaggery"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-multigrain-no-maida-organic-millet-choco-banana-instant-pancake-made-with-organic-ragi-jowar-and-jaggery-150-g/14309674/product-detail"
+ },
+ {
+  "name": "Timios Non-Fried Munchies",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Snack",
+  "packSizes": [
+   "12 x 30 g"
+  ],
+  "claims": [
+   "100% natural",
+   "Non-fried"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-100-natural-non-fried-munchies-pack-of-12-30-g-each/8714185/product-detail"
+ },
+ {
+  "name": "Timios Organic Nut Powder Sweetened with Jaggery",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Nut Powder Mix",
+  "packSizes": [
+   "100 g"
+  ],
+  "claims": [
+   "100% organic",
+   "Sweetened with jaggery"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-100-organic-nut-powder-sweetened-with-jaggery-100-g/15593082/product-detail"
+ },
+ {
+  "name": "Timios Organic Sattu Maavu Porridge Mix",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Porridge Mix",
+  "packSizes": [
+   "200 g"
+  ],
+  "claims": [
+   "Organic",
+   "High fiber",
+   "No additives"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-organic-sattu-maavu-porridge-mix-high-fiber-no-additives-200-g/8714212/product-detail"
+ },
+ {
+  "name": "Timios Zookers Animal Shaped Biscuits Apple & Blueberry",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Biscuits",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "Maida free"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-zookers-nutritious-maida-free-animal-shaped-biscuits-with-apple-and-blueberry-bits-150-g/8714197/product-detail"
+ },
+ {
+  "name": "Timios Zookers Animal Shaped Biscuits Cherry",
+  "brand": "Timios",
+  "category": "Baby & Kids Food",
+  "subCategory": "Kids Biscuits",
+  "packSizes": [
+   "150 g"
+  ],
+  "claims": [
+   "Maida free"
+  ],
+  "sourceUrl": "https://www.firstcry.com/timios/timios-zookers-nutritious-maida-free-animal-shaped-biscuits-with-cherry-bits-150-g/8714194/product-detail"
+ }
+]

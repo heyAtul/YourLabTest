@@ -1,0 +1,454 @@
+[
+ {
+  "name": "Axiom Chyawanprash & Karela Jamun",
+  "brand": "Axiom Ayurveda",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "250 g",
+   "1 ltr",
+   "1 kg",
+   "500 ml"
+  ],
+  "sourceUrl": "https://axiomayurveda.com/products/axiom-chyawanprash-250gm-karela-jamun-1ltr",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0050/5508/6656/products/Axiom_Chyawanprash_250gm_Karela_Jamun_1ltr.jpg?v=1757670519"
+ },
+ {
+  "name": "Axiom Royal Ayurvedic Chyawanprash 2x Immunity Booster",
+  "brand": "Axiom Ayurveda",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "1 kg",
+   "250 g"
+  ],
+  "sourceUrl": "https://axiomayurveda.com/products/axiom-royal-ayurvedic-chyawanprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0050/5508/6656/files/Axiom_Royal_Ayurvedic_Chyawanprash_-_1000gm.jpg?v=1757391031"
+ },
+ {
+  "name": "Axiom Royal Ayurvedic Kids Chyawanprash",
+  "brand": "Axiom Ayurveda",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "250 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://axiomayurveda.com/products/axiom-royal-ayurvedic-kids-chyawanprash-250g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0050/5508/6656/files/ChatGPTImageDec25_2025_02_58_54PM.png?v=1766656340"
+ },
+ {
+  "name": "Baidyanath Chyavanprash Avaleha",
+  "brand": "Baidyanath",
+  "category": "Chyawanprash",
+  "sourceUrl": "https://baidyanath.co.in/products/baidyanath-chyavanprash-avaleha",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0766/2252/8745/files/1.png?v=1769692172"
+ },
+ {
+  "name": "Baidyanath Chyawanprash Special",
+  "brand": "Baidyanath",
+  "category": "Chyawanprash",
+  "sourceUrl": "https://baidyanath.co.in/products/chyawanprash-special",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0766/2252/8745/files/1_d7f63c14-bcf2-41ad-98de-6ed759e5d76e.jpg?v=1793095005"
+ },
+ {
+  "name": "Baidyanath Swarn Kesari Kalp Chyawanprash",
+  "brand": "Baidyanath",
+  "category": "Chyawanprash",
+  "subCategory": "Premium (Swarn/Kesar)",
+  "sourceUrl": "https://baidyanath.co.in/products/kesari-kalp-royal-chyawanprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0766/2252/8745/files/1_88650a19-3824-4961-be8a-d3b228b6d240.jpg?v=1795500697"
+ },
+ {
+  "name": "Dabur Chyawanprakash Sugarfree",
+  "brand": "Dabur",
+  "category": "Chyawanprash",
+  "subCategory": "Sugar Free",
+  "claims": [
+   "Clinically Tested Safe for Diabetics",
+   "Boosts Immunity"
+  ],
+  "sourceUrl": "https://www.daburshop.com/products/dabur-chyawanprakash-sugarfree",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/71vc9QeQ05L._SL1500.png?v=1748334452"
+ },
+ {
+  "name": "Dabur Chyawanprash",
+  "brand": "Dabur",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "250 g"
+  ],
+  "claims": [
+   "Builds Strength, Stamina & Overall Health"
+  ],
+  "sourceUrl": "https://www.daburshop.com/products/dabur-chyawanprash-awaleha",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/Ratnaprash_13_-Photoroom.png?v=1790072586"
+ },
+ {
+  "name": "Dabur Chyawanprash Awaleha (Gur)",
+  "brand": "Dabur",
+  "category": "Chyawanprash",
+  "subCategory": "Jaggery",
+  "packSizes": [
+   "1.5 kg"
+  ],
+  "sourceUrl": "https://www.daburshop.com/products/dabur-chyawanprash-awaleha-gur",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/815eDZWDzUL._SL1500_-Photoroom_1.png?v=1748624548"
+ },
+ {
+  "name": "Dabur Chyawanprash Sharangdhar Samhita",
+  "brand": "Dabur",
+  "category": "Chyawanprash",
+  "subCategory": "Classical",
+  "claims": [
+   "Nourishes body tissues (Sapta Dhatu Poshak)",
+   "Helps improve stamina (Ojo Vardhak)",
+   "Promotes cognitive functions (Smriti Ekagrta Vardhak)",
+   "Improves respiratory health (Shvasan Shwasthya Vardhak)",
+   "Contains 40+ medicinal herbs"
+  ],
+  "sourceUrl": "https://www.dabur.com/our-brand/dabur-chyawanprash-sharangdhar-samhita"
+ },
+ {
+  "name": "Dabur Kesarprash",
+  "brand": "Dabur",
+  "category": "Chyawanprash",
+  "subCategory": "Kesar",
+  "sourceUrl": "https://www.daburshop.com/products/dabur-kesarprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/1_5350f092-69bb-4344-ac23-e458e204a534.png?v=1748334452"
+ },
+ {
+  "name": "Dabur Khajurprash",
+  "brand": "Dabur",
+  "category": "Chyawanprash",
+  "subCategory": "Dates",
+  "claims": [
+   "3X Immunity Action",
+   "Supports Healthy Haemoglobin Levels",
+   "Natural Source of Iron"
+  ],
+  "sourceUrl": "https://www.daburshop.com/products/dabur-khajurprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/FC50990001_1_1ca1ee67-71b2-47b4-a4c2-36d4287c3515.png?v=1748624694"
+ },
+ {
+  "name": "Dabur Ratnaprash",
+  "brand": "Dabur",
+  "category": "Chyawanprash",
+  "subCategory": "Premium",
+  "sourceUrl": "https://www.daburshop.com/products/dabur-ratnaprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/Box_with_PB.png?v=1748334451"
+ },
+ {
+  "name": "Kapiva Chyawan Navprash (Sugar-Free Chyawanprash)",
+  "brand": "Kapiva",
+  "category": "Chyawanprash",
+  "subCategory": "Sugar-Free Chyawanprash",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Each 100 g is prepared from: Amla Pisti (Emblica officinalis) (Fr. Pp.) 32.50 g, Goghrita 7.50 g, Dct. of: Bilva (Aegle marmelos) (Rt.), Agnimantha (Clerodendrum phlomidis) (Rt.), Syonaka (Oroxylum indicum) (Rt.), Gambhari (Gmelina arborea) (Rt.), Patala (Stereospermum suaveolens) (Rt.), Salaparni (Desmodium gangeticum) (Pl.), Brihati (Solanum indicum) (Pl.), Kantakari (Solanum surattense) (Pl.), Goksura (Tribulus terrestris) (Pl.), Prsniparni (Uraria picta) (Pl.), Karkatshringi (Pistacia integerrima) (Gl.), Tamalaki (Phyllanthus niruri) (Pl.), Jivanti (Leptadenia reticulata) (Pl.), Pushkarmool (Inula racemosa) (Rt.), Haritaki (Terminalia chebula) (P.), Guduchi (Tinospora cordifolia) (St.), Musta (Cyperus rotundus) (Rz.), Punarnava (Boerhaavia diffusa) (Rt.), Neel Kamal (Nelumbo nucifera) (Fl.), Ashwagandha (Withania somnifera) (Rt.), Vasa (Adhatoda vasica) (Lf.) …",
+  "claims": [
+   "Sugar-Free"
+  ],
+  "sourceUrl": "https://kapiva.in/daily-ayurveda-grocery/chyawan-navprash/",
+  "imageUrl": "https://cdn11.bigcommerce.com/s-5h8rqg02f8/images/stencil/original/products/1419/14688/FOP_D2C_1__79391.1795433667.jpg"
+ },
+ {
+  "name": "Kerala Ayurveda Chyavanprash with Amla for Natural Immunity Support",
+  "brand": "Kerala Ayurveda",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "800 g",
+   "500 g"
+  ],
+  "sourceUrl": "https://keralaayurveda.biz/products/chyavanprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0896/2500/2297/files/Pdp1cnhyavanprash__500_Gm.png?v=1795772196"
+ },
+ {
+  "name": "Koshaveda Prash Pro",
+  "brand": "Koshaveda",
+  "category": "Chyawanprash",
+  "subCategory": "Chyawanprash",
+  "packSizes": [
+   "500 g"
+  ],
+  "claims": [
+   "Potent Ayurveda Blend: Shilajit, 13 Bhasmas",
+   "Muscle-Bone Vitality: Lauh, Praval",
+   "Regulatory Approval: AYUSH-APPROVED"
+  ],
+  "sourceUrl": "https://www.muscleblaze.com/sv/koshaveda-prash-pro-by-muscleblaze/SP-124837"
+ },
+ {
+  "name": "Nutriorg High Altitude Honey & Vedic Chyawanprash",
+  "brand": "Nutriorg",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "1 kg",
+   "500 g"
+  ],
+  "sourceUrl": "https://nutriorg.com/products/nutriorg-certified-organic-high-altitude-honey-with-vedic-chyawanprash-500g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0522/2826/0008/files/honry_and_vedi_chy.png?v=1758276417"
+ },
+ {
+  "name": "Nutriorg Vedic Chyawanprash",
+  "brand": "Nutriorg",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "250 g",
+   "500 g",
+   "1 kg",
+   "2*500 g"
+  ],
+  "sourceUrl": "https://nutriorg.com/products/nutriorg-vedic-chyawanprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0522/2826/0008/files/71s6s4SyTPL._SX679.jpg?v=1725707778"
+ },
+ {
+  "name": "Nutty Yogi Organic Ayurvedic Chawanprash (Amla Prash)",
+  "brand": "Nutty Yogi",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "250 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/organic-ayurvedic-chawanprash-amla-prash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/DSCF8460chawanprashmoodshot.jpg?v=1629704386"
+ },
+ {
+  "name": "Organic India Chyawanprash",
+  "brand": "Organic India",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://organicindia.com/products/combo-chyawanprash-amalaki-capsule",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0663/6286/8029/files/amala-_chwa.png?v=1774623442"
+ },
+ {
+  "name": "Patanjali Balprash",
+  "brand": "Patanjali",
+  "category": "Chyawanprash",
+  "subCategory": "Kids",
+  "packSizes": [
+   "500 g"
+  ],
+  "ingredients": "Desi Khand* (59%), Botanical Extracts 14.47%, (Bansalochan (Bambusa arundinacea), Pippaali (Piper longum), Adusa (Adhatoda zeylanica), Shaalparni (Desmodium gangeticum), Prishnaparni (Uraria picta), Kantkari-shavet (Solanum indicum), Gokhru (Tribulus terrestris), Mudadaparni (Vigna trilobata), Bilwa (Aegle marmelos), Agnimanth (Premna integrifolia), Sonapatha (Oroxylum indicum), Gambhari (Gmelina arborea), Balla (Sida cordifolia), Mashaparni (Teramnus labialis), Kakadasingi (Pistacia integerrima Stewart), Bhumyamalaki (Phyllanthus amarus), Jeevanti (Leptadenia reticulata), Harad (Terminalia chebula), Giloy (Tinospora cardifolia), Ridhi (Habenaria intermedia), Rishabhka (Microstylis wallichii), Kachur (Curcuma zedoaria), Vidaari (Pueraria tuberosa), Nagarmotha (Cyperus rotundus), Punarnava (Boerhavia diffusa), Meda (Polygonatum cirrhifolium), Neel Kamal (Nymphaea alba) …",
+  "claims": [
+   "Helps against night blindness",
+   "Helps to enhance brain function",
+   "Supports a healthy immune system & strong bones"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-health-care/chyawanprash/patanjali-balprash/4458",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/17713270021.webp"
+ },
+ {
+  "name": "Patanjali Chyawanprabha Advance No Added Sugar",
+  "brand": "Patanjali",
+  "category": "Chyawanprash",
+  "subCategory": "No Added Sugar",
+  "packSizes": [
+   "750 g"
+  ],
+  "ingredients": "Oligofructose, Sweetener (INS 420 (i)), Amla pishti 13% of which (Amla 94.5%, Clarified butter), Bansalochan, Pippali, Adusa (1.2%), Sunflower oil, Natural and nature identical flavoring substances, Shaalparni, Prishnaparni, Bruhati, Kantkari-shwet, Gokhru, Mudadaparni, Bilwa, Agnimanth, Sonapatha, Gambhari, Balla, Mashaparni, kakadasingi, Bhmyamalaki, Jeevanti, Harad (0.61 %), Giloy, Ridhi, Risabhaka, Kachur, Vidaari, Nagaramotha, 'Punarnava, Meda neel kamal, Kakoli, Ashwagandha, Mulethi, Adrakha (0.34 %), Draksha, Lavanga (0.20%), Shatavari bhed, Chabya, Chitraka, Dalchini, Chhoti elaichi (0.16), Tejpatra (0.16%), Nagkeshar, Kali Mircha (0.08%), Humectant (INS 422), Sweetener (INS 955, INS 950), Preservative (INS 211, INS 202), Kumkum (Kesar)",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-health-care/chyawanprash/patanjali-chyawanprabha-advance-no-added-sugar/1356",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/17920628711.webp"
+ },
+ {
+  "name": "Patanjali Chyawanprash",
+  "brand": "Patanjali",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "1 kg"
+  ],
+  "ingredients": "Each 10g Contains : Amla (Emblica officinalis, Fr.) 5.34g, Jaggery (Saccharum officinarum, St.) 2.08g, Ghritam 0.27g, Sesame oil 0.27g, Honey 0.27g, Extract derived from the following - Bilva (Aegle marmelos, Bk.) 45mg, Agnimantha (Premna integrifolia, Bk.) 45mg, Syonaka (Oroxylum indicum, Bk.) 45mg, Kasmarya (Gmelina arborea, Bk.) 45mg, Patala (Stereospermum suaveolens, Bk.) 45 mg, Bala (Sida cordifolia, Rt.) 45mg, Salaparni (Desmodium gangeticum, Wl. Pl.) 45mg, Prisniparni (Uraria picta, Wl. Pl.) 45mg, Masaparni (Teramnus labialis, Wl. Pl.) 45mg, Amalaki (Phyllanthus niruri, Wl. Pl.) 45mg, Draksa (Vitis vinifera, Fr.) 45mg, Jivanti (Leptadenia reticulata, Wl. Pl.) 45mg, Puskara (Iris germanica, Rt.) 45mg, Aguru (Aquilaria agallocha, Ht.Wd.) 45mg, Abhaya (Terminalia chebula, Fr. R.) 45mg, Amrita (Tinospora cordifolia, St.) 45mg, Riddhi (Habenaria intermedia, Rz.) 45mg …",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-health-care/chyawanprash/patanjali-chyawanprash/707",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/17375397401.webp"
+ },
+ {
+  "name": "Patanjali Jaggery (Gur) Chyavanprash",
+  "brand": "Patanjali",
+  "category": "Chyawanprash",
+  "subCategory": "Jaggery",
+  "packSizes": [
+   "750 g"
+  ],
+  "ingredients": "Each 100g is prepared from Extract derived from - Agnimantah (clerodendrum phlomidis linn.) rt., Bilva (aegle marmelos corr.) st. Bk., Bala (sidacordifolia linn.) wh. Pl., Brhati (solanum angguivi lam.) wh.Pl., Draksa(villa vinifera linn.) fr., Gambhari (gmelina arborea linn.)pst.Bk., Goksura (tribulus terrestris linn.) Guduchi (tinospora cordifolia (wild.) miers.)st., Haritaki (terminalia chebula retz.)fr., Jivanti (leptadenia reticulata w.& a.) rt., Kakanasika (martynia annus linn.)sd., Kamal (nelumbo nucifera gaertn.) fl., Kantakari (solanum surattense bum. F.Wl.Pl., Karrkatasrngi (pistacia chinesia burgo)gl., Masaparni(teramnus labialis sperng..)wh., Mudgaparni (vigna trilobata (linn.) verdc.) wh.Pt., Musta (cyperus linn.) Patala (stereospermum chelonoides (lf.) dc), Pippali (piper longum), Prsniparni (uraria picta desv.) wl.Pt., Punarnava (rakta) …",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-health-care/chyawanprash/patanjali-jaggery-gur-chyavanprash/3700",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1690192632chyawanprashjaggery750g1.png"
+ },
+ {
+  "name": "Patanjali Special Chyawanprash",
+  "brand": "Patanjali",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "500 g",
+   "1 kg"
+  ],
+  "ingredients": "Composition: Each 100 g prepared from: Sugar (Saccharum officinarum, Stem, Crystal) 55.54g. Amla Hara (Emblica officinalis, Fruit, Semi-Solid) 41.65g, Ghrit (Liquid) 4.86g, Keshar (Crocus sativus, Stamen, Stamen) 0.09g, D. M. Water Q.S., Extract derived from the following - Bel Chaal (Aegle marmelos, Bark, Coarse Powder) 0.35g. Arni Mool (Premna integrifolia, Root, Coarse Powder) 0.35g, Shoyank Chaal (Oroxylum indicum, Bark, Coarse Powder) 0.35g, Gambhari Chaal (Gmelina arborea, Bark, Coarse Powder) 0.35g, Padal Chaal (Stereospermum suaveolens, Bark, Coarse Powder) 0.35g, Mugdhpami (Phaseolus trilobus, Whole Plant, Semi- Solid) 0.35g. Massparni (Teramnus labialis, Whole Plant, Coarse Powder) 0.35g. Shalpari (Desmodium gangelicum, Whole Plant, Coarse Powder) 0.35g, Prishniparni (Uraria picta, Whole Plant, Coarse Powder) 0.35g. Pippali (Piper longum, Fruit, Coarse Powder) 0.35g …",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-health-care/chyawanprash/patanjali-special-chyawanprash/708",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/17375277691.webp"
+ },
+ {
+  "name": "Pure & Sure Organic Chyawanprash",
+  "brand": "Pure & Sure",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "250 g"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-chyawanprash-250gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Chyawanprash.jpg?v=1792664013"
+ },
+ {
+  "name": "Sri Sri Tattva Chyawanprash",
+  "brand": "Sri Sri Tattva",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "250 g",
+   "500 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Herbal Immunity Booster with 40+ Ayurvedic Ingredients for Better Strength and Stamina"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/chyawanprash-herbal-immunity-booster-1kg",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/products/chyawanprash_1kg_9d10a9bc-1095-4114-b694-c07babfa1834.jpg?v=1663913599"
+ },
+ {
+  "name": "Sri Sri Tattva Dateprash with Walnuts",
+  "brand": "Sri Sri Tattva",
+  "category": "Chyawanprash",
+  "subCategory": "Dates",
+  "packSizes": [
+   "450 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Ayurvedic Jam for Immunity",
+   "Ayurvedic Immunity Booster"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/dateprash-with-walnuts-ayurvedic-jam-for-immunity-ayurvedic-immunity-booster-40-ayurvedic-herbs-450g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/files/DATEPRASHWITHWALNUTS1kg_5c6d64cf-1bea-4c4c-a0cc-33c9182f0aab.png?v=1764242606"
+ },
+ {
+  "name": "Sri Sri Tattva Fig Honeyprash",
+  "brand": "Sri Sri Tattva",
+  "category": "Chyawanprash",
+  "subCategory": "Fig & Honey",
+  "packSizes": [
+   "450 g",
+   "1 kg"
+  ],
+  "claims": [
+   "Ayurvedic Jam for Immunity",
+   "Ayurvedic Immunity Booster"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/fig-honeyprash-ayurvedic-jam-for-immunity-ayurvedic-immunity-booster-40-ayurvedic-herbs-450g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/files/FIGHONEYPRASH1kg.png?v=1764245295"
+ },
+ {
+  "name": "Two Brothers Organic Farms Chyawanprash",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Chyawanprash",
+  "packSizes": [
+   "500 g"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/amorearth-chywanprash-500-gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/ChyawanprashIngredient.jpg?v=1785312706"
+ },
+ {
+  "name": "Zandu Chandraprash",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Summer",
+  "sourceUrl": "https://zanducare.com/products/zandu-chandraprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/Chandraprash_1500x_11b42987-7b94-4a07-a2d2-89736a4e3f27.jpg?v=1749273628"
+ },
+ {
+  "name": "Zandu Chyavanprash Avaleha",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Classical",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://zanducare.com/products/zandu-chyavanprash-avaleha-900g-pack-of-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/E-Z-Avaleha1500x1500ImageRe-sizethumbnail220.11.25.jpg?v=1765798568"
+ },
+ {
+  "name": "Zandu Chyavanprash Avaleha with Jaggery",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Jaggery",
+  "sourceUrl": "https://zanducare.com/products/zandu-chyavanprash-avaleha-jaggery-gur900gpack-of-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/1_5b73a653-187d-4f3a-b225-c9c7ddad80bb.jpg?v=1765964730"
+ },
+ {
+  "name": "Zandu Chyavanprashad Sugar-Free Chyavanprash",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Sugar Free",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://zanducare.com/products/zandu-chyavanprashad-900-g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/1_455g.jpg?v=1765797941"
+ },
+ {
+  "name": "Zandu Dirghayuprash",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Rasayana",
+  "sourceUrl": "https://zanducare.com/products/zandu-dirghayuprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/Zandu-Dirghayuprash_450g_Front_f4cc76a6-a380-44dd-878b-5095ec679229.jpg?v=1727682120"
+ },
+ {
+  "name": "Zandu Kesari Jivan",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Kesari Jivan",
+  "sourceUrl": "https://zanducare.com/products/zandu-kesari-jivan",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/Zandu_Kesari_Jivan2.jpg?v=1765954860"
+ },
+ {
+  "name": "Zandu Kesari Jivan Dry Fruits",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Kesari Jivan",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://zanducare.com/products/zandu-kesari-jivan-dry-fruits-900g",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/Image__450.jpg?v=1753765524"
+ },
+ {
+  "name": "Zandu Kesari Jivan FFD",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Sugar Free",
+  "sourceUrl": "https://zanducare.com/products/zandu-kesari-jivan-fit-for-diabetic",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/Zandu_Fit_for_diabetes_Chyawanprash1-_450g.jpg?v=1753784063"
+ },
+ {
+  "name": "Zandu Shilajitprash",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "No Added Sugar",
+  "sourceUrl": "https://zanducare.com/products/zandu-shilajitprash",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/Zandu-Shilajitprash_450g_Front.jpg?v=1766557980"
+ },
+ {
+  "name": "Zandu Sona Chandi Chyawanplus",
+  "brand": "Zandu",
+  "category": "Chyawanprash",
+  "subCategory": "Kids",
+  "packSizes": [
+   "900 g"
+  ],
+  "sourceUrl": "https://zanducare.com/products/zandu-sonachandi-chyawanplus-900g-packof-2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/Sonachandi450.png?v=1699867092"
+ }
+]

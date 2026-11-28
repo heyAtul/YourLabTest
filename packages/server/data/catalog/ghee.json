@@ -1,0 +1,1025 @@
+[
+ {
+  "name": "Aachi Pure Ghee",
+  "brand": "Aachi",
+  "category": "Ghee",
+  "subCategory": "Ghee",
+  "packSizes": [
+   "1l",
+   "500ml",
+   "200ml"
+  ],
+  "sourceUrl": "https://aachifoods.com/products/pure-ghee",
+  "imageUrl": "https://aachifoods.com/cdn/shop/files/Ghee-1l.webp?v=1788783057"
+ },
+ {
+  "name": "Aashirvaad Pure Cow Ghee with Uthukuli Butter",
+  "brand": "Aashirvaad",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "claims": [
+   "Made with butter from Uthukuli",
+   "3.5 hours slow-cooking",
+   "72 hours resting"
+  ],
+  "sourceUrl": "https://itcportal.com/media-centre/itc-stories/aashirvaad-pure-cow-ghee-with-uthukuli-butter.html"
+ },
+ {
+  "name": "Aashirvaad Svasti Ghee",
+  "brand": "Aashirvaad",
+  "category": "Ghee",
+  "subCategory": "Cow/Buffalo Ghee",
+  "packSizes": [
+   "200 ml",
+   "500 ml",
+   "1 L"
+  ],
+  "claims": [
+   "SloCook method"
+  ],
+  "sourceUrl": "https://www.aashirvaad.com/our-products/ghee/svasti-ghee.html",
+  "imageUrl": "https://s7ap1.scene7.com/is/image/itcportalprod/aashirvaad%20ghee?fmt=webp-alpha"
+ },
+ {
+  "name": "Akshayakalpa Organic Cow Ghee",
+  "brand": "Akshayakalpa",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "195 ml",
+   "490 ml"
+  ],
+  "claims": [
+   "Organic",
+   "Traditionally-churned",
+   "Chemical-free",
+   "Granular"
+  ],
+  "sourceUrl": "https://akshayakalpa.org/products/akshayakalpa-organic-cow-ghee",
+  "imageUrl": "https://akshayakalpa.org/wp-content/uploads/2022/01/Untitled-design-5.png"
+ },
+ {
+  "name": "Akshayakalpa Organic Desi Cow Ghee",
+  "brand": "Akshayakalpa",
+  "category": "Ghee",
+  "subCategory": "Desi Cow Ghee",
+  "packSizes": [
+   "300 ml"
+  ],
+  "claims": [
+   "Organic"
+  ],
+  "sourceUrl": "https://akshayakalpa.org/products/akshayakalpa-organic-cow-ghee"
+ },
+ {
+  "name": "Amul Buffalo Ghee",
+  "brand": "Amul",
+  "category": "Ghee",
+  "subCategory": "Buffalo Ghee",
+  "sourceUrl": "https://amul.com/product/buffalo-ghee-tin"
+ },
+ {
+  "name": "Amul Cow Ghee",
+  "brand": "Amul",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "sourceUrl": "https://amul.com/product/cow-ghee-jar"
+ },
+ {
+  "name": "Amul Desi Gir Cow Ghee",
+  "brand": "Amul",
+  "category": "Ghee",
+  "subCategory": "Gir Cow Ghee",
+  "sourceUrl": "https://amul.com/product/desi-gir-cow-ghee-jar"
+ },
+ {
+  "name": "Amul High Aroma Cow Ghee",
+  "brand": "Amul",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "sourceUrl": "https://amul.com/product/high-aroma-cow-ghee-jar"
+ },
+ {
+  "name": "Amul Pure Ghee",
+  "brand": "Amul",
+  "category": "Ghee",
+  "subCategory": "Pure Ghee",
+  "sourceUrl": "https://amul.com/product/pure-ghee-jar"
+ },
+ {
+  "name": "Anveshan A2 Desi Cow Ghee",
+  "brand": "Anveshan",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 l",
+   "2.5 l",
+   "5 l"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/a2-desi-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/Desi-cow-ghee-500-ml.jpg?v=1778050408"
+ },
+ {
+  "name": "Anveshan A2 Gir Cow Ghee",
+  "brand": "Anveshan",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 l",
+   "2.5 l",
+   "5 l"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/gir-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/500ml.jpg?v=1791958914"
+ },
+ {
+  "name": "Anveshan Bilona-Churned Desi Buffalo Ghee",
+  "brand": "Anveshan",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 l",
+   "2.5 l",
+   "5 l"
+  ],
+  "claims": [
+   "Bilona"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/desi-buffalo-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/9_a6d58687-4b54-48a1-986b-0f11335e9f52.webp?v=1791958478"
+ },
+ {
+  "name": "Anveshan Cold Pressed Mustard Oil and A2 Ghee",
+  "brand": "Anveshan",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 l",
+   "5 l"
+  ],
+  "claims": [
+   "A2",
+   "Cold pressed"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/a2-ghee-mustard-oil",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/54copy6.webp?v=1778760729"
+ },
+ {
+  "name": "Anveshan Ghee Kaju Mysore Pak",
+  "brand": "Anveshan",
+  "category": "Ghee",
+  "packSizes": [
+   "180 g"
+  ],
+  "sourceUrl": "https://anveshan.farm/products/ghee-kaju-mysore-pak",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0270/3346/9006/files/Artboard12.webp?v=1794466544"
+ },
+ {
+  "name": "Baidyanath Desi Ghee",
+  "brand": "Baidyanath",
+  "category": "Ghee",
+  "subCategory": "Desi Ghee",
+  "sourceUrl": "https://baidyanath.co.in/products/baidyanath-desi-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0766/2252/8745/files/1_5992a76f-b830-422d-a9f7-db3bcd18862a.jpg?v=1788419911"
+ },
+ {
+  "name": "Baidyanath Premium Cow Desi Ghee",
+  "brand": "Baidyanath",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "sourceUrl": "https://baidyanath.co.in/products/premium-cow-desi-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0766/2252/8745/files/CowGhee.jpg?v=1784190288"
+ },
+ {
+  "name": "Britannia High Aroma Ghee",
+  "brand": "Britannia",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "Pouch"
+  ],
+  "sourceUrl": "https://www.britannia.co.in/product/pure-cow-ghee",
+  "imageUrl": "https://media.britannia.co.in/Ghee_Hi_Aroma_Pouch_20_Pack_8c30a7e112.png"
+ },
+ {
+  "name": "Britannia Pure Cow Ghee",
+  "brand": "Britannia",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "sourceUrl": "https://www.britannia.co.in/product/pure-cow-ghee"
+ },
+ {
+  "name": "Conscious Food A2 Desi Cow Ghee",
+  "brand": "Conscious Food",
+  "category": "Ghee",
+  "sourceUrl": "https://www.consciousfood.com/products/a2-desi-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0489/5028/0356/files/A2_Desi_Cow_Ghee.jpg?v=1763721686"
+ },
+ {
+  "name": "Conscious Food Gir Cow Ghee",
+  "brand": "Conscious Food",
+  "category": "Ghee",
+  "sourceUrl": "https://www.consciousfood.com/products/a2-gir-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0489/5028/0356/files/1_d96817a5-0282-49be-a3a5-e45763d0b0b7.jpg?v=1759568287"
+ },
+ {
+  "name": "Conscious Food Organic Cow Ghee",
+  "brand": "Conscious Food",
+  "category": "Ghee",
+  "sourceUrl": "https://www.consciousfood.com/products/organic-cow-ghee-copy",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0489/5028/0356/files/1_37.jpg?v=1761563271"
+ },
+ {
+  "name": "Dabur A2 Cow Ghee",
+  "brand": "Dabur",
+  "category": "Ghee",
+  "subCategory": "A2 Bilona",
+  "claims": [
+   "Rich in Vitamin A & Antioxidant"
+  ],
+  "sourceUrl": "https://www.daburshop.com/products/dabur-a2-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/Dabut_A2_Cow_Ghee_Packshot_and_Jar_1.png?v=1771942016"
+ },
+ {
+  "name": "Dabur Cow Ghee",
+  "brand": "Dabur",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "sourceUrl": "https://www.daburshop.com/products/dabur-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/Pack_of_4_91b02e5d-4bd0-4adc-a722-aa306b7b49c3.png?v=1786018286"
+ },
+ {
+  "name": "Dabur Pure Daanedaar Cow Ghee",
+  "brand": "Dabur",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "sourceUrl": "https://www.daburshop.com/products/dabur-100-pure-daanedaar-cow-ghee-with-rich-aroma",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0608/7448/9987/files/0_785f3989-635c-4fa4-8a06-9a4de7b990ee.png?v=1748334454"
+ },
+ {
+  "name": "Earthy Tales Gir Cow A2 Ghee",
+  "brand": "Earthy Tales",
+  "category": "Ghee",
+  "subCategory": "Desi Cow Ghee",
+  "packSizes": [
+   "1.5 ltr",
+   "500 ml"
+  ],
+  "claims": [
+   "A2 Bilona"
+  ],
+  "sourceUrl": "https://www.earthytales.in/organic-desi-ghee/a2-gir-desi-cow-ghee/",
+  "imageUrl": "https://www.earthytales.in/uploads/products/07370a6bc2150e72773e3aac12c51032.jpg"
+ },
+ {
+  "name": "Farm Naturelle Pure A2 Sahiwal Cow Ghee",
+  "brand": "Farm Naturelle",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 ltr",
+   "250 ml",
+   "300 ml",
+   "825 ml",
+   "1000 ml"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://farmnaturelle.com/products/desi-sahiwal-cow-a2-bilona-ghee-pet-jar",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0781/6711/4011/files/A2_Vedic_Sahiwal_Ghee.png?v=1753097778"
+ },
+ {
+  "name": "Farm Naturelle Pure Desi A2 Cow Bilona Ghee",
+  "brand": "Farm Naturelle",
+  "category": "Ghee",
+  "packSizes": [
+   "1 ltr",
+   "500 ml"
+  ],
+  "claims": [
+   "A2",
+   "Bilona"
+  ],
+  "sourceUrl": "https://farmnaturelle.com/products/desi-gir-cow-a2-bilona-ghee-pet-jar-grass-fed-bilona-method-grainy-and-aromatic",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0781/6711/4011/files/A2GirCowGheepetbottle1ltr_1.jpg?v=1753948884"
+ },
+ {
+  "name": "Farm Naturelle Pure Desi Gir Cow A2 Bilona Ghee - Vedic Hand-Churned Danedar Ghee (Glass)",
+  "brand": "Farm Naturelle",
+  "category": "Ghee",
+  "packSizes": [
+   "1 l",
+   "300 ml",
+   "500 ml",
+   "825 ml"
+  ],
+  "claims": [
+   "A2",
+   "Bilona"
+  ],
+  "sourceUrl": "https://farmnaturelle.com/products/pure-a2-gir-cow-bilona-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0781/6711/4011/files/Pure_A2_Gir_Cow_Bilona_Ghee_in_glass_jar_made_using_traditional_bilona_method.jpg?v=1753247446"
+ },
+ {
+  "name": "Farmdidi A2 Buffalo Ghee",
+  "brand": "Farmdidi",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml",
+   "500 ml"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://farmdidi.com/products/a2-buffalo-ghee-250ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0666/4536/0881/files/1.Frontbuffaloeghee250ML_1.jpg?v=1762402987"
+ },
+ {
+  "name": "Farmdidi A2 Cow Ghee",
+  "brand": "Farmdidi",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://farmdidi.com/products/a2-cow-ghee-250ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0666/4536/0881/files/1.FrontCowghee250ML.png?v=1766033285"
+ },
+ {
+  "name": "Gowardhan Pure Cow Ghee",
+  "brand": "Gowardhan",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "100 ml",
+   "200 ml",
+   "500 ml",
+   "1 litre",
+   "5 litre",
+   "15 litre"
+  ],
+  "claims": [
+   "Untouched by hand in the manufacturing process",
+   "Made from 100% pure cow's milk",
+   "Won the accolade of 'Most Trusted Ghee Brand'"
+  ],
+  "sourceUrl": "https://www.gowardhanindia.com/products.php"
+ },
+ {
+  "name": "Gramiyum Pure cow ghee",
+  "brand": "Gramiyum",
+  "category": "Ghee",
+  "packSizes": [
+   "1 litre",
+   "250 ml",
+   "500 ml"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/pure-cow-ghee/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/12/GRramiyum-Ghee.jpg.jpeg"
+ },
+ {
+  "name": "Gramiyum Pure Desi / Gir Cow Ghee",
+  "brand": "Gramiyum",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml",
+   "500 ml"
+  ],
+  "sourceUrl": "https://gramiyum.in/product/pure-desi-gir-cow-ghee-a2/",
+  "imageUrl": "https://gramiyum.in/wp-content/uploads/2022/12/cow-ghee.jpg.jpeg"
+ },
+ {
+  "name": "Just Organik Cow Desi Ghee",
+  "brand": "Just Organik",
+  "category": "Ghee",
+  "packSizes": [
+   "1 ltr",
+   "500 ml"
+  ],
+  "sourceUrl": "https://justorganik.com/products/cow-desi-ghee-1-litre",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/Ghee_1lt_1.png?v=1795676691"
+ },
+ {
+  "name": "Just Organik Cow Desi Ghee (A2)",
+  "brand": "Just Organik",
+  "category": "Ghee",
+  "packSizes": [
+   "200 ml",
+   "500 ml"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://justorganik.com/products/cow-desi-ghee-a2",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1015/3538/3917/files/front_56e5d1bc-d545-4496-b37a-c85ea40b79e2.png?v=1786701252"
+ },
+ {
+  "name": "Kapiva A2 Milk Desi Ghee",
+  "brand": "Kapiva",
+  "category": "Ghee",
+  "subCategory": "A2 Cow Ghee",
+  "packSizes": [
+   "500 ml"
+  ],
+  "ingredients": "Fat (Sourced from A2 cow milk)",
+  "claims": [
+   "Bilona method",
+   "Certified A2",
+   "Lab-tested",
+   "NABL"
+  ],
+  "sourceUrl": "https://kapiva.in/daily-diet/kapiva-a2-desi-cow-ghee-500gms/",
+  "imageUrl": "https://cdn11.bigcommerce.com/s-5h8rqg02f8/images/stencil/original/products/462/11309/A2_milk_desi_Ghee_D2C_FOP__58850.1753158206.jpg"
+ },
+ {
+  "name": "Kapiva Organic Cow Ghee",
+  "brand": "Kapiva",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "500 ml"
+  ],
+  "ingredients": "Fat (Sourced from Cow Milk (Organic))",
+  "claims": [
+   "Grass-fed",
+   "Organic"
+  ],
+  "sourceUrl": "https://kapiva.in/artho-care/kapiva-organic-cow-ghee-500-ml/",
+  "imageUrl": "https://cdn11.bigcommerce.com/s-5h8rqg02f8/images/stencil/original/products/429/11310/Copy_of_FOP___12711.1777032068.jpg"
+ },
+ {
+  "name": "Mother Dairy Cow Ghee",
+  "brand": "Mother Dairy",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "200 ml",
+   "500 ml",
+   "1 l"
+  ],
+  "claims": [
+   "Rich source of energy, goodness of Vitamin A",
+   "No added colour"
+  ],
+  "sourceUrl": "https://www.motherdairy.com/Product/2",
+  "imageUrl": "https://www.motherdairy.com/images/ProductImages/Thumbnail-Ghee-Shot-237x125.png"
+ },
+ {
+  "name": "Mother Dairy Ghee",
+  "brand": "Mother Dairy",
+  "category": "Ghee",
+  "subCategory": "Pure Ghee",
+  "packSizes": [
+   "200 ml",
+   "500 ml",
+   "1 l",
+   "15 kg"
+  ],
+  "claims": [
+   "Rich source of energy, goodness of Vitamin A",
+   "No added colour"
+  ],
+  "sourceUrl": "https://www.motherdairy.com/Product/2",
+  "imageUrl": "https://www.motherdairy.com/images/ProductImages/Thumbnail-Ghee-Shot-237x125.png"
+ },
+ {
+  "name": "Mother Dairy Khaanti Ghee",
+  "brand": "Mother Dairy",
+  "category": "Ghee",
+  "subCategory": "Pure Ghee",
+  "claims": [
+   "Rich source of energy, goodness of Vitamin A",
+   "No added colour"
+  ],
+  "sourceUrl": "https://www.motherdairy.com/Product/2",
+  "imageUrl": "https://www.motherdairy.com/images/ProductImages/Thumbnail-Ghee-Shot-237x125.png"
+ },
+ {
+  "name": "Natural Tattva A2 Cow Ghee",
+  "brand": "Natural Tattva",
+  "category": "Ghee",
+  "packSizes": [
+   "1Ltr"
+  ],
+  "sourceUrl": "https://organictattva.com/products/natural-tattva-a2-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/1.jpg?v=1760437640"
+ },
+ {
+  "name": "Natural Tattva Buffalo Ghee",
+  "brand": "Natural Tattva",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml"
+  ],
+  "sourceUrl": "https://organictattva.com/products/natural-tattva-buffalo-ghee-1",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/BUffalo-Ghee_24bd1430-36b4-48a4-a59f-875f24ee63a6.jpg?v=1795520657"
+ },
+ {
+  "name": "Nutriorg A2 Desi Cow Ghee",
+  "brand": "Nutriorg",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 ltr",
+   "500 ml*2"
+  ],
+  "claims": [
+   "Organic",
+   "A2"
+  ],
+  "sourceUrl": "https://nutriorg.com/products/nutriorg-certified-organic-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0522/2826/0008/files/Artboard1_17.jpg?v=1768051385"
+ },
+ {
+  "name": "Nutty Yogi Detox Ghee Tadka",
+  "brand": "Nutty Yogi",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "claims": [
+   "Cold pressed"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/detox-ghee-tadka",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/CrunchyChatpataCashews_7.png?v=1752561783"
+ },
+ {
+  "name": "Nutty Yogi Heeng Jeera Mirchi Ghee Tadka",
+  "brand": "Nutty Yogi",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "claims": [
+   "No preservatives",
+   "Cold pressed"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/heeng-jeera-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/8_e63f8169-84a7-4f14-8867-7f17a09b243d.png?v=1709703136"
+ },
+ {
+  "name": "Nutty Yogi Pure Bilona - A2 Ghee",
+  "brand": "Nutty Yogi",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "250 ml"
+  ],
+  "claims": [
+   "A2",
+   "Cold pressed",
+   "Bilona"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-pure-bilona-a2-ghee-500-ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/ghee1_3e6cb053-9a86-4e9b-a17c-cb08e6a1a44b.jpg?v=1752572902"
+ },
+ {
+  "name": "Nutty Yogi Pure Bilona - A2 Ghee Plastic Bottle",
+  "brand": "Nutty Yogi",
+  "category": "Ghee",
+  "packSizes": [
+   "1 l"
+  ],
+  "claims": [
+   "A2",
+   "Cold pressed",
+   "Bilona"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/nutty-yogi-pure-bilona-a2-ghee-1l-plastic-bottle",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/files/WhatsAppImage2023-08-21at16.20.55_1.jpg?v=1752576023"
+ },
+ {
+  "name": "Nutty Yogi Pure Cow Ghee",
+  "brand": "Nutty Yogi",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "claims": [
+   "Cold pressed"
+  ],
+  "sourceUrl": "https://nuttyyogi.com/products/pure-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1751/6601/products/Pure_Cow_Ghee_02.jpg?v=1752573156"
+ },
+ {
+  "name": "Organic Gyaan Arjuna Ghee (Desi Gir Cow Ghee)",
+  "brand": "Organic Gyaan",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/desi-gir-cow-arjuna-ghee-250ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/3_461969f0-c9ec-4fd6-af9a-cbe8344cb523.jpg?v=1786540534"
+ },
+ {
+  "name": "Organic Gyaan Desi Gir Cow's Bilona Ghee",
+  "brand": "Organic Gyaan",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml",
+   "500 ml",
+   "1 ltr"
+  ],
+  "claims": [
+   "Bilona"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/desi-gir-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/1_293acdce-4c59-4801-a0ca-c13148a52cf6.jpg?v=1786540876"
+ },
+ {
+  "name": "Organic Gyaan Full Moon Cultured - Desi Ghee",
+  "brand": "Organic Gyaan",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "ingredients": "just pure goodness",
+  "claims": [
+   "Bilona"
+  ],
+  "sourceUrl": "https://organicgyaan.com/products/full-moon-cultured-desi-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0550/6026/7237/files/5_c888ae8a-796c-49b4-b8c1-f9d9748057f6.jpg?v=1786540985"
+ },
+ {
+  "name": "Organic India Organic Bilona Cow Ghee",
+  "brand": "Organic India",
+  "category": "Ghee",
+  "subCategory": "A2 Bilona",
+  "sourceUrl": "https://organicindia.com/products/bilona-cow-ghee-organic",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0663/6286/8029/files/bilonaghee_Front.png?v=1765865392"
+ },
+ {
+  "name": "Organic India Organic Cow Ghee",
+  "brand": "Organic India",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "500 ml"
+  ],
+  "sourceUrl": "https://organicindia.com/products/ghee-500ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0663/6286/8029/files/Cow_ghee_Front_41890f7b-5f96-4f11-8a7a-c9990424c3d2.png?v=1775539490"
+ },
+ {
+  "name": "Organic Mandya A2 Desi Cow Masala Ghee",
+  "brand": "Organic Mandya",
+  "category": "Ghee",
+  "packSizes": [
+   "275 ml"
+  ],
+  "claims": [
+   "Organic",
+   "A2",
+   "Bilona"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/organic-a2-desi-cow-masala-added-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/A2_Desi_Cow_Masala_Ghee_275ml_Pack_front_view.jpg?v=1784099302"
+ },
+ {
+  "name": "Organic Mandya A2 Ghee (Desi Cow Ghee (Bilona Method))",
+  "brand": "Organic Mandya",
+  "category": "Ghee",
+  "packSizes": [
+   "275 ml",
+   "475 ml",
+   "700 ml"
+  ],
+  "claims": [
+   "A2",
+   "Bilona"
+  ],
+  "sourceUrl": "https://organicmandya.com/products/desi-a2-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0865/4005/8946/files/Ghee275ml.png?v=1791442909"
+ },
+ {
+  "name": "Organic Tattva Organic Cow Ghee",
+  "brand": "Organic Tattva",
+  "category": "Ghee",
+  "sourceUrl": "https://organictattva.com/products/organic-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0646/0568/3879/files/Website-lifestyle-images-cow-ghee.jpg?v=1758625656"
+ },
+ {
+  "name": "Patanjali Bilona Vedlakshna A2 Cow Ghee",
+  "brand": "Patanjali",
+  "category": "Ghee",
+  "subCategory": "A2 Bilona",
+  "packSizes": [
+   "1 L"
+  ],
+  "ingredients": "Ghee made from A2 Milk.",
+  "claims": [
+   "Made from A2 milk"
+  ],
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-health-care/ghee/bilona-vedlakshna-a2-cow-ghee/7159",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1783501390bh1.webp"
+ },
+ {
+  "name": "Patanjali Cow's Ghee",
+  "brand": "Patanjali",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "200 ml",
+   "450 ml",
+   "500 ml",
+   "900 ml",
+   "950 ml",
+   "1 L",
+   "5 L"
+  ],
+  "ingredients": "Milk fat from cow's milk.",
+  "sourceUrl": "https://www.patanjaliayurved.net/product/natural-health-care/ghee/patanjali-cows-ghee/806",
+  "imageUrl": "https://www.patanjaliayurved.net/assets/product_images/400x500/1738324104ghee1ltr1.webp"
+ },
+ {
+  "name": "Pride of Cows Pure Cow Ghee (Single Origin)",
+  "brand": "Pride of Cows",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 L"
+  ],
+  "claims": [
+   "Single origin",
+   "Made from milk of grass-fed cows"
+  ],
+  "sourceUrl": "https://www.flipkart.com/pride-cows-untouched-human-hands-single-origin-ghee-plastic-bottle/p/itm8bddf93c6fc90"
+ },
+ {
+  "name": "Pro Nature Gir A2 Cow Ghee",
+  "brand": "Pro Nature",
+  "category": "Ghee",
+  "claims": [
+   "Made from the A2 milk of Gir cows.",
+   "Traditionally prepared using the Bilona method.",
+   "Made by churning curd into cultured butter before slow-simmering.",
+   "Rich aroma, golden colour and deep, nutty flavour.",
+   "Available in tin and glass jar packaging.",
+   "Suitable for everyday cooking, sweets, finishing dishes and traditional uses."
+  ],
+  "sourceUrl": "https://pronatureorganic.com/product/gir-a2-cow-ghee/",
+  "imageUrl": "https://pronatureorganic.com/wp-content/uploads/2026/11/Pro-Nature-blog-banner-.png"
+ },
+ {
+  "name": "Pure & Sure Organic Desi Ghee",
+  "brand": "Pure & Sure",
+  "category": "Ghee",
+  "packSizes": [
+   "250 g",
+   "500 g"
+  ],
+  "claims": [
+   "Organic",
+   "A2"
+  ],
+  "sourceUrl": "https://pureandsure.in/products/organic-desi-ghee-500ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0652/4125/1995/files/Ghee_lifestyle.jpg?v=1773230174"
+ },
+ {
+  "name": "Sagar Ghee",
+  "brand": "Sagar",
+  "category": "Ghee",
+  "subCategory": "Pure Ghee (Amul/GCMMF brand)",
+  "sourceUrl": "https://amul.com/product/sagar-ghee-pouch"
+ },
+ {
+  "name": "Sid's Farm Buffalo Ghee",
+  "brand": "Sid's Farm",
+  "category": "Ghee",
+  "sourceUrl": "https://sidsfarm.com/products/buffalo-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0628/1707/5290/files/BuffaloGhee_front.png?v=1791620150"
+ },
+ {
+  "name": "Sid's Farm Buffalo Ghee Spout",
+  "brand": "Sid's Farm",
+  "category": "Ghee",
+  "sourceUrl": "https://sidsfarm.com/products/buffalo-ghee-spout",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0628/1707/5290/files/Mockups_24-70.png?v=1749622198"
+ },
+ {
+  "name": "Sid's Farm Cow Ghee",
+  "brand": "Sid's Farm",
+  "category": "Ghee",
+  "sourceUrl": "https://sidsfarm.com/products/cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0628/1707/5290/files/CowGhee_front.png?v=1791620303"
+ },
+ {
+  "name": "Sid's Farm Cow Ghee Spout",
+  "brand": "Sid's Farm",
+  "category": "Ghee",
+  "sourceUrl": "https://sidsfarm.com/products/cow-ghee-spout",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0628/1707/5290/files/Mockups_24-72.png?v=1749618040"
+ },
+ {
+  "name": "Sid's Farm Desi Cow Ghee",
+  "brand": "Sid's Farm",
+  "category": "Ghee",
+  "sourceUrl": "https://sidsfarm.com/products/desi-cow-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0628/1707/5290/files/DesiCowGhee_front.png?v=1792999925"
+ },
+ {
+  "name": "Sid's Farm Ghee",
+  "brand": "Sid's Farm",
+  "category": "Ghee",
+  "sourceUrl": "https://sidsfarm.com/products/ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0628/1707/5290/files/MixedGhee500mlmockupfront.png?v=1786181398"
+ },
+ {
+  "name": "Society Ghee",
+  "brand": "Society",
+  "category": "Ghee",
+  "sourceUrl": "https://societytea.com/products/society-ghee-jar",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0590/8067/1386/files/SocietyDesiGhee500gJarFrontgrey.jpg?v=1720179599"
+ },
+ {
+  "name": "Sri Sri Tattva A2 Bilona Ghee",
+  "brand": "Sri Sri Tattva",
+  "category": "Ghee",
+  "subCategory": "A2 Bilona",
+  "packSizes": [
+   "250 ml",
+   "500 ml"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/bilona-a2-ghee-250-ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/files/A2BilonaGhee250ml_1.png?v=1726035154"
+ },
+ {
+  "name": "Sri Sri Tattva A2 Cow Ghee",
+  "brand": "Sri Sri Tattva",
+  "category": "Ghee",
+  "subCategory": "A2",
+  "packSizes": [
+   "250 ml",
+   "500 ml"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/a2-cow-ghee-500-ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/files/A2GheeJar500ml2.jpg?v=1698643182"
+ },
+ {
+  "name": "Sri Sri Tattva Cow's Premium Ghee",
+  "brand": "Sri Sri Tattva",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "500 ml",
+   "1 L",
+   "10 ml",
+   "100 ml",
+   "200 ml",
+   "2 L",
+   "5 L"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/cow-s-premium-ghee-500ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/files/500ml_Ghee_Front_Mockups_Front_English.jpg?v=1737608226"
+ },
+ {
+  "name": "Sri Sri Tattva Pure Ghee (Made with Cow's Milk)",
+  "brand": "Sri Sri Tattva",
+  "category": "Ghee",
+  "subCategory": "Cow Ghee",
+  "packSizes": [
+   "1 L"
+  ],
+  "sourceUrl": "https://www.srisritattva.com/products/pure-ghee-1l",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0264/9980/9339/files/Pure_Ghee_1L_Front_English.jpg?v=1737608927"
+ },
+ {
+  "name": "Two Brothers Organic Farms A2 Desi Cow Ghee - Bilona Method",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "5 litre",
+   "1000 ml",
+   "500 ml",
+   "250 ml"
+  ],
+  "claims": [
+   "A2",
+   "Bilona",
+   "Raw"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/a2-desi-cow-ghee-bilona-method-5-ltr",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Cultured_Ghee_Ingredients_5L_Tin_Can.jpg?v=1792668608"
+ },
+ {
+  "name": "Two Brothers Organic Farms Ashwagandha Ghee, Cultured",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/ashwagandha-ghee-a2-cultured-250-gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/AshwagandhaGheeIngredient.jpg?v=1785220732"
+ },
+ {
+  "name": "Two Brothers Organic Farms Bharat ka Desi Ghee",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml",
+   "1000 ml"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/bharat-ka-a2-desi-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/BharatkaDesiGheeListing-01.jpg?v=1785220322"
+ },
+ {
+  "name": "Two Brothers Organic Farms Buffalo Ghee",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/buffalo-ghee-a2-cultured",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/BuffaloGhee500mlIngredient.jpg?v=1785220509"
+ },
+ {
+  "name": "Two Brothers Organic Farms Desi Gir Cow Cultured Ghee",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "5 litre"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/desi-gir-cow-cultured-ghee-5-ltr",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Cultred_Ghee_5L_FOP_TBIF_DOM.jpg?v=1785218461"
+ },
+ {
+  "name": "Two Brothers Organic Farms Full Moon Cultured Ghee, Desi Gir Cow",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "500 ml"
+  ],
+  "claims": [
+   "Raw"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/full-moon-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/FullMoonGheeIngredient500ml.jpg?v=1785233807"
+ },
+ {
+  "name": "Two Brothers Organic Farms Shatavari Ghee",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "claims": [
+   "A2"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/shatavari-ghee-a2-cultured-250-gms",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/Shatavari_Ghee_Ingredients.jpg?v=1785221093"
+ },
+ {
+  "name": "Two Brothers Organic Farms Turmeric Ghee",
+  "brand": "Two Brothers Organic Farms",
+  "category": "Ghee",
+  "packSizes": [
+   "250 ml"
+  ],
+  "sourceUrl": "https://twobrothersindiashop.com/products/turmeric-ghee",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/2598/1404/files/TurmericGheeIngredients.jpg?v=1785234075"
+ },
+ {
+  "name": "Urban Platter A2 Ghee",
+  "brand": "Urban Platter",
+  "category": "Ghee",
+  "subCategory": "A2 Ghee",
+  "packSizes": [
+   "1 L",
+   "500 ml"
+  ],
+  "ingredients": "At Urban Platter, we spend as much time discovering timeless pantry staples as we do bringing new flavours to your kitchen",
+  "claims": [
+   "Curd-Churned Bilona Desi Ghee for Cooking",
+   "Tadka & Daily Meals",
+   "Made from A2 Cow Milk"
+  ],
+  "sourceUrl": "https://urbanplatter.com/products/a2-ghee-1l-curd-churned-bilona-desi-ghee-for-cooking-tadka-daily-meals-made-from-a2-cow-milk",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0659/7283/0359/files/14056_13.jpg?v=1787315681"
+ },
+ {
+  "name": "Zandu A2 Desi Cow Ghee",
+  "brand": "Zandu",
+  "category": "Ghee",
+  "subCategory": "A2 Bilona",
+  "packSizes": [
+   "500 ml"
+  ],
+  "sourceUrl": "https://zanducare.com/products/zandu-a2-desi-cow-ghee-500ml",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0252/0904/5067/files/A2CowGhee.jpg?v=1753272237"
+ }
+]
